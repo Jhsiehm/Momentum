@@ -2,6 +2,12 @@
 
 Record each meaningful work batch with its date, changes, validation, and remaining work. Detailed research receipts remain in `docs/operations/`.
 
+## 2026-12-18 — Local registration for the Docker stage diagnostic
+
+- Recorded [the development protocol](research/STAGE_PROXY_BACKTEST_V1.md) and [finite fit manifest](operations/runs/2026-12-18-stage-backtest/registration.json) before running the models. Hashed the pinned image, code, inventory, memberships, selected matrices' inputs and isolated labels. Committed the registration before the fit. No independent time witness.
+- Reconstructed nine checkpoints for 56,626 H.R. and S. records in Congresses 115–118 in Docker. Reserved later-period proxy families, excluded documented November mentions and separated later labels from fit inputs. Eligible training cases included both classes per target, with only three negative examples for the resolution target. Review removed a duplicate day-30 reporting feature before sealing.
+- The first 27 synthetic test cases passed normally and optimized in the pinned container. No real fits or outcome comparisons occurred in this preparation batch. Historical availability, negative coverage and complete family separation remain uncertified.
+
 ## 2026-12-18 — Passage audit, stage cohorts and member histories
 
 - [Execution receipt and reproduction](operations/runs/2026-12-18-stage-trends.md) and [performance audit](operations/runs/2026-12-18-passage-performance-audit.md) separate the unscored Passage90 study from the 2,053-case exposed day-180 enactment replay. No new real fitting, score, timestamp, certification, prospective launch or model promotion. Evidence and evaluation gates remain unchanged.
