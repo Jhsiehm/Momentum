@@ -6,7 +6,9 @@ Momentum brings official-source imports, bill collections, research conversation
 
 ## Current research priority
 
-Open **More tools → Stage backtest → Priority, scheduling and coalition results** for the [latest Docker comparison](docs/operations/runs/2026-12-19-stage-priority.md). Neither expanded model cleared the improvement threshold on new bill families. Most of the early scheduling gain came from a handful of bills handled together. The [study register](docs/research/STAGE_STUDIES.md) links the methods, paired results, error reviews, numerical exceptions and next hypotheses. Live forecasts are unchanged.
+Open **More tools → Stage backtest → Committee agendas, party margins and elections** for the [date-held Docker comparison](docs/operations/runs/2026-12-19-stage-agenda.md). No stage met the 2% improvement rule. In the [weekly test](docs/operations/runs/2026-12-19-stage-agenda/weekly.md), notices naming bills reduced error in forecasting next-week committee activity. They covered just 511 of 1,240,690 test weeks. Live forecasts remain unchanged.
+
+Open **More tools → Stage backtest → Priority, scheduling and coalition results** for the [priority comparison](docs/operations/runs/2026-12-19-stage-priority.md). Neither expanded model cleared the improvement threshold on new bill families. Most of the early scheduling gain came from a handful of bills handled together. The [study register](docs/research/STAGE_STUDIES.md) links the methods, paired results, error reviews, numerical exceptions and next hypotheses. Live forecasts are unchanged.
 
 Open **More tools → Stage backtest** to [compare four models on 6,402 new-family bills](docs/operations/runs/2026-12-19-stage-hierarchy.md). Neither hierarchy met the improvement benchmark. Search scores by stage, policy, bill type, geography or action. The [bill text search](docs/operations/runs/2026-12-19-stage-hierarchy/topics.md) finds country and action mentions in the same legislative version, with an introduced-text filter and links to Congress.gov. These mentions do not establish the bill’s position or target.
 

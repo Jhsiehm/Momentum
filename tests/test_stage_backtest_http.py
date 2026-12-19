@@ -19,7 +19,7 @@ class StageBacktestHTTPTests(unittest.TestCase):
         self.addCleanup(tmp.cleanup)
         root = Path(tmp.name).resolve()
         (root / 'web').mkdir()
-        for asset in ('index.html', 'stage-backtest.js', 'stage-priority.js'):
+        for asset in ('index.html', 'stage-backtest.js', 'stage-priority.js', 'stage-agenda.js'):
             (root / 'web' / asset).write_bytes((server.ROOT / 'web' / asset).read_bytes())
         self.path = root / 'docs/operations/runs/2026-12-18-stage-backtest/summary.json'
         self.path.parent.mkdir(parents=True)
@@ -116,6 +116,9 @@ class StageBacktestHTTPTests(unittest.TestCase):
             content = response.read().decode()
             self.assertIn('createStageBacktest', content)
             self.assertIn('stage-priority.js', content)
+            self.assertIn('stage-agenda.js', content)
+        with urlopen(self.url + '/stage-agenda.js', timeout=5) as response:
+            self.assertIn('agendaComparison', response.read().decode())
         with urlopen(self.url + '/stage-priority.js', timeout=5) as response:
             self.assertIn('priorityComparison', response.read().decode())
 
@@ -147,6 +150,55 @@ class StageBacktestHTTPTests(unittest.TestCase):
                 urlopen(url, timeout=5)
             self.assertEqual(error.exception.code, 503)
             self.assertNotIn(str(path), error.exception.read().decode())
+
+    def test_agenda_study_checks_modes_terms_and_windows(self):
+        url = self.url + '/api/stage-agenda'
+        path = self.path.parent.parent / '2026-12-19-stage-agenda/summary.json'
+        path.parent.mkdir()
+        for request, status in [(url, 404), (Request(url, data=b'{}'), 405)]:
+            with self.assertRaises(HTTPError) as error:
+                urlopen(request, timeout=5)
+            self.assertEqual(error.exception.code, status)
+        stage = dict(id='intro_next', n=0, events=0, arms={'current': None}, contrasts={})
+        long = dict(id='119', days=90, stages=[stage])
+        short = dict(id='117-short', days=14, stages=[dict(stage, id='short_intro')])
+        report = dict(version='stage-agenda-v1', mode='retrospective',
+                      release_eligible=False, cohorts=[long, short])
+        path.write_text(json.dumps(report))
+        path.with_name('private.json').write_text('{"secret": true}')
+        with urlopen(url + '?file=private.json', timeout=5) as response:
+            self.assertEqual(response.headers['Cache-Control'], 'no-store')
+            self.assertEqual(json.load(response), report)
+        for change in (dict(version='stage-priority-v1'), dict(mode='live'), dict(release_eligible=True),
+                       dict(cohorts=[long, long]), dict(cohorts=[dict(long, id='fresh')]),
+                       dict(cohorts=[dict(short, days=90)]), dict(cohorts=[dict(short, stages=[stage])])):
+            path.write_text(json.dumps(dict(report, **change)))
+            with self.assertRaises(HTTPError) as error:
+                urlopen(url, timeout=5)
+            self.assertEqual(error.exception.code, 503)
+            self.assertNotIn(str(path), error.exception.read().decode())
+
+    def test_weekly_study_is_separate_and_read_only(self):
+        url = self.url + '/api/stage-agenda/weekly'
+        path = self.path.parent.parent / '2026-12-19-stage-agenda/weekly-summary.json'
+        path.parent.mkdir()
+        for request, status in [(url, 404), (Request(url, data=b'{}'), 405)]:
+            with self.assertRaises(HTTPError) as error:
+                urlopen(request, timeout=5)
+            self.assertEqual(error.exception.code, status)
+        row = dict(n=1, events=0, base={}, enhanced={})
+        group = {k: row for k in ('all', 'named', *map(str, range(8)))}
+        report = {k: dict(group, named=dict(n=0, events=0)) for k in ('117', '118', '119')}
+        path.write_text(json.dumps(report))
+        with urlopen(url + '?file=summary.json', timeout=5) as response:
+            self.assertEqual(response.headers['Cache-Control'], 'no-store')
+            self.assertEqual(json.load(response), report)
+        for bad in ({}, {'117': group}, dict(report, **{'119': dict(group, all=dict(n=1, events=2))}),
+                    dict(report, **{'117': dict(group, extra={})})):
+            path.write_text(json.dumps(bad))
+            with self.assertRaises(HTTPError) as error:
+                urlopen(url, timeout=5)
+            self.assertEqual(error.exception.code, 503)
 
     def test_hierarchy_category_scores_are_filtered_and_read_only(self):
         route = self.url + '/api/stage-hierarchy/categories'

@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-19 — Committee agendas and weekly forecasts
+
+- Added [committee agendas, party margins and election timing](docs/operations/runs/2026-12-19-stage-agenda.md) to the read-only Stage backtest view. Compare ten models, date and family intervals, and case-level evidence for 33 stage and time combinations.
+- [Named meeting notices](docs/operations/runs/2026-12-19-stage-agenda/weekly.md) helped forecast next-week committee work, with sparse coverage. No stage met the registered improvement rule. No live model changed.
+
 ## 2026-12-19 — Priority, scheduling and coalition results
 
 - Added a read-only [stage comparison](docs/operations/runs/2026-12-19-stage-priority.md) for ten model variants across nine 90-day and two 14-day questions. It includes dated hearings, House floor postings, sponsor and backer history, election timing and reciprocal support.

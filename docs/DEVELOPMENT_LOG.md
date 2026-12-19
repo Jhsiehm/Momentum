@@ -2,6 +2,12 @@
 
 Record each meaningful work batch with its date, changes, validation, and remaining work. Detailed research receipts remain in `docs/operations/`.
 
+## 2026-12-19 — Scored and audited the committee agenda comparison
+
+- Pushed registration 2ab6962 before fitting. Ran 77 new stage fits, a separate weekly comparison and two no-fit replays in network-disabled Docker. [The receipt](operations/runs/2026-12-19-stage-agenda.md) includes every case, feature group, decision and reviewed error. None of 33 stage comparisons passed the 2% rule. Named notices reduced weekly Brier loss by 2.76%, 3.75% and 2.20%, with the last week-clustered interval crossing zero. Live models stayed frozen.
+- Replayed 1,041,050 probabilities, 77 gradients, 396 support flags and 1,584 interval endpoints. All eleven published prediction streams matched. Verified 58 selected errors, eight unavailable slots and 1,240,690 weekly forecasts. Post-score diagnostics showed that every held House gap lay outside training support. More diverse Congresses, timestamped publications and full committee coverage remain open needs.
+- Added a read-only Momentum view and [desktop and mobile checks](operations/runs/2026-12-19-stage-agenda/ui-qa.md). The host ran 1,189 tests with one missing-pilot skip and 18 synthetic matrix warnings. All 85 final focused tests passed normally and optimized in Docker with runtime warnings fatal. The [execution record](operations/runs/2026-12-19-stage-agenda/replay.md) gives the commands and limitations.
+
 ## 2026-12-19 — Registered the committee agenda comparison
 
 - Added the [agenda protocol](research/STAGE_AGENDA_20261219.md), [weekly supplement](operations/runs/2026-12-19-stage-agenda/weekly-protocol.md), source capture, date and family guards, isolated fit and score commands, independent checker and post-lock reporting. The main experiment tests three committee groups and two political groups. The supplement tests named notices against next-week committee action. Both preserve prior evidence and live release gates.

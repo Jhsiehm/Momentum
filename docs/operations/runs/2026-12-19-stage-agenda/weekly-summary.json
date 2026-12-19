@@ -1,0 +1,507 @@
+{
+  "117": {
+    "0": {
+      "base": {
+        "accuracy": 0.9972018927444795,
+        "brier": 0.0027773119329381262,
+        "false_alarms": 0,
+        "logloss": 0.017640520099722758,
+        "mean_p": 0.003137017009923386,
+        "misses": 887
+      },
+      "brier_delta": -2.5706727572582383e-08,
+      "changed": 211861,
+      "enhanced": {
+        "accuracy": 0.9972018927444795,
+        "brier": 0.0027772862262105537,
+        "false_alarms": 0,
+        "logloss": 0.017657547723564815,
+        "mean_p": 0.0029752702768838226,
+        "misses": 887
+      },
+      "events": 887,
+      "n": 317000,
+      "prevalence": 0.0027981072555205047
+    },
+    "1": {
+      "base": {
+        "accuracy": 0.792,
+        "brier": 0.20690986967985306,
+        "false_alarms": 0,
+        "logloss": 1.2505565664054026,
+        "mean_p": 0.012923703556988844,
+        "misses": 26
+      },
+      "brier_delta": -0.13225739662078465,
+      "changed": 116,
+      "enhanced": {
+        "accuracy": 0.832,
+        "brier": 0.07465247305906841,
+        "false_alarms": 0,
+        "logloss": 0.30289839886772213,
+        "mean_p": 0.18426125213678676,
+        "misses": 21
+      },
+      "events": 26,
+      "n": 125,
+      "prevalence": 0.208
+    },
+    "2": {
+      "changed": 0,
+      "events": 0,
+      "n": 0,
+      "prevalence": null
+    },
+    "3": {
+      "changed": 0,
+      "events": 0,
+      "n": 0,
+      "prevalence": null
+    },
+    "4": {
+      "base": {
+        "accuracy": 0.05882352941176472,
+        "brier": 0.9160178542638543,
+        "false_alarms": 0,
+        "logloss": 4.230379828283053,
+        "mean_p": 0.013768932225083548,
+        "misses": 16
+      },
+      "brier_delta": -0.52128275769423,
+      "changed": 17,
+      "enhanced": {
+        "accuracy": 0.05882352941176472,
+        "brier": 0.39473509656962424,
+        "false_alarms": 0,
+        "logloss": 0.995634701611962,
+        "mean_p": 0.35823503447069327,
+        "misses": 16
+      },
+      "events": 16,
+      "n": 17,
+      "prevalence": 0.9411764705882353
+    },
+    "5": {
+      "changed": 0,
+      "events": 0,
+      "n": 0,
+      "prevalence": null
+    },
+    "6": {
+      "changed": 0,
+      "events": 0,
+      "n": 0,
+      "prevalence": null
+    },
+    "7": {
+      "changed": 0,
+      "events": 0,
+      "n": 0,
+      "prevalence": null
+    },
+    "all": {
+      "base": {
+        "accuracy": 0.9970707128037283,
+        "brier": 0.002906722918988511,
+        "false_alarms": 0,
+        "logloss": 0.018352286671250287,
+        "mean_p": 0.003141444296050869,
+        "misses": 929
+      },
+      "brier_delta": -8.009702433308102e-05,
+      "changed": 211994,
+      "enhanced": {
+        "accuracy": 0.9970864786121043,
+        "brier": 0.00282662589465543,
+        "false_alarms": 0,
+        "logloss": 0.01782239727994368,
+        "mean_p": 0.003065766533209955,
+        "misses": 924
+      },
+      "events": 929,
+      "family_ci95": [
+        -0.00010633812493787761,
+        -5.385592372828442e-05
+      ],
+      "family_clusters": 5018,
+      "n": 317142,
+      "prevalence": 0.0029292871962717016,
+      "week_ci95": [
+        -0.00014729970924353927,
+        -1.2894339422622769e-05
+      ],
+      "week_clusters": 103
+    },
+    "named": {
+      "base": {
+        "accuracy": 0.704225352112676,
+        "brier": 0.29180307910188136,
+        "false_alarms": 0,
+        "logloss": 1.607295970996389,
+        "mean_p": 0.01302489290457764,
+        "misses": 42
+      },
+      "brier_delta": -0.17883085534084497,
+      "changed": 133,
+      "enhanced": {
+        "accuracy": 0.7394366197183099,
+        "brier": 0.1129722237610364,
+        "false_alarms": 0,
+        "logloss": 0.3858316182103422,
+        "mean_p": 0.2050890993176066,
+        "misses": 37
+      },
+      "events": 42,
+      "n": 142,
+      "prevalence": 0.29577464788732394
+    }
+  },
+  "118": {
+    "0": {
+      "base": {
+        "accuracy": 0.9973318850285003,
+        "brier": 0.002643081813945332,
+        "false_alarms": 0,
+        "logloss": 0.01654529297376507,
+        "mean_p": 0.0029281492033782154,
+        "misses": 1518
+      },
+      "brier_delta": -4.96437272970874e-07,
+      "changed": 339819,
+      "enhanced": {
+        "accuracy": 0.9973318850285003,
+        "brier": 0.002642585376672361,
+        "false_alarms": 0,
+        "logloss": 0.01650703461668729,
+        "mean_p": 0.0027812420192302985,
+        "misses": 1518
+      },
+      "events": 1518,
+      "n": 568941,
+      "prevalence": 0.002668114971499681
+    },
+    "1": {
+      "base": {
+        "accuracy": 0.48913043478260865,
+        "brier": 0.5034056677857762,
+        "false_alarms": 0,
+        "logloss": 2.74268321069531,
+        "mean_p": 0.008053505164513173,
+        "misses": 47
+      },
+      "brier_delta": -0.28351977546760176,
+      "changed": 88,
+      "enhanced": {
+        "accuracy": 0.5760869565217391,
+        "brier": 0.21988589231817446,
+        "false_alarms": 1,
+        "logloss": 0.6892451252785248,
+        "mean_p": 0.26285567115444536,
+        "misses": 38
+      },
+      "events": 47,
+      "n": 92,
+      "prevalence": 0.5108695652173914
+    },
+    "2": {
+      "base": {
+        "accuracy": 0.0,
+        "brier": 0.9740898707412116,
+        "false_alarms": 0,
+        "logloss": 4.925458020040415,
+        "mean_p": 0.013093577193201126,
+        "misses": 20
+      },
+      "brier_delta": -0.060118936272135604,
+      "changed": 7,
+      "enhanced": {
+        "accuracy": 0.0,
+        "brier": 0.913970934469076,
+        "false_alarms": 0,
+        "logloss": 3.756916135178874,
+        "mean_p": 0.04474754371862079,
+        "misses": 20
+      },
+      "events": 20,
+      "n": 20,
+      "prevalence": 1.0
+    },
+    "3": {
+      "changed": 0,
+      "events": 0,
+      "n": 0,
+      "prevalence": null
+    },
+    "4": {
+      "base": {
+        "accuracy": 0.3076923076923077,
+        "brier": 0.6852415198551451,
+        "false_alarms": 0,
+        "logloss": 3.942422363364283,
+        "mean_p": 0.006667368942231447,
+        "misses": 99
+      },
+      "brier_delta": -0.24472846256267006,
+      "changed": 94,
+      "enhanced": {
+        "accuracy": 0.3076923076923077,
+        "brier": 0.4405130572924751,
+        "false_alarms": 0,
+        "logloss": 1.8315894076948513,
+        "mean_p": 0.2098136401256391,
+        "misses": 99
+      },
+      "events": 99,
+      "n": 143,
+      "prevalence": 0.6923076923076923
+    },
+    "5": {
+      "changed": 0,
+      "events": 0,
+      "n": 0,
+      "prevalence": null
+    },
+    "6": {
+      "changed": 0,
+      "events": 0,
+      "n": 0,
+      "prevalence": null
+    },
+    "7": {
+      "changed": 0,
+      "events": 0,
+      "n": 0,
+      "prevalence": null
+    },
+    "all": {
+      "base": {
+        "accuracy": 0.997041440909634,
+        "brier": 0.002929645089737572,
+        "false_alarms": 0,
+        "logloss": 0.01814471279406931,
+        "mean_p": 0.00293027421783875,
+        "misses": 1684
+      },
+      "brier_delta": -0.00010991786965022917,
+      "changed": 340008,
+      "enhanced": {
+        "accuracy": 0.9970554958221772,
+        "brier": 0.0028197272200873426,
+        "false_alarms": 1,
+        "logloss": 0.017203204065703977,
+        "mean_p": 0.002876765892278656,
+        "misses": 1675
+      },
+      "events": 1684,
+      "family_ci95": [
+        -0.0001312530794956992,
+        -8.858265980475916e-05
+      ],
+      "family_clusters": 7701,
+      "n": 569196,
+      "prevalence": 0.00295855909036606,
+      "week_ci95": [
+        -0.00018918915710764016,
+        -3.0646582192818183e-05
+      ],
+      "week_clusters": 102
+    },
+    "named": {
+      "base": {
+        "accuracy": 0.34901960784313724,
+        "brier": 0.6422927693741237,
+        "false_alarms": 0,
+        "logloss": 3.5866761323367453,
+        "mean_p": 0.007671481481326785,
+        "misses": 166
+      },
+      "brier_delta": -0.24424458123499554,
+      "changed": 189,
+      "enhanced": {
+        "accuracy": 0.3803921568627451,
+        "brier": 0.3980481881391282,
+        "false_alarms": 1,
+        "logloss": 1.570455527566923,
+        "mean_p": 0.21600401238646202,
+        "misses": 157
+      },
+      "events": 166,
+      "n": 255,
+      "prevalence": 0.6509803921568628
+    }
+  },
+  "119": {
+    "0": {
+      "base": {
+        "accuracy": 0.9967281883931143,
+        "brier": 0.003241724664824243,
+        "false_alarms": 0,
+        "logloss": 0.020132673950613276,
+        "mean_p": 0.0032456868733351614,
+        "misses": 1159
+      },
+      "brier_delta": -5.704560499379153e-07,
+      "changed": 172120,
+      "enhanced": {
+        "accuracy": 0.9967281883931143,
+        "brier": 0.003241154208774305,
+        "false_alarms": 0,
+        "logloss": 0.02015864313257186,
+        "mean_p": 0.0030916563917898162,
+        "misses": 1159
+      },
+      "events": 1159,
+      "n": 354238,
+      "prevalence": 0.003271811606885766
+    },
+    "1": {
+      "base": {
+        "accuracy": 0.5531914893617021,
+        "brier": 0.44178949830995384,
+        "false_alarms": 0,
+        "logloss": 2.415597720746697,
+        "mean_p": 0.00790178628713562,
+        "misses": 21
+      },
+      "brier_delta": -0.30186389775101863,
+      "changed": 36,
+      "enhanced": {
+        "accuracy": 0.6170212765957447,
+        "brier": 0.13992560055893521,
+        "false_alarms": 0,
+        "logloss": 0.399744381413746,
+        "mean_p": 0.25004184894358045,
+        "misses": 18
+      },
+      "events": 21,
+      "n": 47,
+      "prevalence": 0.44680851063829785
+    },
+    "2": {
+      "base": {
+        "accuracy": 0.02777777777777779,
+        "brier": 0.9522887891608577,
+        "false_alarms": 0,
+        "logloss": 5.037072884450107,
+        "mean_p": 0.010323315258140077,
+        "misses": 35
+      },
+      "brier_delta": -0.014335793188109847,
+      "changed": 3,
+      "enhanced": {
+        "accuracy": 0.02777777777777779,
+        "brier": 0.9379529959727478,
+        "false_alarms": 0,
+        "logloss": 4.743834221985559,
+        "mean_p": 0.017865704992999137,
+        "misses": 35
+      },
+      "events": 35,
+      "n": 36,
+      "prevalence": 0.9722222222222222
+    },
+    "3": {
+      "changed": 0,
+      "events": 0,
+      "n": 0,
+      "prevalence": null
+    },
+    "4": {
+      "base": {
+        "accuracy": 0.29032258064516125,
+        "brier": 0.701990103709848,
+        "false_alarms": 0,
+        "logloss": 3.880085725927452,
+        "mean_p": 0.00689715943157285,
+        "misses": 22
+      },
+      "brier_delta": -0.38688882714632716,
+      "changed": 27,
+      "enhanced": {
+        "accuracy": 0.29032258064516125,
+        "brier": 0.3151012765635209,
+        "false_alarms": 0,
+        "logloss": 0.8300384528278116,
+        "mean_p": 0.3293827322779612,
+        "misses": 22
+      },
+      "events": 22,
+      "n": 31,
+      "prevalence": 0.7096774193548387
+    },
+    "5": {
+      "changed": 0,
+      "events": 0,
+      "n": 0,
+      "prevalence": null
+    },
+    "6": {
+      "changed": 0,
+      "events": 0,
+      "n": 0,
+      "prevalence": null
+    },
+    "7": {
+      "changed": 0,
+      "events": 0,
+      "n": 0,
+      "prevalence": null
+    },
+    "all": {
+      "base": {
+        "accuracy": 0.996509120874159,
+        "brier": 0.003457438529663604,
+        "false_alarms": 0,
+        "logloss": 0.021297773200479653,
+        "mean_p": 0.0032473429298654198,
+        "misses": 1237
+      },
+      "brier_delta": -7.591130458096083e-05,
+      "changed": 172186,
+      "enhanced": {
+        "accuracy": 0.9965175870321037,
+        "brier": 0.003381527225082643,
+        "false_alarms": 0,
+        "logloss": 0.020759737876325034,
+        "mean_p": 0.0031544570762845094,
+        "misses": 1234
+      },
+      "events": 1237,
+      "family_ci95": [
+        -9.964455367388546e-05,
+        -5.2178055488036204e-05
+      ],
+      "family_clusters": 6032,
+      "n": 354352,
+      "prevalence": 0.003490879125840972,
+      "week_ci95": [
+        -0.00015512260129961372,
+        3.29999213769204e-06
+      ],
+      "week_clusters": 100
+    },
+    "named": {
+      "base": {
+        "accuracy": 0.3157894736842105,
+        "brier": 0.673756105661087,
+        "false_alarms": 0,
+        "logloss": 3.6416699492899083,
+        "mean_p": 0.008393291641817307,
+        "misses": 78
+      },
+      "brier_delta": -0.23418636307549046,
+      "changed": 66,
+      "enhanced": {
+        "accuracy": 0.3421052631578947,
+        "brier": 0.43956974258559656,
+        "false_alarms": 0,
+        "logloss": 1.8885720171542826,
+        "mean_p": 0.1982982191290617,
+        "misses": 75
+      },
+      "events": 78,
+      "n": 114,
+      "prevalence": 0.6842105263157895
+    }
+  }
+}

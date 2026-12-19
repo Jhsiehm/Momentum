@@ -1,5 +1,6 @@
 import {icon} from './icons.js';
 import {priorityComparison} from './stage-priority.js';
+import {agendaComparison} from './stage-agenda.js';
 
 const count = n => Number.isInteger(n) ? n.toLocaleString('en-US') : 'Unavailable';
 const decimal = (n, digits = 5) => Number.isFinite(n) ? n.toFixed(digits) : 'Unavailable';
@@ -553,6 +554,9 @@ export function createStageBacktest({api, $, esc, state, switchPage}) {
         <button type="button" class="secondary" id="show-original">Original study</button>
         <button type="button" class="secondary" id="show-categories">Policy and topics</button>
       </div></header>
+      <details class="research-tools" id="stage-agenda">
+        <summary>Committee agendas, party margins and elections</summary><div></div>
+      </details>
       <details class="research-tools" id="stage-priority">
         <summary>Priority, scheduling and coalition results</summary><div></div>
       </details>
@@ -579,7 +583,9 @@ export function createStageBacktest({api, $, esc, state, switchPage}) {
       panel.querySelector('summary').focus({preventScroll:true});
       panel.scrollIntoView({block:'start'});
     };
-    priorityComparison({api, $, esc, current, count, decimal, change, interval, table});
+    const studyTools = {api, $, esc, current, count, decimal, change, interval, table};
+    agendaComparison(studyTools);
+    priorityComparison(studyTools);
     comparisons(current);
     categoryScores(current);
     bodySearch(current);

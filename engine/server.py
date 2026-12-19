@@ -210,11 +210,37 @@ class Handler(BaseHTTPRequestHandler):
                 except (ValueError, OSError, csv.Error):
                     self.respond({'error': 'The saved category scores could not be read.'}, 503)
                 return
-            if path == '/api/stage-priority':
-                summary = ROOT / 'docs/operations/runs/2026-12-19-stage-priority/summary.json'
+            if path == '/api/stage-agenda/weekly':
+                summary = ROOT / 'docs/operations/runs/2026-12-19-stage-agenda/weekly-summary.json'
                 try:
                     report = json.loads(summary.read_text(encoding='utf-8'))
-                    if (not isinstance(report, dict) or report.get('version') != 'stage-priority-v1'
+                    groups = {'all', 'named', *(str(i) for i in range(8))}
+                    if not isinstance(report, dict) or set(report) != {'117', '118', '119'}:
+                        raise ValueError
+                    for term in report.values():
+                        if not isinstance(term, dict) or set(term) != groups:
+                            raise ValueError
+                        for row in term.values():
+                            if (not isinstance(row, dict) or type(row.get('n')) is not int
+                                    or type(row.get('events')) is not int or not 0 <= row['events'] <= row['n']
+                                    or row['n'] and any(not isinstance(row.get(k), dict) for k in ('base', 'enhanced'))):
+                                raise ValueError
+                    self.respond(report)
+                except FileNotFoundError:
+                    self.respond({'error': 'The weekly agenda study is unavailable in this checkout.'}, 404)
+                except (ValueError, OSError):
+                    self.respond({'error': 'The saved weekly results could not be read.'}, 503)
+                return
+            if path in ('/api/stage-priority', '/api/stage-agenda'):
+                study = 'agenda' if path == '/api/stage-agenda' else 'priority'
+                summary = ROOT / f'docs/operations/runs/2026-12-19-stage-{study}/summary.json'
+                long_ids, short_ids = (('fresh', 'returning', 'prior119', 'historical'), ('late', 'autumn'))
+                if study == 'agenda':
+                    long_ids = ('119', '118', '117')
+                    short_ids = tuple(term + '-short' for term in long_ids)
+                try:
+                    report = json.loads(summary.read_text(encoding='utf-8'))
+                    if (not isinstance(report, dict) or report.get('version') != f'stage-{study}-v1'
                             or report.get('mode') != 'retrospective' or report.get('release_eligible') is not False
                             or not isinstance(report.get('cohorts'), list)):
                         raise ValueError
@@ -223,9 +249,9 @@ class Handler(BaseHTTPRequestHandler):
                         if not isinstance(group, dict) or not isinstance(group.get('stages'), list):
                             raise ValueError
                         name = group.get('id')
-                        if name in ('fresh', 'returning', 'prior119', 'historical'):
+                        if name in long_ids:
                             days, targets = 90, STAGE_TARGETS
-                        elif name in ('late', 'autumn'):
+                        elif name in short_ids:
                             days, targets = 14, ('short_intro', 'short_committee')
                         else:
                             raise ValueError
@@ -241,9 +267,9 @@ class Handler(BaseHTTPRequestHandler):
                             used.add(stage['id'])
                     self.respond(report)
                 except FileNotFoundError:
-                    self.respond({'error': 'The priority study is unavailable in this checkout.'}, 404)
+                    self.respond({'error': f'The {study} study is unavailable in this checkout.'}, 404)
                 except (ValueError, OSError):
-                    self.respond({'error': 'The saved priority comparison could not be read.'}, 503)
+                    self.respond({'error': f'The saved {study} comparison could not be read.'}, 503)
                 return
             if path == '/api/stage-hierarchy':
                 summary = ROOT / 'docs/operations/runs/2026-12-19-stage-hierarchy/summary.json'
@@ -444,6 +470,7 @@ class Handler(BaseHTTPRequestHandler):
         try:
             path, args, dataset, cutoff = self.context()
             if path in ('/api/stage-backtest', '/api/stage-categories', '/api/stage-hierarchy', '/api/stage-priority',
+                        '/api/stage-agenda', '/api/stage-agenda/weekly',
                         '/api/stage-hierarchy/categories', '/api/stage-hierarchy/mentions'):
                 self.respond({'error': 'This historical report is read-only.'}, 405)
                 return
