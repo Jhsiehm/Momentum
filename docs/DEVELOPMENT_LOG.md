@@ -2,6 +2,11 @@
 
 Record each meaningful work batch with its date, changes, validation, and remaining work. Detailed research receipts remain in `docs/operations/`.
 
+## 2026-12-19 — Registered the committee recall comparison
+
+- Froze the [paired protocol](research/COMMITTEE_RECALL_20261219.md), the [registration](operations/runs/2026-12-19-committee-recall/registration.json), lookup, Docker runner and [independent review plan](operations/runs/2026-12-19-committee-recall/review-preflight.md). Reuse the 36,182 previously evaluated bills and disclose earlier exposure. The primary test holds the weekly budget fixed within the earlier exclusion subset.
+- Offline preparation reconciled 204,898 runs, 2,215,795 evaluation weeks and 2,570,147 training weeks. Reviewed code and registration, ran 19 synthetic tests in normal and optimized Docker and checked the digest. No committee model fit or scoring yet. Separately estimated the registered new-bill arrival table on completed terms, pending ledger integration and live checks.
+
 ## 2026-12-19 — Fixed the new-bill observation and fitting rules
 
 - Registered [bill-freeze-v1](research/BILL_FREEZE_20261219.md), its separate H.R. and S. census, actual issuance clock, three research targets, closed historical terms and 270 probability cells. Preserved all existing certification gates.
