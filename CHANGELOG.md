@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-19 — Priority, scheduling and coalition results
+
+- Added a read-only [stage comparison](docs/operations/runs/2026-12-19-stage-priority.md) for ten model variants across nine 90-day and two 14-day questions. It includes dated hearings, House floor postings, sponsor and backer history, election timing and reciprocal support.
+- Published [all paired results](docs/operations/runs/2026-12-19-stage-priority/comparisons.md) and the [research register](docs/research/STAGE_STUDIES.md). Neither expanded model qualified on new families. The audit retained two spurious notice flags and the UI identifies the lack of variation. No live model changed.
+
 ## 2026-12-19 — Stage-specific hierarchical forecasts and bill text search
 
 - Added a read-only [four-model comparison](docs/operations/runs/2026-12-19-stage-hierarchy.md) with 20,615 new-family evaluations and a separate replay of 76,379 earlier test observations. No candidate cleared the practical benchmark. Live forecasts are unchanged.

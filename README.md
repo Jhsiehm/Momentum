@@ -6,6 +6,8 @@ Momentum brings official-source imports, bill collections, research conversation
 
 ## Current research priority
 
+Open **More tools → Stage backtest → Priority, scheduling and coalition results** for the [latest Docker comparison](docs/operations/runs/2026-12-19-stage-priority.md). Neither expanded model cleared the improvement threshold on new bill families. Most of the early scheduling gain came from a handful of bills handled together. The [study register](docs/research/STAGE_STUDIES.md) links the methods, paired results, error reviews, numerical exceptions and next hypotheses. Live forecasts are unchanged.
+
 Open **More tools → Stage backtest** to [compare four models on 6,402 new-family bills](docs/operations/runs/2026-12-19-stage-hierarchy.md). Neither hierarchy met the improvement benchmark. Search scores by stage, policy, bill type, geography or action. The [bill text search](docs/operations/runs/2026-12-19-stage-hierarchy/topics.md) finds country and action mentions in the same legislative version, with an introduced-text filter and links to Congress.gov. These mentions do not establish the bill’s position or target.
 
 Explore **Policy and topic comparisons** in the Stage backtest view. The [policy analysis](docs/operations/runs/2026-12-18-policy-atlas.md) covers 56,606 introductions and separates initial movement, first passage, both chambers and enactment. Search and filter by policy, type, industry or public domain, sector, topic and committee. The [review](docs/operations/runs/2026-12-18-policy-atlas/label-review.md) documents classification mistakes and incomplete subject indexing.

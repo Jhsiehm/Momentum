@@ -1,0 +1,130 @@
+{
+  "bills": {
+    "test": 32588,
+    "train": 11279
+  },
+  "by_role": {
+    "autumn": 3156,
+    "fresh": 2101,
+    "historical": 76379,
+    "late": 776,
+    "prior119": 20615,
+    "returning": 1102,
+    "train": 47544
+  },
+  "dispositions": {
+    "committee": {
+      "absent checkpoint": 15388,
+      "advanced already": 1,
+      "earlier checkpoint": 1874,
+      "earlier family": 74,
+      "fresh": 41,
+      "incomplete": 153,
+      "previous study": 56626,
+      "returning": 97
+    },
+    "committee_next": {
+      "absent checkpoint": 15388,
+      "advanced already": 1,
+      "earlier checkpoint": 1874,
+      "earlier family": 74,
+      "fresh": 41,
+      "incomplete": 153,
+      "previous study": 56626,
+      "returning": 97
+    },
+    "day30": {
+      "date boundary": 1,
+      "earlier checkpoint": 13760,
+      "earlier family": 501,
+      "early passage": 7,
+      "fresh": 541,
+      "incomplete": 2186,
+      "previous study": 56626,
+      "returning": 632
+    },
+    "first": {
+      "absent checkpoint": 16505,
+      "earlier checkpoint": 772,
+      "earlier family": 40,
+      "fresh": 1,
+      "incomplete": 268,
+      "previous study": 56626,
+      "returning": 42
+    },
+    "floor": {
+      "absent checkpoint": 16483,
+      "earlier checkpoint": 788,
+      "earlier family": 3,
+      "fresh": 1,
+      "incomplete": 271,
+      "previous study": 56626,
+      "returning": 5,
+      "same day": 77
+    },
+    "intro": {
+      "earlier checkpoint": 14512,
+      "earlier family": 347,
+      "fresh": 738,
+      "incomplete": 1917,
+      "previous study": 56626,
+      "returning": 113,
+      "same day": 1
+    },
+    "intro_next": {
+      "earlier checkpoint": 14512,
+      "earlier family": 347,
+      "fresh": 738,
+      "incomplete": 1917,
+      "previous study": 56626,
+      "returning": 113,
+      "same day": 1
+    },
+    "resolve": {
+      "absent checkpoint": 17597,
+      "earlier checkpoint": 8,
+      "incomplete": 22,
+      "previous study": 56626,
+      "returning": 1
+    },
+    "second": {
+      "absent checkpoint": 17332,
+      "earlier checkpoint": 84,
+      "earlier family": 7,
+      "incomplete": 203,
+      "previous study": 56626,
+      "returning": 2
+    },
+    "short_committee": {
+      "absent checkpoint": 64259,
+      "autumn": 348,
+      "before late period": 2087,
+      "duplicate": 376,
+      "earlier family": 110,
+      "incomplete": 30,
+      "late": 12,
+      "later family": 1225,
+      "outside autumn": 3536,
+      "previous 119 family": 70,
+      "prior publication": 125,
+      "reserved or missing introduction": 25,
+      "same day or earlier": 69,
+      "train": 1982
+    },
+    "short_intro": {
+      "autumn": 2808,
+      "before late period": 15706,
+      "duplicate": 4378,
+      "earlier family": 1010,
+      "incomplete": 948,
+      "late": 764,
+      "later family": 10238,
+      "outside autumn": 27445,
+      "previous 119 family": 114,
+      "prior publication": 332,
+      "reserved or missing introduction": 25,
+      "same day or earlier": 203,
+      "train": 10283
+    }
+  }
+}

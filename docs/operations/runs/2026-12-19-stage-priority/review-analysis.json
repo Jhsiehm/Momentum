@@ -1,0 +1,40 @@
+{
+  "cases": 104129,
+  "checker_sha256": "7967e552e3d317927c59f251021f867145e74c4abb8ca71a6bf43594382d7d68",
+  "fits": 0,
+  "forecast_lock_sha256": "eb95f7fd95b77b49dea843d45485a43c59c40bcfcd42effc2d9d0fd486658cf7",
+  "helper_sha256": "f1b43170f07151062a30cfe642e219a22fba9530256925969516b39ee5d85df8",
+  "independent_validation": false,
+  "max_absolute_error": {
+    "brier_reduction": 6.370771965524824e-16,
+    "current_brier": 1.1102230246251565e-16,
+    "current_expected": 2.2737367544323206e-13,
+    "difference": 3.677613769070831e-16,
+    "expected_stalls": 1.8189894035458565e-12,
+    "full_brier": 1.1102230246251565e-16,
+    "full_expected": 4.547473508864641e-13,
+    "hierarchy_brier": 1.6653345369377348e-16,
+    "hierarchy_expected": 4.547473508864641e-13,
+    "mean_absolute_shift": 4.440892098500626e-16,
+    "recommended_brier": 1.1102230246251565e-16,
+    "recommended_expected": 4.547473508864641e-13,
+    "se": 6.938893903907228e-18,
+    "seasonal_brier": 2.220446049250313e-16,
+    "seasonal_expected": 2.2737367544323206e-13,
+    "standardized_slope": 0.0
+  },
+  "nonempty_windows": 38,
+  "release_eligible": false,
+  "rows": {
+    "reciprocity": 76,
+    "strata": 11049,
+    "variables": 2128
+  },
+  "scope": "Arithmetic and joins on supplied evidence. No independent role or event adjudication, causal claim, or validation of residual uncertainty in sparse overlap cells.",
+  "sha256": {
+    "reciprocity": "088e5325fb10485d781b9103a79725ac6a6c5813e8c4fc8db2080bf7111c799f",
+    "strata": "479a9f74baed4554e9fb986ceff299e910fa1cd81eb7953edd3da380e8d8f87d",
+    "variables": "023147ebb8930cc161225c47e3382a4c5cafca9e74fb98b9feebc8db545bf590"
+  },
+  "status": "reconciled"
+}

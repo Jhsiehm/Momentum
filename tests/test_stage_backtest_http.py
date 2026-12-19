@@ -19,7 +19,7 @@ class StageBacktestHTTPTests(unittest.TestCase):
         self.addCleanup(tmp.cleanup)
         root = Path(tmp.name).resolve()
         (root / 'web').mkdir()
-        for asset in ('index.html', 'stage-backtest.js'):
+        for asset in ('index.html', 'stage-backtest.js', 'stage-priority.js'):
             (root / 'web' / asset).write_bytes((server.ROOT / 'web' / asset).read_bytes())
         self.path = root / 'docs/operations/runs/2026-12-18-stage-backtest/summary.json'
         self.path.parent.mkdir(parents=True)
@@ -113,7 +113,40 @@ class StageBacktestHTTPTests(unittest.TestCase):
             self.assertIn('data-page="stage-backtest"', tools)
             self.assertEqual(page.count('data-page="stage-backtest"'), 1)
         with urlopen(self.url + '/stage-backtest.js', timeout=5) as response:
-            self.assertIn('createStageBacktest', response.read().decode())
+            content = response.read().decode()
+            self.assertIn('createStageBacktest', content)
+            self.assertIn('stage-priority.js', content)
+        with urlopen(self.url + '/stage-priority.js', timeout=5) as response:
+            self.assertIn('priorityComparison', response.read().decode())
+
+    def test_priority_report_is_read_only_and_checks_cohort_windows(self):
+        url = self.url + '/api/stage-priority'
+        path = self.path.parent.parent / '2026-12-19-stage-priority/summary.json'
+        path.parent.mkdir()
+        for request, status in [(url, 404), (Request(url, data=b'{}'), 405)]:
+            with self.subTest(status=status), self.assertRaises(HTTPError) as error:
+                urlopen(request, timeout=5)
+            self.assertEqual(error.exception.code, status)
+        stage = dict(id='intro_next', n=0, events=0, arms={'current': None}, contrasts={})
+        fresh = dict(id='fresh', days=90, stages=[stage])
+        late = dict(id='late', days=14, stages=[dict(stage, id='short_intro')])
+        report = dict(version='stage-priority-v1', mode='retrospective',
+                      release_eligible=False, cohorts=[fresh, late])
+        path.write_text(json.dumps(report))
+        path.with_name('private.json').write_text('{"secret": true}')
+        with urlopen(url + '?file=private.json&dataset=official', timeout=5) as response:
+            self.assertEqual(response.headers['Cache-Control'], 'no-store')
+            self.assertEqual(json.load(response), report)
+        for change in [dict(version='unexpected'), dict(mode='live'), dict(release_eligible=True),
+                       dict(cohorts=None), dict(cohorts=[fresh, fresh]), dict(cohorts=[dict(late, days=90)]),
+                       dict(cohorts=[dict(fresh, stages=[stage, stage])]),
+                       dict(cohorts=[dict(late, stages=[stage])]), dict(cohorts=[dict(late, id='unlisted')]),
+                       dict(cohorts=[dict(fresh, stages=[dict(stage, arms=[])])])]:
+            path.write_text(json.dumps(dict(report, **change)))
+            with self.subTest(change=change), self.assertRaises(HTTPError) as error:
+                urlopen(url, timeout=5)
+            self.assertEqual(error.exception.code, 503)
+            self.assertNotIn(str(path), error.exception.read().decode())
 
     def test_hierarchy_category_scores_are_filtered_and_read_only(self):
         route = self.url + '/api/stage-hierarchy/categories'

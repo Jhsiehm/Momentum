@@ -1,0 +1,29 @@
+{
+  "files": {
+    "data/priority-20261219/run1/fit/committee/model.json": "c86acea78bf2e512323fb213abc1461cd90d29dea4939c8738e5aa9650dbe057",
+    "data/priority-20261219/run1/fit/committee/predictions.jsonl": "3d0e4abb8fd8fc4ac32dbea2619316e9a6318ba7c9639bf82e39cbb831a22ff7",
+    "data/priority-20261219/run1/fit/committee_next/model.json": "9d0219c5226c4b973551b431e01433ecf643f8822b13ceb11d08bef94d4cfe5d",
+    "data/priority-20261219/run1/fit/committee_next/predictions.jsonl": "3f565b45ab258d3582f15f8efc0166d9cd3e2fa472b99e957f9e76c370b64f7b",
+    "data/priority-20261219/run1/fit/day30/model.json": "f0519cb8de1f4d0b371297c274181945815355234e6634a88ebf56b3bded7df8",
+    "data/priority-20261219/run1/fit/day30/predictions.jsonl": "785c407816f8494048bec9aa667632422e868eff18402f510f6efed110a09f85",
+    "data/priority-20261219/run1/fit/first/model.json": "ef1a7fb3eb654619962ccb163fc81fd988733f8f2915589aef8627ff7ce94c6f",
+    "data/priority-20261219/run1/fit/first/predictions.jsonl": "11658f92e03c7122faa12471c7967d9604682df330a8e6fb2f5551de8980d046",
+    "data/priority-20261219/run1/fit/floor/model.json": "388a343cd7fd56395927ff8e7427e9004ccd02e133eed22abed7169a578bf879",
+    "data/priority-20261219/run1/fit/floor/predictions.jsonl": "b0667861d0b2e45ffaf5e9bc601fbd38541638e6bc7f69ba107fbc7b57aef036",
+    "data/priority-20261219/run1/fit/hashes.json": "ccd890775b67a0a1ec4618a01a9a3faf3b99962f1dbfa075c2c004f8292db772",
+    "data/priority-20261219/run1/fit/intro/model.json": "e2565b1b5e5421f7bffd1f516318ac5ce4a9f57119d605f4a65b0c9d69d23ccb",
+    "data/priority-20261219/run1/fit/intro/predictions.jsonl": "a5222b0e0176baefb3ff06fceff90549ea22943e1f92f4f9ef6b36ccda2b4590",
+    "data/priority-20261219/run1/fit/intro_next/model.json": "86a0b1eb9f18672315db21f4939b2d009aa5353721e7f5c5c9dda0a6a3bbbacf",
+    "data/priority-20261219/run1/fit/intro_next/predictions.jsonl": "21342f300f688b271b21faabe0184cd9fa1b98a04a897ca2b11f98ff8bbf14c6",
+    "data/priority-20261219/run1/fit/resolve/model.json": "d0d994528ec3224a3061cf1fea92f4b0b7132d771b5780bd8e649c9c30f4d04b",
+    "data/priority-20261219/run1/fit/resolve/predictions.jsonl": "cfdd90e57797c8c22d27b8b15c4070f9a71b0e4919983382a0ddcccbeac2c630",
+    "data/priority-20261219/run1/fit/second/model.json": "1572d7cf165609f65ae36ecf006875c550256d286f17a8ec842ae6c1bb96d669",
+    "data/priority-20261219/run1/fit/second/predictions.jsonl": "05e69f5550fd6813c00ae4fc027316eff2abd32f03abbf687de36e18407b8dc1",
+    "data/priority-20261219/run1/fit/short_committee/model.json": "ebc096b5e1b5f9736c45650708d33fe8291d1eb927acdf325f3a3040e949dc05",
+    "data/priority-20261219/run1/fit/short_committee/predictions.jsonl": "662f11b6185d92fa509bd8a9b3002b7216c62672837e799a17ece8ded23c7349",
+    "data/priority-20261219/run1/fit/short_intro/model.json": "03e701976e22635da3074db68106f810f90bc14a9d8396cab451454a2be295ed",
+    "data/priority-20261219/run1/fit/short_intro/predictions.jsonl": "5506d7b5c006cbfc5c3d12392c24932b53f01db6eb10f6c70db6ddf1c6436ebe"
+  },
+  "registration": "24940848d0fcfe42d487c68111018fd1825ec51d1b53bd3622bb130e9011c446",
+  "utc": "2026-12-19T05:55:08.816473+00:00"
+}

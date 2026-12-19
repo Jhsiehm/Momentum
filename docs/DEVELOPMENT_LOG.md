@@ -2,6 +2,12 @@
 
 Record each meaningful work batch with its date, changes, validation, and remaining work. Detailed research receipts remain in `docs/operations/`.
 
+## 2026-12-19 — Executed and audited the stage priority experiment
+
+- Ran [the registered comparison](operations/runs/2026-12-19-stage-priority.md) after pushing 8a1cc5b. All 92 fits finished once in Docker. The prediction lock preceded scoring. Evaluated 104,129 observations on 32,588 bills with no promotion or protected-evaluation change. Neither candidate cleared a new-family practical screen. A post-result review traced 98.36% of the new first-activity procedure gain to 13 records, including eleven House bills in two same-day referral groups.
+- Retained the [failed first check](operations/runs/2026-12-19-stage-priority/execution/review.txt). The [audit continuation](operations/runs/2026-12-19-stage-priority/review-continuation.json) checked 1,041,290 probabilities, 92 gradients and 988 endpoints, with two floating-point flags for constant House notices. The diagnostic replay reconciled all 13,253 rows. All 60 sampled errors matched the projected dates, with 20 unavailable slots. The public TSVs reproduce all eleven prediction hashes. [Study register](research/STAGE_STUDIES.md) tracks methods, decisions and follow-ups.
+- Added a read-only API, comparison UI and seven-sheet workbook builder. Verified desktop and mobile in Chromium and 735 cached formulas. Native Excel and physical printing remain untested. All 64 focused tests passed normally and optimized in Docker with runtime warnings treated as errors. Host suites ran 1,145 then 1,148 tests with one missing-pilot skip and no failures. Synthetic matrix operations emitted host warnings. The [replay record](operations/runs/2026-12-19-stage-priority/replay.md) includes validation limits and the 18 unmatched rows whose empty TSV fields trigger Git whitespace warnings.
+
 ## 2026-12-19 — Registered priority, procedure and coalition experiment
 
 - Sealed the [protocol](research/STAGE_PRIORITY_20261219.md) and [registration](operations/runs/2026-12-19-stage-priority/registration.json) before fitting. Joined 56 dated features to 151,673 training and unlabeled evaluation checkpoints. Kept nine 90-day questions and added separate short windows for post-election measurement. Fresh later stages remain extremely sparse.

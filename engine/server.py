@@ -210,6 +210,41 @@ class Handler(BaseHTTPRequestHandler):
                 except (ValueError, OSError, csv.Error):
                     self.respond({'error': 'The saved category scores could not be read.'}, 503)
                 return
+            if path == '/api/stage-priority':
+                summary = ROOT / 'docs/operations/runs/2026-12-19-stage-priority/summary.json'
+                try:
+                    report = json.loads(summary.read_text(encoding='utf-8'))
+                    if (not isinstance(report, dict) or report.get('version') != 'stage-priority-v1'
+                            or report.get('mode') != 'retrospective' or report.get('release_eligible') is not False
+                            or not isinstance(report.get('cohorts'), list)):
+                        raise ValueError
+                    seen = set()
+                    for group in report['cohorts']:
+                        if not isinstance(group, dict) or not isinstance(group.get('stages'), list):
+                            raise ValueError
+                        name = group.get('id')
+                        if name in ('fresh', 'returning', 'prior119', 'historical'):
+                            days, targets = 90, STAGE_TARGETS
+                        elif name in ('late', 'autumn'):
+                            days, targets = 14, ('short_intro', 'short_committee')
+                        else:
+                            raise ValueError
+                        if name in seen or group.get('days') != days:
+                            raise ValueError
+                        seen.add(name)
+                        used = set()
+                        for stage in group['stages']:
+                            if (not isinstance(stage, dict) or stage.get('id') not in targets
+                                    or stage['id'] in used or not isinstance(stage.get('arms'), dict)
+                                    or not isinstance(stage.get('contrasts'), dict)):
+                                raise ValueError
+                            used.add(stage['id'])
+                    self.respond(report)
+                except FileNotFoundError:
+                    self.respond({'error': 'The priority study is unavailable in this checkout.'}, 404)
+                except (ValueError, OSError):
+                    self.respond({'error': 'The saved priority comparison could not be read.'}, 503)
+                return
             if path == '/api/stage-hierarchy':
                 summary = ROOT / 'docs/operations/runs/2026-12-19-stage-hierarchy/summary.json'
                 try:
@@ -408,7 +443,7 @@ class Handler(BaseHTTPRequestHandler):
         store = None
         try:
             path, args, dataset, cutoff = self.context()
-            if path in ('/api/stage-backtest', '/api/stage-categories', '/api/stage-hierarchy',
+            if path in ('/api/stage-backtest', '/api/stage-categories', '/api/stage-hierarchy', '/api/stage-priority',
                         '/api/stage-hierarchy/categories', '/api/stage-hierarchy/mentions'):
                 self.respond({'error': 'This historical report is read-only.'}, 405)
                 return

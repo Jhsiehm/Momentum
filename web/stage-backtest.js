@@ -1,4 +1,5 @@
 import {icon} from './icons.js';
+import {priorityComparison} from './stage-priority.js';
 
 const count = n => Number.isInteger(n) ? n.toLocaleString('en-US') : 'Unavailable';
 const decimal = (n, digits = 5) => Number.isFinite(n) ? n.toFixed(digits) : 'Unavailable';
@@ -547,11 +548,14 @@ export function createStageBacktest({api, $, esc, state, switchPage}) {
     root.innerHTML = `<div class="consumer-page research-page stage-backtest">
       <header class="consumer-heading"><div>
         <h1 tabindex="-1">Stage backtest</h1>
-        <p>Compare 90-day predictions on reconstructed records. These retrospective tests leave live forecasts unchanged.</p>
+        <p>Compare predictions over 90 or 14 days on reconstructed records. These retrospective tests leave live forecasts unchanged.</p>
       </div><div class="consumer-actions">
         <button type="button" class="secondary" id="show-original">Original study</button>
         <button type="button" class="secondary" id="show-categories">Policy and topics</button>
       </div></header>
+      <details class="research-tools" id="stage-priority">
+        <summary>Priority, scheduling and coalition results</summary><div></div>
+      </details>
       <details class="research-tools" id="stage-score-search">
         <summary>Search scores by policy, country or action</summary><div></div>
       </details>
@@ -575,6 +579,7 @@ export function createStageBacktest({api, $, esc, state, switchPage}) {
       panel.querySelector('summary').focus({preventScroll:true});
       panel.scrollIntoView({block:'start'});
     };
+    priorityComparison({api, $, esc, current, count, decimal, change, interval, table});
     comparisons(current);
     categoryScores(current);
     bodySearch(current);
