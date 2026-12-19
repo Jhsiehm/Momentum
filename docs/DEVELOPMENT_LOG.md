@@ -2,6 +2,12 @@
 
 Record each meaningful work batch with its date, changes, validation, and remaining work. Detailed research receipts remain in `docs/operations/`.
 
+## 2026-12-19 — Registered priority, procedure and coalition experiment
+
+- Sealed the [protocol](research/STAGE_PRIORITY_20261219.md) and [registration](operations/runs/2026-12-19-stage-priority/registration.json) before fitting. Joined 56 dated features to 151,673 training and unlabeled evaluation checkpoints. Kept nine 90-day questions and added separate short windows for post-election measurement. Fresh later stages remain extremely sparse.
+- All 42 focused synthetic checks passed under normal and optimized offline Docker after adding a missing chamber field to a synthetic case. The independent preflight verified 11 designs and all nine frozen comparators. All 30 selected feature replays agreed. House retrieval covered 304 schedules with 216 HTTP 404s.
+- The initial source extraction succeeded but an unnecessary host-side hard link failed under Python 3.9. Removed it, retained that trial locally and repeated extraction with identical output hashes. A concurrent verification rejected the temporarily absent source during replay and then passed. No real fits or predictive results at registration. A separate code review distinguished checkpoint month from introduction month before sealing.
+
 ## 2026-12-19 — Scored hierarchical models and integrated fine-grained searches
 
 - Executed the [registered experiment](operations/runs/2026-12-19-stage-hierarchy.md) from f0870d2 in isolated Docker. All 27 fits ran once before the prediction lock. Compared four arms on 96,994 bill–target rows. No new model passed the screen. First-activity loss fell 1.96% for hierarchy. Both committee targets and day 30 worsened. No refit, protocol, live model or release change.

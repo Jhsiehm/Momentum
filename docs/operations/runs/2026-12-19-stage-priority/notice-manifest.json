@@ -1,0 +1,1127 @@
+{
+  "bill_ids": 4495,
+  "end": "2026-12-14",
+  "gaps": [
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2017-01-16"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2017-02-20"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2017-04-10"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2017-04-17"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2017-05-08"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2017-05-29"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2017-07-03"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2017-07-31"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2017-08-07"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2017-08-14"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2017-08-21"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2017-08-28"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2017-09-18"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2017-10-16"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2017-11-20"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2017-12-25"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2018-01-01"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2018-01-22"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2018-02-19"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2018-03-26"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2018-04-02"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2018-04-30"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2018-05-28"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2018-07-02"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2018-07-30"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2018-08-06"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2018-08-13"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2018-08-20"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2018-08-27"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2018-09-17"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2018-10-01"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2018-10-08"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2018-10-15"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2018-10-22"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2018-10-29"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2018-11-05"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2018-11-19"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2018-12-24"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2019-02-18"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2019-03-18"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2019-04-15"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2019-04-22"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2019-05-27"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2019-07-01"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2019-07-29"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2019-08-05"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2019-08-12"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2019-08-19"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2019-08-26"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2019-09-02"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2019-09-30"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2019-10-07"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2019-11-04"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2019-11-25"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2019-12-23"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2019-12-30"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2020-01-20"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2020-02-17"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2020-03-16"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2020-03-30"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2020-04-06"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2020-04-13"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2020-04-27"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2020-05-04"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2020-06-01"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2020-06-08"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2020-06-15"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2020-07-06"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2020-07-13"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2020-08-03"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2020-08-10"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2020-08-24"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2020-08-31"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2020-09-07"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2020-10-05"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2020-10-12"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2020-10-19"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2020-10-26"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2020-11-02"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2020-11-09"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2020-11-23"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2021-01-25"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2021-02-08"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2021-02-15"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2021-03-22"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2021-03-29"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2021-04-05"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2021-04-26"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2021-05-03"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2021-05-24"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2021-05-31"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2021-06-07"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2021-07-05"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2021-07-12"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2021-08-02"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2021-08-09"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2021-08-16"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2021-08-30"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2021-09-06"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2021-09-13"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2021-10-04"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2021-11-08"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2021-11-22"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2021-12-20"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2021-12-27"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2022-01-03"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2022-01-24"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2022-02-14"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2022-02-21"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2022-03-21"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2022-04-11"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2022-04-18"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2022-05-02"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2022-05-23"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2022-05-30"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2022-06-27"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2022-07-04"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2022-08-01"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2022-08-15"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2022-08-22"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2022-08-29"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2022-09-05"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2022-10-03"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2022-10-10"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2022-10-17"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2022-10-24"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2022-10-31"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2022-11-07"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2022-11-21"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2022-12-26"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2023-01-16"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2023-02-13"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2023-02-20"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2023-04-03"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2023-04-10"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2023-05-01"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2023-06-26"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2023-07-03"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2023-07-31"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2023-08-07"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2023-08-14"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2023-08-21"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2023-08-28"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2023-09-04"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2023-10-16"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2023-11-20"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2023-12-18"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2023-12-25"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2024-01-01"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2024-01-22"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2024-02-19"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2024-03-25"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2024-04-01"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2024-04-22"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2024-05-27"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2024-06-17"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2024-07-01"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2024-07-15"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2024-08-05"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2024-08-12"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2024-08-19"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2024-08-26"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2024-09-02"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2024-09-30"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2024-10-07"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2024-10-14"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2024-10-21"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2024-10-28"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2024-11-04"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2024-11-25"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2024-12-23"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2025-01-27"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2025-02-17"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2025-03-17"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2025-04-14"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2025-04-21"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2025-05-26"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2025-06-16"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2025-07-28"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2025-08-04"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2025-08-11"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2025-08-18"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2025-08-25"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2025-09-22"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2025-09-29"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2025-10-06"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2025-10-13"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2025-10-20"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2025-10-27"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2025-11-03"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2025-11-24"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2025-12-22"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2025-12-29"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2026-01-26"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2026-02-16"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2026-03-09"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2026-03-30"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2026-04-06"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2026-05-04"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2026-05-25"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2026-06-15"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2026-07-06"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2026-07-27"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2026-08-03"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2026-08-10"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2026-08-17"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2026-08-24"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2026-09-07"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2026-09-21"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2026-09-28"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2026-10-05"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2026-10-12"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2026-10-19"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2026-10-26"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2026-11-02"
+    },
+    {
+      "curl_code": 0,
+      "status": 404,
+      "week": "2026-11-23"
+    }
+  ],
+  "hashes": {
+    "house.tsv": "cae9d488545b0950ea41a9aba316d0aa53540688f4e2ae06aa88a45bcb2c90eb",
+    "items.tsv": "b2d980305e0f1becc8de5c952bd2eacf5dc7df65dcf6cdef48d85b0d50093bd1",
+    "sources.json": "a55e3522aedc7c6d3897e36f7e3599d4ecb36f91b72abd50f427fa0cc07c35b0"
+  },
+  "items": 5631,
+  "later_revision": 758,
+  "notice_rows": 4737,
+  "reasons": {
+    "after_week": 11,
+    "congress_boundary": 21,
+    "eligible": 4749,
+    "missing_or_invalid_timestamp": 9,
+    "no_direct_bill": 841
+  },
+  "removal_dates": 0,
+  "retries": 0,
+  "rows_by_congress": {
+    "115": 1106,
+    "116": 857,
+    "117": 893,
+    "118": 894,
+    "119": 987
+  },
+  "rules": [
+    "One House repository XML snapshot per Monday. HTTP 404 is unavailable evidence, not absence of plans.",
+    "Require a direct floor-item legis-num consisting solely of H.R. or S. plus the number, in a week wholly inside the XML header Congress. Exclude subitems, indirect references and placeholders. A later removal cannot erase a qualifying posting. Removal dates in the item register are informational.",
+    "Use the latest publication of the primary item and its own dated revisions, each verified against the weekly list of releases. The header alone cannot date a bill. Attachments and subitems do not supply the bill number. Record direct attachment timestamps separately and do not use them as publication of the bill listing. A later edit can obscure earlier coverage.",
+    "Date-only source calendar. Require the available date strictly before a prediction checkpoint. Publications later than the scheduled Sunday do not create an advance notice.",
+    "The earliest independently qualifying item per bill and week is retained. Later weeks remain separate.",
+    "A surviving listing may be incomplete, revised or cancelled. No real-time archive of every version, Senate agenda, outcome, bill status or confirmation that consideration occurred is inferred."
+  ],
+  "script": "c71af676060fe87f12cb06689528ec9f383c9fd66cf555af362404d2febd6c6c",
+  "source": "https://docs.house.gov/committee/Help.aspx",
+  "start": "2017-01-02",
+  "status": {
+    "200": 304,
+    "404": 216
+  },
+  "version": "stage-house-floor-v1",
+  "weeks": 520
+}
