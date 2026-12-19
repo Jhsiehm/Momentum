@@ -2,6 +2,11 @@
 
 Record each meaningful work batch with its date, changes, validation, and remaining work. Detailed research receipts remain in `docs/operations/`.
 
+## 2026-12-19 — Fixed the new-bill observation and fitting rules
+
+- Registered [bill-freeze-v1](research/BILL_FREEZE_20261219.md), its separate H.R. and S. census, actual issuance clock, three research targets, closed historical terms and 270 probability cells. Preserved all existing certification gates.
+- Reviewed the estimator and verified both synthetic tests in the pinned offline Docker image. Verified the two current GovInfo directories against the previous 17,628 IDs. No real table has been estimated or issued at registration. Capture, historical fit, recall experiment and live coverage verification remain outstanding.
+
 ## 2026-12-19 — Scored, replayed and surfaced expanded agendas
 
 - After registration 9f44d43 reached GitHub, ran 165 fits in chronological Docker phases. [Full results](operations/runs/2026-12-19-expanded-agenda.md) cover 150,565 windows on 46,971 bills. Two combined 119th passage screens passed. No first-time screen passed. The [post-score exclusion audit](operations/runs/2026-12-19-expanded-agenda/populations.md) found no first-time positives for those passage tests. Results remain retrospective and live predictions are unchanged.
