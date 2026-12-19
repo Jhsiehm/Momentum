@@ -22,6 +22,96 @@ function table(label, headings, rows) {
 }
 
 export function createStageBacktest({api, $, esc, state, switchPage}) {
+  function comparisons(current) {
+    const panel = $('stage-categories');
+    panel.ontoggle = () => {
+      if (!panel.open || !current()) return;
+      panel.ontoggle = null;
+      panel.querySelector('div').innerHTML = `
+        <p>These historical rates follow bills introduced in the 115th–118th Congresses through the
+        end of their own Congress, including bills signed after adjournment. They describe recorded
+        outcomes, separate from the 90-day forecasts. Subject and referral groups overlap.</p>
+        <p class="consumer-muted">Industry, sector and bill type are inferred from metadata. Official subject
+        coverage was selective. Only 7 of the 16,602 bills without subject labels passed their first chamber.</p>
+        <div class="consumer-form atlas-filters">
+          <label>Group by<select id="atlas-dimension">
+            <option value="policy">Policy area</option><option value="bill_type">Bill type</option>
+            <option value="industry">Industry or public domain</option><option value="sector">Sector within industry</option>
+            <option value="topic">Official subject</option><option value="referral">Initial committee code</option>
+            <option value="policy_type">Bill type within policy</option><option value="policy_topic">Subject within policy</option>
+          </select></label>
+          <label>Outcome<select id="atlas-event">
+            <option value="movement">Committee work or further</option><option value="origin">Passed first chamber</option>
+            <option value="both">Passed both chambers</option><option value="law" selected>Became law</option>
+          </select></label>
+          <label>Sort by rate<select id="atlas-order"><option value="high">Highest first</option>
+            <option value="low">Lowest first</option></select></label>
+          <label>Search groups<input id="atlas-query" type="search" placeholder="Name or code"></label>
+          <label class="consumer-check"><input id="atlas-all" type="checkbox">Include smaller and fallback groups</label>
+        </div>
+        <p class="consumer-muted">By default, groups need 200 bills overall, 30 per Congress and 100 bill families.
+        Fallback labels are excluded. Each gap compares the group’s rate with the rate for all bills
+        weighted to match its Congress, chamber and introduction quarter. Gaps are in percentage points.</p>
+        <div class="atlas-paging"><span role="status" id="atlas-status"></span>
+          <button type="button" class="secondary" id="atlas-previous" disabled>Previous</button>
+          <button type="button" class="secondary" id="atlas-next" disabled>Next</button></div>
+        <div id="atlas-rows"></div>
+        <p class="consumer-muted">Each 95% Wilson interval describes one group. It does not adjust for related
+        bills or multiple comparisons. Official policy and subject labels may have been added later.</p>`;
+      const dimension = $('atlas-dimension'), event = $('atlas-event'), order = $('atlas-order');
+      const search = $('atlas-query'), all = $('atlas-all'), status = $('atlas-status'), result = $('atlas-rows');
+      const previous = $('atlas-previous'), next = $('atlas-next'), pageSize = 12;
+      let request = 0, records = null, offset = 0;
+      const rate = value => (100 * Number(value)).toFixed(2) + '%';
+      function draw(start = 0) {
+        if (!records) return;
+        offset = start;
+        const key = event.value, query = search.value.trim().toLowerCase();
+        const direction = order.value === 'low' ? 1 : -1;
+        const hits = records.filter(r => (all.checked || r.rankable === '1') &&
+          (r.parent + ' ' + r.category).toLowerCase().includes(query));
+        hits.sort((a, b) => direction * (a[key + '_rate'] - b[key + '_rate']));
+        const end = Math.min(hits.length, offset + pageSize);
+        previous.disabled = offset === 0;
+        next.disabled = end === hits.length;
+        status.textContent = hits.length ? `Groups ${count(offset + 1)}–${count(end)} of ${count(hits.length)}`
+          : 'No matching groups. Change the search or include smaller groups.';
+        const rows = hits.slice(offset, end).map(r => `<tr>
+          <th scope="row">${r.parent ? `<small>${esc(r.parent)}</small>` : ''}${esc(r.category)}
+            ${r.rankable !== '1' ? '<small class="stage-caution">Outside ranking rules</small>' : ''}</th>
+          <td>${count(Number(r[key + '_events']))} / ${count(Number(r.n))}</td><td>${rate(r[key + '_rate'])}</td>
+          <td>${rate(r[key + '_low'])} to ${rate(r[key + '_high'])}</td>
+          <td>${change(100 * Number(r[key + '_gap']), 2)} pp</td><td>${count(Number(r.families))}</td></tr>`).join('');
+        result.innerHTML = rows ? table('Historical rates by group',
+          ['Group', 'Events / bills', 'Rate', '95% Wilson interval', 'Gap', 'Families'], rows) : '';
+      }
+      async function load() {
+        const id = ++request, name = dimension.value;
+        records = null;
+        previous.disabled = next.disabled = true;
+        result.replaceChildren();
+        status.textContent = 'Loading historical comparisons…';
+        try {
+          const data = await api('stage-categories?dimension=' + encodeURIComponent(name));
+          if (!current() || id !== request) return;
+          if (data.dimension !== name || !Array.isArray(data.rows)) throw new Error('Unexpected comparison data.');
+          records = data.rows;
+          draw();
+        } catch (error) {
+          if (!current() || id !== request) return;
+          status.textContent = '';
+          result.innerHTML = `<p role="alert">${esc(error.message)}</p><button type="button" class="secondary">Try again</button>`;
+          result.querySelector('button').onclick = load;
+        }
+      }
+      dimension.onchange = load;
+      event.onchange = order.onchange = all.onchange = search.oninput = () => draw();
+      previous.onclick = () => draw(offset - pageSize);
+      next.onclick = () => draw(offset + pageSize);
+      load();
+    };
+  }
+
   function overview(stages) {
     const rows = stages.map((s, index) => `<tr>
       <th scope="row"><button type="button" data-stage-index="${index}" aria-pressed="${index === 0}"
@@ -148,6 +238,9 @@ export function createStageBacktest({api, $, esc, state, switchPage}) {
             leaves saved forecasts and the live model unchanged.</p>
             <p class="consumer-muted">Report version · ${esc(version)}</p>
           </details>
+          <details class="research-tools" id="stage-categories">
+            <summary>Policy and topic comparisons</summary><div></div>
+          </details>
         </section>
         <section class="consumer-section" id="stage-detail"></section>
       </div>`;
@@ -163,6 +256,7 @@ export function createStageBacktest({api, $, esc, state, switchPage}) {
         }
       }
       buttons.forEach((b, i) => b.onclick = () => select(i, true));
+      comparisons(current);
       select(0, false);
       root.querySelector('h1').focus({preventScroll: true});
     } catch (error) {

@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-19 — Legislative category comparisons
+
+- Added a searchable historical comparison to the Stage backtest view with eight grouping options, four outcomes, uncertainty, ranking filters and timing-adjusted comparisons.
+- Published the [policy analysis and reproducible case tables](docs/operations/runs/2026-12-18-policy-atlas.md), including dated adverse actions, evidence gaps, independent label review and a separate check of whether policy improved the frozen predictions.
+
 ## 2026-12-18 — Stage prediction backtest
 
 - Added **More tools → Stage backtest** with per-Congress probability scores, threshold errors, feature comparisons, sample warnings and a JSON download.

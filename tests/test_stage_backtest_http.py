@@ -84,3 +84,28 @@ class StageBacktestHTTPTests(unittest.TestCase):
             self.assertEqual(page.count('data-page="stage-backtest"'), 1)
         with urlopen(self.url + '/stage-backtest.js', timeout=5) as response:
             self.assertIn('createStageBacktest', response.read().decode())
+
+    def test_category_filter_is_read_only_and_rejects_bad_files(self):
+        url = self.url + '/api/stage-categories'
+        path = self.path.parent.parent / '2026-12-18-policy-atlas/rates.tsv'
+        path.parent.mkdir()
+        for address, status in [(url + '?dimension=../../secret', 400), (url, 404),
+                                (Request(url, data=b'{}'), 405)]:
+            with self.assertRaises(HTTPError) as caught:
+                urlopen(address, timeout=5)
+            self.assertEqual(caught.exception.code, status)
+        path.write_text("malformed\n")
+        with self.assertRaises(HTTPError) as caught:
+            urlopen(url, timeout=5)
+        self.assertEqual(caught.exception.code, 503)
+        fields = ['dimension', 'parent', 'category', 'rankable', 'n', 'families']
+        fields.extend(f'{event}_{suffix}' for event in ('movement', 'origin', 'both', 'law')
+                      for suffix in ('events', 'rate', 'low', 'high', 'gap'))
+        path.write_text('\t'.join(fields) + '\n' + ''.join(
+            '\t'.join([d, '', d + ' result'] + ['1'] * (len(fields)-3)) + '\n'
+            for d in ('policy', 'topic')))
+        for d in ('policy', 'topic'):
+            with urlopen(url + '?dimension=' + d, timeout=5) as response:
+                result = json.load(response)
+                self.assertEqual(result['dimension'], d)
+                self.assertEqual([r['category'] for r in result['rows']], [d + ' result'])

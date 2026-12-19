@@ -1,3 +1,4 @@
+import csv
 import json
 import mimetypes
 import os
@@ -82,6 +83,31 @@ class Handler(BaseHTTPRequestHandler):
                 self.send_header('X-Content-Type-Options', 'nosniff')
                 self.end_headers()
                 self.wfile.write(file.read_bytes())
+                return
+            if path == '/api/stage-categories':
+                dimension = args.get('dimension', 'policy')
+                if dimension not in ('policy', 'bill_type', 'industry', 'sector', 'topic',
+                                     'referral', 'policy_type', 'policy_topic'):
+                    self.respond({'error': 'Unknown comparison group.'}, 400)
+                    return
+                rates = ROOT / 'docs/operations/runs/2026-12-18-policy-atlas/rates.tsv'
+                try:
+                    with rates.open(newline='', encoding='utf-8') as stream:
+                        records = csv.DictReader(stream, delimiter='\t', strict=True)
+                        required = {'dimension', 'parent', 'category', 'rankable', 'n', 'families'}
+                        required.update(f'{event}_{field}' for event in ('movement', 'origin', 'both', 'law')
+                                        for field in ('events', 'rate', 'low', 'high', 'gap'))
+                        if not required.issubset(records.fieldnames or ()):
+                            raise ValueError
+                        rows = [{k: row[k] for k in sorted(required)} for row in records
+                                if row['dimension'] == dimension]
+                        if not rows or any(None in row.values() for row in rows):
+                            raise ValueError
+                    self.respond({'dimension': dimension, 'rows': rows})
+                except FileNotFoundError:
+                    self.respond({'error': 'The category results are unavailable in this checkout.'}, 404)
+                except (ValueError, OSError, csv.Error):
+                    self.respond({'error': 'The category results could not be read.'}, 503)
                 return
             if path == '/api/stage-backtest':
                 # This public research receipt is separate from local runs and forecasts.
@@ -261,7 +287,7 @@ class Handler(BaseHTTPRequestHandler):
         store = None
         try:
             path, args, dataset, cutoff = self.context()
-            if path == '/api/stage-backtest':
+            if path in ('/api/stage-backtest', '/api/stage-categories'):
                 self.respond({'error': 'This historical report is read-only.'}, 405)
                 return
             origin = self.headers.get('Origin')

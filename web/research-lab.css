@@ -39,3 +39,12 @@
   .stage-backtest [data-stage-index] {width:155px; min-width:0; gap:4px}
   .stage-backtest .stage-scroll-tip {display:inline}
 }
+
+/* Historical rates are loaded only when this disclosure is opened. */
+#stage-categories .atlas-filters {grid-template-columns:repeat(auto-fit,minmax(min(100%,195px),1fr)); gap:12px; margin-block:18px}
+#stage-categories .consumer-check {grid-column:1/-1; margin:0; font-size:14px}
+#stage-categories .atlas-paging {display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin-top:18px}
+#stage-categories [role=status] {margin-right:auto}
+#stage-categories tbody th {white-space:normal; min-width:175px; max-width:300px; overflow-wrap:anywhere}
+#stage-categories tbody th small {font-size:13px; font-weight:400}
+#stage-categories tbody th small:not(.stage-caution) {color:var(--muted)}
