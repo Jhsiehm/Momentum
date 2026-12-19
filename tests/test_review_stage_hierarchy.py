@@ -3,15 +3,20 @@ from copy import deepcopy
 from math import log
 import unittest
 
-import numpy as np
-
-from scripts import review_stage_hierarchy as audit
+try:
+    import numpy as np
+    from scripts import review_stage_hierarchy as audit
+except ModuleNotFoundError as err:
+    if err.name != "numpy":
+        raise
+    np = None
 
 
 def row(kind="Budget", policy="Health", terms=None):
     return {"bill_type": kind, "policy": policy, "fine": [] if terms is None else terms}
 
 
+@unittest.skipIf(np is None, "Numerical study requires NumPy")
 class HierarchyReviewTests(unittest.TestCase):
     def test_missing_groups_and_zero_unseen_contribution(self):
         complete = row(terms=["term"])

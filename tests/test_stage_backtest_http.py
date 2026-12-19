@@ -1,5 +1,6 @@
 """Exercise the read-only report on a temporary loopback server without opening any store."""
 from http.server import ThreadingHTTPServer
+import csv
 import json
 from pathlib import Path
 import tempfile
@@ -76,6 +77,35 @@ class StageBacktestHTTPTests(unittest.TestCase):
         self.assertEqual(caught.exception.code, 405)
         self.assertEqual(json.loads(self.path.read_text()), self.report)
 
+    def test_hierarchy_report_is_fixed_and_read_only(self):
+        address = self.url + '/api/stage-hierarchy'
+        path = self.path.parent.parent / '2026-12-19-stage-hierarchy/summary.json'
+        path.parent.mkdir()
+        with self.assertRaises(HTTPError) as caught:
+            urlopen(address, timeout=5)
+        self.assertEqual(caught.exception.code, 404)
+        cohorts = [dict(id=k, stages=[dict(n=0, events=0, hierarchy=None, current=None)])
+                   for k in ('fresh', 'historical', 'unlisted')]
+        report = dict(version='stage-hierarchy-v1', mode='retrospective', release_eligible=False,
+                      cohorts=cohorts)
+        path.write_text(json.dumps(report))
+        with urlopen(address + '?file=../../private.json&dataset=demo', timeout=5) as response:
+            self.assertEqual(response.headers['Cache-Control'], 'no-store')
+            self.assertEqual(json.load(response), report)
+        with self.assertRaises(HTTPError) as caught:
+            urlopen(Request(address, data=b'{}'), timeout=5)
+        self.assertEqual(caught.exception.code, 405)
+        self.assertEqual(json.loads(path.read_text()), report)
+        for change in [dict(version='future'), dict(mode='live'), dict(release_eligible=True),
+                       dict(release_eligible=None), dict(cohorts={}), dict(cohorts=cohorts * 2),
+                       dict(cohorts=[dict(id='unknown', stages=[])]), dict(cohorts=[dict(id='fresh')])]:
+            with self.subTest(change=change):
+                path.write_text(json.dumps(dict(report, **change)))
+                with self.assertRaises(HTTPError) as caught:
+                    urlopen(address, timeout=5)
+                self.assertEqual(caught.exception.code, 503)
+                self.assertNotIn(str(path), caught.exception.read().decode())
+
     def test_secondary_navigation_and_module_served(self):
         with urlopen(self.url + '/', timeout=5) as response:
             page = response.read().decode()
@@ -84,6 +114,82 @@ class StageBacktestHTTPTests(unittest.TestCase):
             self.assertEqual(page.count('data-page="stage-backtest"'), 1)
         with urlopen(self.url + '/stage-backtest.js', timeout=5) as response:
             self.assertIn('createStageBacktest', response.read().decode())
+
+    def test_hierarchy_category_scores_are_filtered_and_read_only(self):
+        route = self.url + '/api/stage-hierarchy/categories'
+        path = self.path.parent.parent / '2026-12-19-stage-hierarchy/category-scores.tsv'
+        path.parent.mkdir()
+        for url, code in [(route, 404), (Request(route, data=b'{}'), 405),
+                          (route + '?cohort=unlisted', 400), (route + '?stage=final', 400),
+                          (route + '?group=../../secret', 400)]:
+            with self.subTest(code=code), self.assertRaises(HTTPError) as error:
+                urlopen(url, timeout=5)
+            self.assertEqual(error.exception.code, code)
+        path.write_text('cohort\tstage\tgroup\n')
+        with self.assertRaises(HTTPError) as error:
+            urlopen(route, timeout=5)
+        self.assertEqual(error.exception.code, 503)
+        with path.open('w', newline='') as stream:
+            writer = csv.DictWriter(stream, fieldnames=['extra', *server.SCORE_FIELDS], delimiter='\t')
+            writer.writeheader()
+            for cohort, stage, group in [('fresh', 'intro_next', 'action'), ('fresh', 'day30', 'action'),
+                                         ('historical', 'day30', 'country_action')]:
+                writer.writerow(dict(extra='private', cohort=cohort, stage=stage, group=group,
+                                     level='China / Trade / Export bans', n='0', specific_brier='NA'))
+        for query in ('', '?cohort=historical&stage=day30&group=country_action'):
+            with urlopen(route + query, timeout=5) as response:
+                data = json.load(response)
+            self.assertEqual(len(data['rows']), 1)
+            self.assertEqual(data['rows'][0]['specific_brier'], 'NA')
+            self.assertNotIn('extra', data['rows'][0])
+            self.assertEqual(data['group'], 'country_action' if query else 'action')
+        with urlopen(route + '?group=region', timeout=5) as response:
+            self.assertEqual(json.load(response)['rows'], [])
+
+    def test_body_tags_must_share_one_version_and_session(self):
+        route = self.url + '/api/stage-hierarchy/mentions'
+        path = self.path.parent.parent / '2026-12-19-stage-hierarchy/body-versions.tsv'
+        path.parent.mkdir()
+        for url, code in [(route, 404), (Request(route, data=b'{}'), 405),
+                          (route + '?page=0', 400), (route + '?country=-', 400),
+                          (route + '?introduced=2', 400)]:
+            with self.subTest(code=code), self.assertRaises(HTTPError) as error:
+                urlopen(url, timeout=5)
+            self.assertEqual(error.exception.code, code)
+        path.write_text('missing fields\n')
+        with self.assertRaises(HTTPError) as error:
+            urlopen(route, timeout=5)
+        self.assertEqual(error.exception.code, 503)
+        with path.open('w', newline='') as stream:
+            tab = csv.writer(stream, delimiter='\t')
+            tab.writerow('id version session characters countries areas actions xml_sha256'.split())
+            tab.writerows([
+                ['hr1-118', 'rh', 1, 12, 'China', '-', '-', 'opaque'],
+                ['hr1-118', 'rh', 2, 16, '-', 'Arctic', 'Ban', 'opaque'],
+                ['hr1-118', 'ih', 1, 19, 'Ukraine', 'Arctic', 'Ban', 'opaque'],
+                ['s1-119', 'is', 1, 90, 'China | Taiwan', 'Arctic', 'Ban | Aid', 'opaque'],
+                ['s1-119', 'es', 1, 95, 'China', 'Arctic', 'Ban', 'opaque'],
+                ['s2-119', 'es', 2, 97, 'China', 'Arctic', 'Ban', 'opaque'],
+                ['s3-119', 'is', 2, 0, 'China', 'Arctic', 'Ban', 'opaque']])
+            for n in range(10, 22):
+                tab.writerow([f'hr{n}-115', 'ih', 1, 1, 'Taiwan', '-', '-', 'opaque'])
+
+        def get(query=''):
+            with urlopen(route + '?' + query, timeout=5) as response:
+                return json.load(response)
+
+        self.assertEqual(get()['options']['country'], ['China', 'Taiwan', 'Ukraine'])
+        self.assertEqual(get('country=Chin')['total'], 0)
+        query = 'country=China&area=Arctic&action=Ban'
+        data = get(query)
+        self.assertEqual((data['total'], data['versions']), (2, 3))
+        self.assertEqual([r['id'] for r in data['rows']], ['s1-119', 's2-119'])
+        self.assertNotIn('opaque', str(data))
+        self.assertEqual(get(query + '&introduced=1')['rows'],
+                         [dict(id='s1-119', versions=[dict(version='is', session=1)])])
+        self.assertEqual(get('area=Arctic&introduced=1')['total'], 2)
+        self.assertEqual(len(get('country=Taiwan')['rows']), 10)
+        self.assertEqual(len(get('country=Taiwan&page=2')['rows']), 3)
 
     def test_category_filter_is_read_only_and_rejects_bad_files(self):
         url = self.url + '/api/stage-categories'

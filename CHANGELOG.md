@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-19 — Stage-specific hierarchical forecasts and bill text search
+
+- Added a read-only [four-model comparison](docs/operations/runs/2026-12-19-stage-hierarchy.md) with 20,615 new-family evaluations and a separate replay of 76,379 earlier test observations. No candidate cleared the practical benchmark. Live forecasts are unchanged.
+- Added [searchable policy, mechanism, geographic and action groups](docs/operations/runs/2026-12-19-stage-hierarchy/topics.md) and a separate text lookup across 91,262 XML documents with version, session, introduced-only filters and Congress.gov links.
+
 ## 2026-12-19 — Legislative category comparisons
 
 - Added a searchable historical comparison to the Stage backtest view with eight grouping options, four outcomes, uncertainty, ranking filters and timing-adjusted comparisons.

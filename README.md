@@ -6,6 +6,8 @@ Momentum brings official-source imports, bill collections, research conversation
 
 ## Current research priority
 
+Open **More tools → Stage backtest** to [compare four models on 6,402 new-family bills](docs/operations/runs/2026-12-19-stage-hierarchy.md). Neither hierarchy met the improvement benchmark. Search scores by stage, policy, bill type, geography or action. The [bill text search](docs/operations/runs/2026-12-19-stage-hierarchy/topics.md) finds country and action mentions in the same legislative version, with an introduced-text filter and links to Congress.gov. These mentions do not establish the bill’s position or target.
+
 Explore **Policy and topic comparisons** in the Stage backtest view. The [policy analysis](docs/operations/runs/2026-12-18-policy-atlas.md) covers 56,606 introductions and separates initial movement, first passage, both chambers and enactment. Search and filter by policy, type, industry or public domain, sector, topic and committee. The [review](docs/operations/runs/2026-12-18-policy-atlas/label-review.md) documents classification mistakes and incomplete subject indexing.
 
 Open **More tools → Stage backtest** for the [Docker study of 90-day advancement](docs/operations/runs/2026-12-18-stage-backtest.md). It compares nine targets on 23,312 later-Congress bills held out of fitting. The full model improved probability error on five early targets and lost on four later targets. The app shows error, uncertainty, missed events and which inputs helped at each stage. These reconstructed historical outcomes were already studied during development. The experimental models do not issue live forecasts.

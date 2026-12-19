@@ -1,0 +1,26 @@
+{
+  "bills": 73862,
+  "body_cache": "2b6506629d4985bf2c76d245bb9f294d1daf36033be5c1da22f6618848a58c1a",
+  "concept_rules": "a032e2d6dc2f1d3c3c96e0757e57956d866d4a34d42361f9f9df251614771759",
+  "counts": {
+    "areas_documents": 4795,
+    "characters": 1331209161,
+    "concepts_documents": 60123,
+    "countries_documents": 9676,
+    "empty_text": 1,
+    "missing_body": 0,
+    "zero_hits": 30015
+  },
+  "distinct_bill_versions": 91261,
+  "gap_sha256": "784ad061731c0ffe3e1fe84470eadd088fdf341fc2c13abe624c7806969fc4ca",
+  "geography_rules": "e1d164c923a6751d5d6284de2d94aaf1d15a93e9131092860190db1adc60a2af",
+  "interpretation": "Published XML legislative bodies only. Zero matches and missing documents are different. No statement of legal effect, position or policy target. Any co-mention must use one ID, version and session together.",
+  "introduced_bills": 73275,
+  "records": 91262,
+  "script": "6411fd9062e591076595f56367b0ac36661bc7ad67c559aa7b5820831ecaab91",
+  "sha256": "2148619364ba5d41edafcad31aedadb4afc0a5927fd0e61f493fc665a6e4ca7a",
+  "source": "2244c861254da5e34fac6d326d654add8bef84a77c48981bea0561550ff575c2",
+  "status_ids": 74254,
+  "statuses": "62e18e31972292dc53491e7993103a7c25db873eae0696e4fb610a2c65066dda",
+  "version": "stage-body-mentions-v1"
+}

@@ -1,0 +1,86 @@
+{
+  "cohorts": {
+    "fresh": [
+      119
+    ],
+    "historical": [
+      117,
+      118
+    ]
+  },
+  "counts": {
+    "fresh": {
+      "nonempty": 6784,
+      "rows": 34614,
+      "supported": 74
+    },
+    "historical": {
+      "nonempty": 11776,
+      "rows": 34614,
+      "supported": 262
+    }
+  },
+  "definition": "Every distinct title feature in the 115\u2013119 inventory, policy and type memberships in selected cases, their observed action intersections, and listed focus pairs. Categories overlap. Counts pool all observations in that cohort and target. A pair requires an explicit same-title term. No direct policy \u00d7 type \u00d7 action offset is fitted.",
+  "distinct_levels": {
+    "action": 62,
+    "all": 1,
+    "area": 58,
+    "country": 126,
+    "country_action": 486,
+    "issue": 22,
+    "policy": 34,
+    "policy_type": 691,
+    "policy_type_action": 2308,
+    "region": 5,
+    "subregion": 22,
+    "type": 31
+  },
+  "fits": 0,
+  "flags": "Sparse if either outcome has fewer than 10 observations. Supported requires 100 cases, 50 families and 10 of each outcome. This is a descriptive count screen. The direct specific log-odds coefficient is NA if absent. Empty cells have zero counts and NA metrics.",
+  "focus_actions": [
+    "Trade / Export bans",
+    "Trade / Export controls and licensing",
+    "Spending / Appropriations",
+    "Spending / Making appropriations",
+    "Spending / Authorization of appropriations"
+  ],
+  "focus_countries": [
+    "China",
+    "Taiwan",
+    "Ukraine",
+    "Russia",
+    "Iran"
+  ],
+  "inputs": {
+    "fit/committee/model.json": "ae17b973179b395c1cd4506be21e11716d73a68520a8e0c97b13074ffcb616b2",
+    "fit/committee_next/model.json": "2c4dfc35d1b72026f44f8fdfd29290021f689a1c641c39cc761cca03075233c4",
+    "fit/day30/model.json": "937ec2af09679dca3d09ac9ee95608a9431a4753e87eb9eb0841286944aecc2a",
+    "fit/first/model.json": "1cec90582a755b5a23897b1285f1e67d98132039c035e2c8ac64cb53864d16c3",
+    "fit/floor/model.json": "02c0152bc64cb02ee9b8a246e87107d05cbbba8b2d38fff2c23c0af6cbc0a20e",
+    "fit/intro/model.json": "06927ac861ed9d9aa9f822870ab3e26c07a3ab4e68a4842635744257db727018",
+    "fit/intro_next/model.json": "f000a7d1379ace60467d45c7cdc6841793e04a2708855bcb91a07bf907312417",
+    "fit/resolve/model.json": "77d2f2c7217e563130144d927a672c1379da23d99f8ad57a9ae409a4d4d1f9c0",
+    "fit/second/model.json": "412fc6d8e3431b32243b27026202b4d2f658031e777b7d2fb5459974ec8bfbd0",
+    "forecast-lock.json": "c9efd4c4d4d3c1ba5b62fe3a3eb3c8814c5690bdd4bbdffa81b43ce1ffd49f43",
+    "partition/fine.tsv": "af33853e95fad6428f0c0b25aa426d6cb002410c3c25b5bd3068ce37beeb3ced",
+    "partition/test.jsonl": "e5a73f51bfec94752811e7bfdaa4ee1c7702eb9aebb178875c7828a8487e01d7",
+    "partition/train.jsonl": "ab2673e5ae7a1a356286f0b8928be94ebb8336af9f8b36dd3d2b216bc8377b92",
+    "results/committee.tsv": "62d21557b19db8d7196628b7a22089e14da90939de3469784971d2e43c273c5e",
+    "results/committee_next.tsv": "225738b0a6a3b35eb5cc259ae26e64a66ff6fcf8b0adea11b74397a68e270fc5",
+    "results/day30.tsv": "dbedd2cd8b803232862ae6ea14d40fafdc066dcf2af943ef19d46a76577697e0",
+    "results/first.tsv": "ec5b41833b38eef919b4992afc2091ca366c014eca4af6865d6df3be2a7b4a9d",
+    "results/floor.tsv": "e2398dfa71b2ac2212538a23568ee8f7d542c1efec7b560650565d58b95212ec",
+    "results/intro.tsv": "f20cf573e0d0c8e0815d440535fef1b5d797815cfb56ad6bd4b8a602abbf26b2",
+    "results/intro_next.tsv": "a177f85ab187dcbaf85eaeed653a9e7f7627a2aad6c2d5c92a71d4cf1b09a227",
+    "results/resolve.tsv": "9c2e82b0c70ed78dd75fe51ac2f900f457aa8b8a6f4a9a6e961586026efea052",
+    "results/second.tsv": "d71925d8c95e78dd093e4b81056e516192dcb6b1bc446842ae6b4284d978918f",
+    "results/summary.json": "f84697782da739ecb494f730060c5dc8fe9fd82ec1a47c42553d0752e53f3e81"
+  },
+  "metrics": "Rate is observed events divided by cases. Wilson bounds are nominal 95% for the event rate, ignoring family clustering. Brier is mean squared probability error. Accuracy uses 0.5 inclusive. Paired differences are first minus second Brier. Negative favors first. No subgroup significance tests. Values use 12 significant digits.",
+  "missing": "NA",
+  "mode": "retrospective",
+  "release_eligible": false,
+  "sha256": "68c9941bf817ddcc949b1e30babac9ab476af20adc023cf5fc53e3a50bcfd354",
+  "source_sha256": "5c119274ce1e12bc344b04a212462b91bc8cdb0cf5e63818c3e87553ec718071",
+  "version": "stage-hierarchy-categories-v1"
+}

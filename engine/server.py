@@ -2,6 +2,7 @@ import csv
 import json
 import mimetypes
 import os
+import re
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import parse_qs, urlparse
 from . import ai, workspace, rigor, bill_page, collections, sessions, monitoring, product_tools, explore, sampling, sample_research, autoresearch, campaigns, coverage_pipeline, consumer, evidence_audit
@@ -10,6 +11,76 @@ from .fixtures import seed
 from .ingest import ingest_bill
 from .model import forecast, research, resolution, snapshot, locked_snapshot
 from .store import ROOT, Store, now, timestamp
+
+
+STAGE_TARGETS = ('intro_next', 'committee_next', 'floor', 'first', 'second', 'resolve',
+                 'intro', 'committee', 'day30')
+SCORE_GROUPS = ('all', 'policy', 'type', 'policy_type', 'issue', 'action', 'region',
+                'subregion', 'area', 'country', 'country_action', 'policy_type_action')
+SCORE_FIELDS = ('cohort', 'stage', 'group', 'level', 'train_n', 'train_events', 'specific_offset',
+                'n', 'events', 'families', 'rate', 'wilson_low', 'wilson_high', 'sparse', 'supported',
+                'current_brier', 'current_accuracy', 'hierarchy_brier', 'hierarchy_accuracy',
+                'type_only_brier', 'type_only_accuracy', 'specific_brier', 'specific_accuracy',
+                'hierarchy_minus_current', 'type_only_minus_current', 'hierarchy_minus_type_only',
+                'specific_minus_current', 'specific_minus_hierarchy')
+
+
+def category_scores(path, cohort, stage, group):
+    with path.open(newline='', encoding='utf-8') as stream:
+        records = csv.reader(stream, delimiter='\t', strict=True)
+        headers = next(records, [])
+        if not set(SCORE_FIELDS).issubset(headers) or len(headers) != len(set(headers)):
+            raise ValueError
+        indices = [headers.index(key) for key in SCORE_FIELDS]
+        rows = []
+        for row in records:
+            if len(row) != len(headers):
+                raise ValueError
+            if (row[indices[0]], row[indices[1]], row[indices[2]]) == (cohort, stage, group):
+                rows.append({key: row[index] for key, index in zip(SCORE_FIELDS, indices)})
+        return dict(cohort=cohort, stage=stage, group=group, rows=rows)
+
+
+def body_mentions(path, args, page):
+    """Match the selected tags on one XML document before grouping bills."""
+    keys = ('country', 'area', 'action')
+    selected = {key: args[key] for key in keys if args.get(key)}
+    available = {key: set() for key in keys}
+    matches = {}
+    with path.open(newline='', encoding='utf-8') as stream:
+        reader = csv.reader(stream, delimiter='\t', strict=True)
+        if next(reader, []) != ['id', 'version', 'session', 'characters', 'countries', 'areas',
+                                'actions', 'xml_sha256']:
+            raise ValueError
+        for row in reader:
+            if len(row) != 8:
+                raise ValueError
+            bid, version, session, characters = row[:4]
+            if characters == '0':
+                continue
+            if not selected:
+                for key, value in zip(keys, row[4:7]):
+                    if value != '-':
+                        available[key].update(value.split(' | '))
+                continue
+            if args.get('introduced') == '1' and version not in ('ih', 'is'):
+                continue
+            if any(selected[k] not in row[4+i].split(' | ') for i, k in enumerate(keys) if k in selected):
+                continue
+            match = re.fullmatch(r'(hr|s)([1-9][0-9]*)-(11[5-9])', bid)
+            if not match or not re.fullmatch('[a-z][a-z0-9]*', version) or session not in ('1', '2'):
+                raise ValueError
+            kind, number, congress = match.groups()
+            sort_key = (-int(congress), kind, int(number))
+            matches.setdefault(sort_key, []).append(dict(version=version, session=int(session)))
+    if not selected:
+        return dict(options={key: sorted(values) for key, values in available.items()})
+    size, start = 10, (page-1)*10
+    rows = []
+    for key in sorted(matches)[start:start+size]:
+        negative_congress, kind, number = key
+        rows.append(dict(id=f'{kind}{number}-{-negative_congress}', versions=matches[key]))
+    return dict(rows=rows, total=len(matches), offset=start, versions=sum(map(len, matches.values())))
 
 
 def load_env():
@@ -108,6 +179,56 @@ class Handler(BaseHTTPRequestHandler):
                     self.respond({'error': 'The category results are unavailable in this checkout.'}, 404)
                 except (ValueError, OSError, csv.Error):
                     self.respond({'error': 'The category results could not be read.'}, 503)
+                return
+            if path == '/api/stage-hierarchy/mentions':
+                page_number = args.get('page', '1')
+                if (not re.fullmatch('[1-9][0-9]{0,4}', page_number)
+                        or args.get('introduced', '0') not in ('0', '1')
+                        or any(args.get(k) == '-' for k in ('country', 'area', 'action'))):
+                    self.respond({'error': 'Invalid version or page filter.'}, 400)
+                    return
+                versions = ROOT / 'docs/operations/runs/2026-12-19-stage-hierarchy/body-versions.tsv'
+                try:
+                    self.respond(body_mentions(versions, args, int(page_number)))
+                except FileNotFoundError:
+                    self.respond({'error': 'The published bill text index is unavailable.'}, 404)
+                except (ValueError, OSError, csv.Error):
+                    self.respond({'error': 'The bill text index could not be read.'}, 503)
+                return
+            if path == '/api/stage-hierarchy/categories':
+                cohort = args.get('cohort', 'fresh')
+                stage = args.get('stage', 'intro_next')
+                group = args.get('group', 'action')
+                if cohort not in ('fresh', 'historical') or stage not in STAGE_TARGETS or group not in SCORE_GROUPS:
+                    self.respond({'error': 'Unknown comparison cohort, target or category.'}, 400)
+                    return
+                scores = ROOT / 'docs/operations/runs/2026-12-19-stage-hierarchy/category-scores.tsv'
+                try:
+                    self.respond(category_scores(scores, cohort, stage, group))
+                except FileNotFoundError:
+                    self.respond({'error': 'The saved category scores are unavailable.'}, 404)
+                except (ValueError, OSError, csv.Error):
+                    self.respond({'error': 'The saved category scores could not be read.'}, 503)
+                return
+            if path == '/api/stage-hierarchy':
+                summary = ROOT / 'docs/operations/runs/2026-12-19-stage-hierarchy/summary.json'
+                try:
+                    report = json.loads(summary.read_text(encoding='utf-8'))
+                    if (not isinstance(report, dict) or report.get('version') != 'stage-hierarchy-v1'
+                            or report.get('mode') != 'retrospective' or report.get('release_eligible') is not False
+                            or not isinstance(report.get('cohorts'), list)):
+                        raise ValueError
+                    seen = set()
+                    for cohort in report['cohorts']:
+                        if (not isinstance(cohort, dict) or cohort.get('id') not in ('fresh', 'historical', 'unlisted')
+                                or cohort['id'] in seen or not isinstance(cohort.get('stages'), list)):
+                            raise ValueError
+                        seen.add(cohort['id'])
+                    self.respond(report)
+                except FileNotFoundError:
+                    self.respond({'error': 'The hierarchical comparison is unavailable in this checkout.'}, 404)
+                except (ValueError, OSError):
+                    self.respond({'error': 'The saved model comparison could not be read.'}, 503)
                 return
             if path == '/api/stage-backtest':
                 # This public research receipt is separate from local runs and forecasts.
@@ -287,7 +408,8 @@ class Handler(BaseHTTPRequestHandler):
         store = None
         try:
             path, args, dataset, cutoff = self.context()
-            if path in ('/api/stage-backtest', '/api/stage-categories'):
+            if path in ('/api/stage-backtest', '/api/stage-categories', '/api/stage-hierarchy',
+                        '/api/stage-hierarchy/categories', '/api/stage-hierarchy/mentions'):
                 self.respond({'error': 'This historical report is read-only.'}, 405)
                 return
             origin = self.headers.get('Origin')

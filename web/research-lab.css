@@ -19,13 +19,13 @@
 .stage-backtest th, .stage-backtest td {text-align:right; vertical-align:middle; white-space:nowrap; font-size:14px; padding:10px 12px}
 .stage-backtest th:first-child {text-align:left; padding-left:4px}
 .stage-backtest tbody th {color:var(--ink); font-weight:500}
-.stage-backtest [data-stage-index] {display:flex; align-items:center; justify-content:space-between; gap:10px; width:100%; min-width:162px; max-width:310px; text-align:left; white-space:normal; font:inherit; color:var(--olive); padding:4px 8px; border-left:3px solid transparent}
-.stage-backtest [data-stage-index]:hover {text-decoration:underline}
-.stage-backtest [data-stage-index] small {color:var(--muted); font-weight:400; font-size:13px; line-height:1.3; overflow-wrap:anywhere}
-.stage-backtest .stage-caution, .stage-backtest [data-stage-index] .stage-caution {color:var(--clay)}
-.stage-backtest [data-stage-index][aria-pressed=true] {background:var(--surface-inset); border-color:var(--clay)}
-.stage-backtest [data-stage-index]:focus-visible {outline-offset:-2px}
-.stage-backtest tr:has([data-stage-index]) th {padding:3px 12px 3px 0}
+.stage-backtest :is([data-stage-index],[data-comparison-index]) {display:flex; align-items:center; justify-content:space-between; gap:10px; width:100%; min-width:162px; max-width:310px; text-align:left; white-space:normal; font:inherit; color:var(--olive); padding:4px 8px; border-left:3px solid transparent}
+.stage-backtest :is([data-stage-index],[data-comparison-index]):hover {text-decoration:underline}
+.stage-backtest :is([data-stage-index],[data-comparison-index]) small {color:var(--muted); font-weight:400; font-size:13px; line-height:1.3; overflow-wrap:anywhere}
+.stage-backtest .stage-caution, .stage-backtest :is([data-stage-index],[data-comparison-index]) .stage-caution {color:var(--clay)}
+.stage-backtest :is([data-stage-index],[data-comparison-index])[aria-pressed=true] {background:var(--surface-inset); border-color:var(--clay)}
+.stage-backtest :is([data-stage-index],[data-comparison-index]):focus-visible {outline-offset:-2px}
+.stage-backtest tr:has(:is([data-stage-index],[data-comparison-index])) th {padding:3px 12px 3px 0}
 .stage-backtest .research-tools {padding:0}
 .stage-backtest #stage-detail {border-top:1px solid var(--line); padding-top:24px; overflow-wrap:anywhere}
 .stage-backtest #stage-detail h3 {margin-top:28px}
@@ -36,15 +36,42 @@
   .stage-backtest .consumer-heading a {margin-top:14px}
   .stage-backtest .consumer-heading {padding-bottom:20px; margin-bottom:22px}
   .stage-backtest th, .stage-backtest td {padding-inline:8px}
-  .stage-backtest [data-stage-index] {width:155px; min-width:0; gap:4px}
+  .stage-backtest :is([data-stage-index],[data-comparison-index]) {width:155px; min-width:0; gap:4px}
   .stage-backtest .stage-scroll-tip {display:inline}
 }
 
 /* Historical rates are loaded only when this disclosure is opened. */
 #stage-categories .atlas-filters {grid-template-columns:repeat(auto-fit,minmax(min(100%,195px),1fr)); gap:12px; margin-block:18px}
-#stage-categories .consumer-check {grid-column:1/-1; margin:0; font-size:14px}
-#stage-categories .atlas-paging {display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin-top:18px}
-#stage-categories [role=status] {margin-right:auto}
+:is(#stage-categories,#stage-score-search,#stage-bodies) .consumer-check {grid-column:1/-1; margin:0; font-size:14px}
+:is(#stage-categories,#stage-score-search,#stage-bodies) .atlas-paging {display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin-top:18px}
+:is(#stage-categories,#stage-score-search,#stage-bodies) [role=status] {margin-right:auto}
 #stage-categories tbody th {white-space:normal; min-width:175px; max-width:300px; overflow-wrap:anywhere}
 #stage-categories tbody th small {font-size:13px; font-weight:400}
 #stage-categories tbody th small:not(.stage-caution) {color:var(--muted)}
+
+/* The historical comparison stays independent of the original benchmark. */
+#stage-hierarchy .hierarchy-heading {display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; margin-bottom:14px}
+#stage-hierarchy .hierarchy-heading h2 {margin:0}
+#stage-hierarchy .hierarchy-heading a {min-height:44px; text-decoration:none}
+.stage-backtest .hierarchy-filters {grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr)); gap:14px}
+#stage-hierarchy select {font-size:16px; min-height:44px}
+#stage-hierarchy #hierarchy-status {font-size:14px; margin:14px 0 0}
+#hierarchy-detail {padding-top:20px; margin-top:6px; border-top:1px solid var(--line)}
+#hierarchy-detail table {min-width:0}
+#hierarchy-detail .table-wrap {max-width:700px}
+#hierarchy-detail h3:focus-visible, #stage-original:focus-visible {outline:2px solid var(--focus); outline-offset:4px}
+#stage-original {border-top:1px solid var(--line); padding-top:28px}
+:is(#stage-score-search,#stage-bodies) {margin-bottom:14px; border-bottom:1px solid var(--line)}
+#stage-score-search .hierarchy-filters {grid-template-columns:repeat(auto-fit,minmax(min(100%,335px),1fr)); margin-block:16px}
+:is(#stage-score-search,#stage-bodies) select, #stage-score-search input[type=search] {min-height:44px; font-size:16px}
+#scores-rows tbody th {min-width:182px; max-width:300px; white-space:normal; overflow-wrap:anywhere}
+#scores-rows th button {text-align:left; font:inherit; text-decoration:underline; color:var(--olive); overflow-wrap:anywhere; padding:0}
+#scores-rows td small {color:var(--muted); font-size:13px}
+#scores-rows .score-notes {white-space:normal; text-align:left; max-width:min(70ch,78vw); font-size:14px}
+#scores-rows .score-notes span {display:block}
+#scores-rows td[colspan] {padding:12px 16px; background:var(--surface-inset)}
+
+#stage-bodies .hierarchy-filters {margin-block:16px}
+#body-rows table {min-width:0}
+#body-rows :is(td,th) {text-align:left; white-space:normal}
+#body-rows a {text-decoration:underline; color:var(--olive)}

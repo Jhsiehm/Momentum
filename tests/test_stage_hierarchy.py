@@ -2,18 +2,24 @@
 import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
-from unittest import TestCase
+from unittest import TestCase, skipIf
 from xml.etree.ElementTree import fromstring
 
-import numpy as np
-
-from engine import stage_hierarchy as h
 from scripts.hierarchy_detail import concepts, classify_channel
 from scripts.hierarchy_documents import separate
-from scripts.stage_hierarchy_inputs import components
 
 
-class TestHierarchy(TestCase):
+try:
+    import numpy as np
+    from engine import stage_hierarchy as h
+    from scripts.stage_hierarchy_inputs import components
+except ModuleNotFoundError as err:
+    if err.name != "numpy":
+        raise
+    np = None
+
+
+class TitleChannels(TestCase):
     def test_titles_are_separate(self):
         r = separate(fromstring("""<bill><titles>
           <item><titleType>Official Title as Introduced</titleType><title>Taiwan aid</title></item>
@@ -48,6 +54,9 @@ class TestHierarchy(TestCase):
             self.assertNotIn("Trade / Export bans", terms)
         self.assertNotIn("Trade / Export bans", concepts("Prohibit imports and review exports"))
 
+
+@skipIf(np is None, "Numerical study requires NumPy")
+class TestHierarchy(TestCase):
     def test_external_bridge(self):
         rows = [dict(id="hr1-115", family="a", related=["s9-110"]),
                 dict(id="s1-119", family="b", short_family="c", related=["s9-110"]),

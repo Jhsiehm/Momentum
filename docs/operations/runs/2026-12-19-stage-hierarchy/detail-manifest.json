@@ -1,0 +1,10 @@
+{
+  "bills": 74254,
+  "documents": "bc274b67dec1444204e8a663b2c7783ec8e4d3d6fe9504b3e3b8a6c4b8206279",
+  "geography": "e1d164c923a6751d5d6284de2d94aaf1d15a93e9131092860190db1adc60a2af",
+  "hashes": {
+    "fine.tsv": "af33853e95fad6428f0c0b25aa426d6cb002410c3c25b5bd3068ce37beeb3ced",
+    "metadata.jsonl": "621f6e276e0b36001384e1e15a52715b2655c03d5aa2c8c09b16d11fe3496050"
+  },
+  "script": "a032e2d6dc2f1d3c3c96e0757e57956d866d4a34d42361f9f9df251614771759"
+}

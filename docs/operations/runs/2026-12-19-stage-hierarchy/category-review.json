@@ -1,0 +1,49 @@
+{
+  "counts": {
+    "eligible": 336,
+    "nonempty": 18560,
+    "rows": 69228,
+    "sparse": 68759
+  },
+  "decimal_significant_figures": 12,
+  "forecasts": 96994,
+  "inputs": {
+    "category-scores.tsv": "68c9941bf817ddcc949b1e30babac9ab476af20adc023cf5fc53e3a50bcfd354",
+    "check_hierarchy_categories.py": "c28f50ad1e41c2aacabd40df9a7dc36583a2905fc295ec057120d2910b0d3d0c",
+    "forecast-lock.json": "c9efd4c4d4d3c1ba5b62fe3a3eb3c8814c5690bdd4bbdffa81b43ce1ffd49f43",
+    "metadata.jsonl": "621f6e276e0b36001384e1e15a52715b2655c03d5aa2c8c09b16d11fe3496050",
+    "registration.json": "2f7727e0cf082b3760018a1e40e8a43a09226d45918e94c7bb229fa316689f6e"
+  },
+  "levels": 3846,
+  "max_error_by_field": {
+    "current_accuracy": 4.977129819394577e-13,
+    "current_brier": 4.999611835643236e-13,
+    "events": 0.0,
+    "families": 0.0,
+    "hierarchy_accuracy": 4.977129819394577e-13,
+    "hierarchy_brier": 4.999889391399392e-13,
+    "hierarchy_minus_current": 4.973244038808389e-13,
+    "hierarchy_minus_type_only": 4.930222896604164e-13,
+    "n": 0.0,
+    "rate": 4.927586116920679e-13,
+    "sparse": 0.0,
+    "specific_accuracy": 4.977129819394577e-13,
+    "specific_brier": 4.999889391399392e-13,
+    "specific_minus_current": 4.999195502009002e-13,
+    "specific_minus_hierarchy": 4.9858728257135e-13,
+    "specific_offset": 4.369615780319691e-12,
+    "supported": 0.0,
+    "train_events": 0.0,
+    "train_n": 0.0,
+    "type_only_accuracy": 4.977129819394577e-13,
+    "type_only_brier": 4.99933427988708e-13,
+    "type_only_minus_current": 4.992672941739329e-13,
+    "wilson_high": 4.992950497495485e-13,
+    "wilson_low": 4.972688927296076e-13
+  },
+  "reviewer_fits": 0,
+  "scope": "Raw frozen forecasts and labels with introduced-term metadata, grouped by SQL. No independent semantic review, statistical inference or certification.",
+  "stages": 9,
+  "status": "reconciled",
+  "tolerance": 6e-12
+}
