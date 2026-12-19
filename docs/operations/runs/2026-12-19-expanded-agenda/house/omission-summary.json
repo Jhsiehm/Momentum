@@ -1,0 +1,19 @@
+{
+  "bill_pairs": 4,
+  "eligible_meetings": 69,
+  "files": {
+    "omission-sources.json": "4e8fa42ed69d0f83a8f8067baa326891586c310327605e5a5df6a2fd9d2a6e78",
+    "omissions.tsv": "981695f7d81ed5a0834cbbfbc376f5cbff74ee118b483736e2c9d46b49208e94"
+  },
+  "http_status": {
+    "200": 121
+  },
+  "meetings_with_advance_notice": 1,
+  "meetings_with_br": 1,
+  "meetings_with_number": 1,
+  "population": 11333,
+  "requested": 80,
+  "sample_size": 80,
+  "seed": "expanded-house-omissions-20261219:",
+  "without_xml": 0
+}

@@ -1,0 +1,1091 @@
+{
+  "detail-100052": {
+    "attempts": 1,
+    "key": "detail-100052",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:06:01 GMT",
+    "sha256": "af143c565eb02c4f93d17d1a6b50a16b0efe965e964fb1a4bc7698f8621c63f7",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=100052"
+  },
+  "detail-100371": {
+    "attempts": 1,
+    "key": "detail-100371",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:04:40 GMT",
+    "sha256": "025563701efd0b59db201f4c0bb17cb620b24c95387e55dd995221f704dc8096",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=100371"
+  },
+  "detail-100582": {
+    "attempts": 1,
+    "key": "detail-100582",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:03:28 GMT",
+    "sha256": "b2d8fd83a86077a261cdca7af63a84965cee6807b71f727b9db65f416368c757",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=100582"
+  },
+  "detail-100630": {
+    "attempts": 1,
+    "key": "detail-100630",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:07:07 GMT",
+    "sha256": "088fdae658122470b2ae8692204353ee92ea2a6b276efc68fe64d77129fa38a3",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=100630"
+  },
+  "detail-100717": {
+    "attempts": 1,
+    "key": "detail-100717",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:07:17 GMT",
+    "sha256": "3d5aaafbdd98073c690ed047baac1d5f4022fd0daa0bf02428a71ab485d3e5c0",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=100717"
+  },
+  "detail-100752": {
+    "attempts": 1,
+    "key": "detail-100752",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:03:24 GMT",
+    "sha256": "e51a4c74a04e97f2ea1bd0c801d293d9411cc5a22625844031241fa555613437",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=100752"
+  },
+  "detail-101326": {
+    "attempts": 1,
+    "key": "detail-101326",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:04:23 GMT",
+    "sha256": "44ea9711b02b22a3890ef525b589e761282eee2c083e9e5cc5573fc477f1d657",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=101326"
+  },
+  "detail-101387": {
+    "attempts": 1,
+    "key": "detail-101387",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:05:12 GMT",
+    "sha256": "08d56155ee5581786a4d6733e28a7b921533c115e6041fe5103b87e662d35258",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=101387"
+  },
+  "detail-101986": {
+    "attempts": 1,
+    "key": "detail-101986",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:06:19 GMT",
+    "sha256": "fd1aee12c424ff10f06511f3c14a22a50ff3d4e87a4a619e7debb24922678bdf",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=101986"
+  },
+  "detail-102033": {
+    "attempts": 1,
+    "key": "detail-102033",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:06:55 GMT",
+    "sha256": "c76dbe71de9cbc81be24e4d3f85726ea872819c24d67e5d15d22e29facb99b51",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=102033"
+  },
+  "detail-102236": {
+    "attempts": 1,
+    "key": "detail-102236",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:04:15 GMT",
+    "sha256": "589abdc56de92f0f74b59703b0d1fa15c6263847d59e6f2c1819c33d3099f658",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=102236"
+  },
+  "detail-102451": {
+    "attempts": 1,
+    "key": "detail-102451",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:06:41 GMT",
+    "sha256": "93e0129639c2b70b05f7aed68531c8e0b1bc4d9f111702effebc986723fa6b16",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=102451"
+  },
+  "detail-102565": {
+    "attempts": 1,
+    "key": "detail-102565",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:04:51 GMT",
+    "sha256": "a9d60e91b42d0e2c5a345b728797fc4ab9efd4a641d1ada1fb59601bfb27fcfe",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=102565"
+  },
+  "detail-103807": {
+    "attempts": 1,
+    "key": "detail-103807",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:04:19 GMT",
+    "sha256": "cc796b35917d5fcefe659df26b19fa1de5a4edf6444d852288662dbc9bef561f",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=103807"
+  },
+  "detail-104190": {
+    "attempts": 1,
+    "key": "detail-104190",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:03:54 GMT",
+    "sha256": "96f1897fe289e66fa7a71cfa1905d2be41db4092d014881cd06793ad39b96b6c",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=104190"
+  },
+  "detail-105171": {
+    "attempts": 1,
+    "key": "detail-105171",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:06:35 GMT",
+    "sha256": "87d93ebcd1f26ab8509f081dbfe03be011db7e6a8f4c223fc697f861c4199f6c",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=105171"
+  },
+  "detail-105390": {
+    "attempts": 1,
+    "key": "detail-105390",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:06:31 GMT",
+    "sha256": "bcea35ad29a8cabd10a9fb974a925ba3dc7cf4f2d9f289209882c145ab5271a2",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=105390"
+  },
+  "detail-109874": {
+    "attempts": 1,
+    "key": "detail-109874",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:06:25 GMT",
+    "sha256": "56da9a184f084b9627d732dada34548c6830de8f3c957e1cb43e5355aea7c253",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=109874"
+  },
+  "detail-112611": {
+    "attempts": 1,
+    "key": "detail-112611",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:04:06 GMT",
+    "sha256": "b184320803d14e6ea7dd6629b4c01d672660f713d27185a7b26d788b0fa6985e",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=112611"
+  },
+  "detail-114126": {
+    "attempts": 1,
+    "key": "detail-114126",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:04:10 GMT",
+    "sha256": "9032ac27077a447e7fb33842ad481e8c2253f6e27536d0c638f1c4c3f7bbf7a9",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=114126"
+  },
+  "detail-115599": {
+    "attempts": 1,
+    "key": "detail-115599",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:06:11 GMT",
+    "sha256": "1bcd2a350719c1244e4eefc5d51c48914da4121962a5e5c985f84556720038dd",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=115599"
+  },
+  "detail-116271": {
+    "attempts": 1,
+    "key": "detail-116271",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:05:53 GMT",
+    "sha256": "c0ee5d680b9cd3c9f992e1fb4ce0896401461414b03bd3ea9cb902e8a2349aa8",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=116271"
+  },
+  "detail-116557": {
+    "attempts": 1,
+    "key": "detail-116557",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:05:19 GMT",
+    "sha256": "d97af3aac6337df9ad6062be9c6a43091fcea62013fee54d78e5c0c4f8cf6c73",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=116557"
+  },
+  "detail-116558": {
+    "attempts": 1,
+    "key": "detail-116558",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:05:57 GMT",
+    "sha256": "3ddecc5da2887f64ee4e2d71472899dec0a6d2a69b6ecdda81163edf7c67b1d1",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=116558"
+  },
+  "detail-116713": {
+    "attempts": 1,
+    "key": "detail-116713",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:07:03 GMT",
+    "sha256": "6316cb079e45aff07f03dcb4dce6f493a256ecf601fcd130384a86028f00d97b",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=116713"
+  },
+  "detail-116765": {
+    "attempts": 1,
+    "key": "detail-116765",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:03:58 GMT",
+    "sha256": "c4abfc4775ef4a0f9c4266a8edfb502205a6977cb16bab728fb72e95ef19471d",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=116765"
+  },
+  "detail-116796": {
+    "attempts": 1,
+    "key": "detail-116796",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:06:45 GMT",
+    "sha256": "82890d35003661d798446dfcec3debffae52011c748bf2661eb64831de33d469",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=116796"
+  },
+  "detail-117236": {
+    "attempts": 1,
+    "key": "detail-117236",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:06:59 GMT",
+    "sha256": "593727f81c55eba63f08c6b251f7f8fcceec35dd491bf20541023cd13df4fdbe",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=117236"
+  },
+  "detail-117819": {
+    "attempts": 1,
+    "key": "detail-117819",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:03:51 GMT",
+    "sha256": "409bf396511209e6fa864d2e95e9c9f58d99a654e477022e4326411238c29cce",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=117819"
+  },
+  "detail-117827": {
+    "attempts": 1,
+    "key": "detail-117827",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:05:43 GMT",
+    "sha256": "77706b89a97b808f8d077ef7ba64c9d181d791495622cb970fa57aa8185eeef4",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=117827"
+  },
+  "detail-117831": {
+    "attempts": 1,
+    "key": "detail-117831",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:04:56 GMT",
+    "sha256": "04717fe2afc98763f3e6d1f9f7cb78eea6fea43451605cea3e0270cbbe67d6bf",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=117831"
+  },
+  "detail-117857": {
+    "attempts": 1,
+    "key": "detail-117857",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:03:38 GMT",
+    "sha256": "5d01b584618749525381d285a99b89fbbcb5aa086b392e2603f617ce1dce9818",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=117857"
+  },
+  "detail-118015": {
+    "attempts": 1,
+    "key": "detail-118015",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:05:28 GMT",
+    "sha256": "d5ad9dfcb08bf76d55e262abde9055980e6672cc9b7cc601896be1d8d0c05b19",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=118015"
+  },
+  "detail-118091": {
+    "attempts": 1,
+    "key": "detail-118091",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:06:06 GMT",
+    "sha256": "2e179e814a292f7c96204f7b5ef3e79430579559211d5986ff582bd931fcf6d5",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=118091"
+  },
+  "detail-118106": {
+    "attempts": 1,
+    "key": "detail-118106",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:04:46 GMT",
+    "sha256": "81d2551481b4a4b9100dfc289db9cacebe9198c54828bb475f86b8d0f4381de5",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=118106"
+  },
+  "detail-118191": {
+    "attempts": 1,
+    "key": "detail-118191",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:05:35 GMT",
+    "sha256": "159ae66174237d2b20d4c357fdff37ef28146bc9d806f4806cdbe984617d9505",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=118191"
+  },
+  "detail-118328": {
+    "attempts": 1,
+    "key": "detail-118328",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:05:07 GMT",
+    "sha256": "1842f61e10c3488e98b6fc6476c3f4a1d7e34c65a004541678cdebd3bc728e6b",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=118328"
+  },
+  "detail-118584": {
+    "attempts": 1,
+    "key": "detail-118584",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:03:20 GMT",
+    "sha256": "3d675ba7ae9121be142f9a8417afeb22e214d77559064034ccf73ce697821fda",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=118584"
+  },
+  "detail-119071": {
+    "attempts": 1,
+    "key": "detail-119071",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:04:03 GMT",
+    "sha256": "0272dcc53f45fd33bad99608c914927591a8571b90972689dcbae54c748a8c16",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119071"
+  },
+  "detail-119315": {
+    "attempts": 1,
+    "key": "detail-119315",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:05:22 GMT",
+    "sha256": "5276a6ab523bbd4d4a3d769c70f24f6a60de344dcccafa29a5e316a70251f2a3",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119315"
+  },
+  "detail-119517": {
+    "attempts": 1,
+    "key": "detail-119517",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:07:11 GMT",
+    "sha256": "0e85ca0ca1ac21ce4657abb2a07c9876b35fd018ef3e5aac71e6774e1e494511",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119517"
+  },
+  "direct-104065": {
+    "attempts": 1,
+    "key": "direct-104065",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:05:32 GMT",
+    "sha256": "2feea79d96db49091334cef3ed18fcf04ccf05ced35befa6cc6f0b9567b03d54",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/IF/IF03/20151022/104065/HHRG-114-IF03-20151022.xml"
+  },
+  "direct-105786": {
+    "attempts": 1,
+    "key": "direct-105786",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:04:32 GMT",
+    "sha256": "96c7efca620730fbc8829504399e2c022ef24366be8cb8a4e27c8e5c29a85a8a",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/JU/JU08/20170328/105786/HHRG-115-JU08-20170328.xml"
+  },
+  "direct-105789": {
+    "attempts": 1,
+    "key": "direct-105789",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:03:37 GMT",
+    "sha256": "8782373c37d69d1e02855461d2861199ec4ee62571b1d50f7772e3b736de452d",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/IF/IF14/20170328/105789/HHRG-115-IF14-20170328.xml"
+  },
+  "direct-105993": {
+    "attempts": 1,
+    "key": "direct-105993",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:04:54 GMT",
+    "sha256": "51c5e390aad4d6e8980527c2dd6b9c85598defbadaecb72aadecf6b5c26370fa",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/AS/AS25/20170524/105993/HHRG-115-AS25-20170524.xml"
+  },
+  "direct-106020": {
+    "attempts": 1,
+    "key": "direct-106020",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:03:46 GMT",
+    "sha256": "d4ee64ebb6ad75e77dc288d2cd3b40d6202a9fd3033dd0c7e6eb4422598428b2",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/IF/IF02/20170523/106020/HHRG-115-IF02-20170523.xml"
+  },
+  "direct-106407": {
+    "attempts": 1,
+    "key": "direct-106407",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:04:30 GMT",
+    "sha256": "ce9b7f73f756d642b3cfc692711d40236c00aa6aed98bd804535455a1522f694",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/VR/VR08/20170918/106407/HHRG-115-VR08-20170918.xml"
+  },
+  "direct-106445": {
+    "attempts": 1,
+    "key": "direct-106445",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:06:39 GMT",
+    "sha256": "bda0cfe6002f57d28694c42e67cffc530de67ae1f072d09c07c3feaf74f34b1c",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/AG/AG00/20171011/106445/HHRG-115-AG00-20171011.xml"
+  },
+  "direct-106556": {
+    "attempts": 1,
+    "key": "direct-106556",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:06:22 GMT",
+    "sha256": "5dd4047a293dca14f7ebe85c0a91660085451cc96b71dc1ab2ef693a8ef5d62a",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/SY/SY21/20171025/106556/HHRG-115-SY21-20171025.xml"
+  },
+  "direct-106772": {
+    "attempts": 1,
+    "key": "direct-106772",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:03:42 GMT",
+    "sha256": "2cffb4507a95c45f38cba3428fc1f9467f932333b5328fa959975999e43ddf63",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/PW/PW07/20180117/106772/HHRG-115-PW07-20180117.xml"
+  },
+  "direct-106951": {
+    "attempts": 1,
+    "key": "direct-106951",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:04:36 GMT",
+    "sha256": "df34a366a2b331a383653f0df358d4591b7ed07367b7dbc31e7b4bcc333cb300",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/AS/AS25/20180307/106951/HHRG-115-AS25-20180307.xml"
+  },
+  "direct-106956": {
+    "attempts": 1,
+    "key": "direct-106956",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:04:28 GMT",
+    "sha256": "7a03f5fd653253188b7f732c09a28f875808500d644e616946edb9af8cb7b932",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/GO/GO25/20180307/106956/HHRG-115-GO25-20180307.xml"
+  },
+  "direct-108356": {
+    "attempts": 1,
+    "key": "direct-108356",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:04:38 GMT",
+    "sha256": "1af4442370b911b758ecfbae2271a7bb129207f3ad164935cd2657c6ff5636a7",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/IF/IF02/20180523/108356/HHRG-115-IF02-20180523.xml"
+  },
+  "direct-108525": {
+    "attempts": 1,
+    "key": "direct-108525",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:05:02 GMT",
+    "sha256": "395b696592234f8ea87f3f62b403919f5b98a14e9479b6ab3d8b6c1e4244af94",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/IF/IF17/20180711/108525/HHRG-115-IF17-20180711.xml"
+  },
+  "direct-108608": {
+    "attempts": 1,
+    "key": "direct-108608",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:05:50 GMT",
+    "sha256": "f4feb754302cc946c499f757e7ec1284ba5a2755bf65816a3e73e18b11cbb072",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/GO/GO25/20180725/108608/HHRG-115-GO25-20180725.xml"
+  },
+  "direct-108652": {
+    "attempts": 1,
+    "key": "direct-108652",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:03:36 GMT",
+    "sha256": "b94bca88d6abf1e48a61922a7214808cd986b32dbbc7f57cac04bfd76f73d192",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/FA/FA07/20180906/108652/HHRG-115-FA07-20180906.xml"
+  },
+  "direct-108741": {
+    "attempts": 1,
+    "key": "direct-108741",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:05:38 GMT",
+    "sha256": "feae22d0e0e1be8e911872e979194244378a3686725d4f1c1cd05574f60ed07a",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/GO/GO28/20180927/108741/HHRG-115-GO28-20180927.xml"
+  },
+  "direct-108960": {
+    "attempts": 1,
+    "key": "direct-108960",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:05:00 GMT",
+    "sha256": "7194dbff5d5806a98fac9ac13f7b94df76a361eff30aeb401d2308b860c0f64f",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/AP/AP07/20190227/108960/HHRG-116-AP07-20190227.xml"
+  },
+  "direct-109002": {
+    "attempts": 1,
+    "key": "direct-109002",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:06:53 GMT",
+    "sha256": "b72705d5b073cb8668ea1d1ead4e8a7ac09ea617b32b31cb79ec8610ec462492",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/AP/AP15/20190306/109002/HHRG-116-AP15-20190306.xml"
+  },
+  "direct-109331": {
+    "attempts": 1,
+    "key": "direct-109331",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:04:34 GMT",
+    "sha256": "81ab1bd69be4c84ed75b9945bec3e33dc244162b025d156850450b1e4b319702",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/AG/AG29/20190430/109331/HHRG-116-AG29-20190430.xml"
+  },
+  "direct-109346": {
+    "attempts": 1,
+    "key": "direct-109346",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:03:48 GMT",
+    "sha256": "66110c6b136d61e32e13b09500a8fdd0f05903901d6cab999bd4d6d156e45997",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/AS/AS25/20190501/109346/HHRG-116-AS25-20190501.xml"
+  },
+  "direct-109523": {
+    "attempts": 1,
+    "key": "direct-109523",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:07:15 GMT",
+    "sha256": "872288d5dee5354644fc5249f4ccb33230fd9871d872bcc02455d7fb08d68ca5",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/HM/HM00/20190522/109523/HHRG-116-HM00-20190522.xml"
+  },
+  "direct-109693": {
+    "attempts": 1,
+    "key": "direct-109693",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:05:40 GMT",
+    "sha256": "1d7e05ca4297fd255a697af4488e24848b719610663c05579e2fa6fa404d839b",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/II/II15/20190625/109693/HHRG-116-II15-20190625.xml"
+  },
+  "direct-109716": {
+    "attempts": 1,
+    "key": "direct-109716",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:05:04 GMT",
+    "sha256": "d6c775d15915ce603087f8ad60ce6a93f02e3f3a4cc0f307d4adc46995046733",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/FA/FA14/20190626/109716/HHRG-116-FA14-20190626.xml"
+  },
+  "direct-109848": {
+    "attempts": 1,
+    "key": "direct-109848",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:03:18 GMT",
+    "sha256": "d0034e1ed5d42a8ed796aae1e4caf80f83308e37b71da25148be6b3d5b55b751",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/GO/GO02/20190724/109848/HHRG-116-GO02-20190724.xml"
+  },
+  "direct-110729": {
+    "attempts": 1,
+    "key": "direct-110729",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:04:26 GMT",
+    "sha256": "c55a9b406359ea6e4b2799794469ad5ea16627f5cedbaeb8d7fe2164e5df33d0",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/II/II24/20200312/110729/HHRG-116-II24-20200312.xml"
+  },
+  "direct-110801": {
+    "attempts": 1,
+    "key": "direct-110801",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:06:15 GMT",
+    "sha256": "53c6442ba2ba64ea1c2a12705911592d353c37f575d9e1e0e7fa1aea164e8a83",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/BA/BA00/20200617/110801/HHRG-116-BA00-20200617.xml"
+  },
+  "direct-112851": {
+    "attempts": 1,
+    "key": "direct-112851",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:06:51 GMT",
+    "sha256": "8c5f85969a027157027de2eab7b38c80f54872a3362186ff65977367296a441e",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/FA/FA00/20210629/112851/HHRG-117-FA00-20210629.xml"
+  },
+  "direct-114336": {
+    "attempts": 1,
+    "key": "direct-114336",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:04:44 GMT",
+    "sha256": "414b12c019e7750020013efa2a649455291f9d68b1f004c88829f2f4a2763c94",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/JU/JU10/20220120/114336/HHRG-117-JU10-20220120.xml"
+  },
+  "direct-114381": {
+    "attempts": 1,
+    "key": "direct-114381",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:06:04 GMT",
+    "sha256": "50827b89fbd616d23c59c3087a15c7fa04c1afd0f41fd39805a21a259ec407c9",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/II/II00/20220208/114381/HHRG-117-II00-20220208.xml"
+  },
+  "direct-114409": {
+    "attempts": 1,
+    "key": "direct-114409",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:05:10 GMT",
+    "sha256": "5c8f2c5d963aa6b1ecf8e2e1cad88720eb209abb8aacbcec5b11f85ea3c5f80a",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/WM/WM05/20220215/114409/HHRG-117-WM05-20220215.xml"
+  },
+  "direct-114511": {
+    "attempts": 1,
+    "key": "direct-114511",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:05:26 GMT",
+    "sha256": "161345b1df45ac6127efaef162edbe4bce926abf33a5375660cc4cfbbf1715c8",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/VR/VR00/20220317/114511/HHRG-117-VR00-20220317.xml"
+  },
+  "direct-114646": {
+    "attempts": 1,
+    "key": "direct-114646",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:05:48 GMT",
+    "sha256": "0624ddb847cb5eb7212bd504cb96c2dfc21477611bb158e67621b8fc3d0194f3",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/AP/AP02/20220427/114646/HHRG-117-AP02-20220427.xml"
+  },
+  "direct-114676": {
+    "attempts": 1,
+    "key": "direct-114676",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:06:49 GMT",
+    "sha256": "a551e7c075434e6d73fd5bf235604b9402ec016470d667ce76a593d36bead699",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/AP/AP24/20220427/114676/HHRG-117-AP24-20220427.xml"
+  },
+  "direct-114735": {
+    "attempts": 1,
+    "key": "direct-114735",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:05:46 GMT",
+    "sha256": "b69c74a22b5e7bfb92138a2fe68c38b452eca26ee6d48f704a92b62cab4e90c3",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/HM/HM11/20220518/114735/HHRG-117-HM11-20220518.xml"
+  },
+  "direct-114933": {
+    "attempts": 1,
+    "key": "direct-114933",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:06:28 GMT",
+    "sha256": "4e97d859dbb902e3b7294680e235c2ac6f6faacfbc8e05297f2b6cf5fc84c0db",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/GO/GO00/20220622/114933/HHRG-117-GO00-20220622.xml"
+  },
+  "direct-115409": {
+    "attempts": 1,
+    "key": "direct-115409",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:03:44 GMT",
+    "sha256": "9f0dccc49bc6c0cf5be876d11884757cd1cd3489e1b8769c5757d8a0a1648917",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/AP/AP04/20230308/115409/HHRG-118-AP04-20230308.xml"
+  },
+  "direct-115518": {
+    "attempts": 1,
+    "key": "direct-115518",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:03:32 GMT",
+    "sha256": "60dc156ae42d2e4d3be7457624999c18ed26be1784c7e3090fec7a0a7fab8518",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/BU/BU00/20230323/115518/HHRG-118-BU00-20230323.xml"
+  },
+  "direct-115768": {
+    "attempts": 1,
+    "key": "direct-115768",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:05:16 GMT",
+    "sha256": "bdb4a0f42185176ef29c783c7e03f95e0798a11636fdfa699fefcf0c5e06eeed",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/WM/WM00/20230419/115768/HHRG-118-WM00-20230419.xml"
+  },
+  "direct-115894": {
+    "attempts": 1,
+    "key": "direct-115894",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:06:16 GMT",
+    "sha256": "caa6137f506b2eca30ab2d420da26979c112b6b6dc88913de4dea678a51a50dc",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/AG/AG03/20230511/115894/HHRG-118-AG03-20230511.xml"
+  },
+  "event-101387": {
+    "attempts": 1,
+    "key": "event-101387",
+    "method": "POST",
+    "retrieved": "Sat, 19 Dec 2026 07:05:15 GMT",
+    "sha256": "5e8664e4aa98b673ff2277fb6c9d60673a56b57f2b4f442e6127466f1b7fef8a",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=101387"
+  },
+  "event-102236": {
+    "attempts": 1,
+    "key": "event-102236",
+    "method": "POST",
+    "retrieved": "Sat, 19 Dec 2026 07:04:16 GMT",
+    "sha256": "ac05f77f0a14c8928f059f6226203fb5f9431c65748b43023684d459edbf6d4c",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=102236"
+  },
+  "event-102565": {
+    "attempts": 1,
+    "key": "event-102565",
+    "method": "POST",
+    "retrieved": "Sat, 19 Dec 2026 07:04:53 GMT",
+    "sha256": "cd4960fd97ce9f9509c8b389fa3dcb670f09a46ed0458fc7529bc5b0586dc718",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=102565"
+  },
+  "event-104190": {
+    "attempts": 1,
+    "key": "event-104190",
+    "method": "POST",
+    "retrieved": "Sat, 19 Dec 2026 07:03:56 GMT",
+    "sha256": "2c359e26fba7ee318941ad6dcf4c52cab7a9847705b13e4d14fc59eee52a6b20",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=104190"
+  },
+  "event-112611": {
+    "attempts": 1,
+    "key": "event-112611",
+    "method": "POST",
+    "retrieved": "Sat, 19 Dec 2026 07:04:09 GMT",
+    "sha256": "ce1241804d038e09062402111a3545443e7dbe0cf49a93a33ebb530636e00b50",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=112611"
+  },
+  "event-115599": {
+    "attempts": 1,
+    "key": "event-115599",
+    "method": "POST",
+    "retrieved": "Sat, 19 Dec 2026 07:06:13 GMT",
+    "sha256": "934060a4d1131da74aacd5974dd369b4c2d2d0a33f9e501a2fb3b5ed799ca624",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=115599"
+  },
+  "event-116271": {
+    "attempts": 1,
+    "key": "event-116271",
+    "method": "POST",
+    "retrieved": "Sat, 19 Dec 2026 07:05:55 GMT",
+    "sha256": "2fa8e6c8d2e75f74e8969b8742da72c6b18c103c152dec11334d6c4aed8ed13e",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=116271"
+  },
+  "event-117236": {
+    "attempts": 1,
+    "key": "event-117236",
+    "method": "POST",
+    "retrieved": "Sat, 19 Dec 2026 07:07:01 GMT",
+    "sha256": "46d528a59261dd1e5b093560e0adf854123980748f651021121f4579f9b52e11",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=117236"
+  },
+  "event-118106": {
+    "attempts": 1,
+    "key": "event-118106",
+    "method": "POST",
+    "retrieved": "Sat, 19 Dec 2026 07:04:49 GMT",
+    "sha256": "3cbd9dc58cd169e7fe73981b85373c91e4dc25e6bfee70dfed742998fad65c61",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=118106"
+  },
+  "event-118328": {
+    "attempts": 1,
+    "key": "event-118328",
+    "method": "POST",
+    "retrieved": "Sat, 19 Dec 2026 07:05:08 GMT",
+    "sha256": "6e06a74a3f35403c5b70fbbc1ce7d3ad2f4889bd6b12610cac3573ade92674ca",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=118328"
+  },
+  "event-119071": {
+    "attempts": 1,
+    "key": "event-119071",
+    "method": "POST",
+    "retrieved": "Sat, 19 Dec 2026 07:04:04 GMT",
+    "sha256": "85ec10a311db028efac1a13b9cdaacee6fd4792cfb23788486c3edc70d07f835",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119071"
+  },
+  "event-119315": {
+    "attempts": 1,
+    "key": "event-119315",
+    "method": "POST",
+    "retrieved": "Sat, 19 Dec 2026 07:05:24 GMT",
+    "sha256": "d7e306ca3cfb1b4283ceb1c70da41562c1c19c739c493bf4f6b43a84bc6a9cc1",
+    "status": 200,
+    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119315"
+  },
+  "linked-100052": {
+    "attempts": 1,
+    "key": "linked-100052",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:06:02 GMT",
+    "sha256": "50964e15784e77227b1385c206421833d66bd69a7a87420b3388ebbb82c19936",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/RU/RU00/20130104/100052/HMTG-113-RU00-20130104.xml"
+  },
+  "linked-100371": {
+    "attempts": 1,
+    "key": "linked-100371",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:04:42 GMT",
+    "sha256": "9fbfea3e80378af3cc6dc432c53d340a5d45d8727dc3ad6b7fba175725dcd9eb",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/PW/PW07/20130226/100371/HHRG-113-PW07-20130226.xml"
+  },
+  "linked-100582": {
+    "attempts": 1,
+    "key": "linked-100582",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:03:30 GMT",
+    "sha256": "95bf58894195a1af2e43992ddaaf5360b8d5ea4f3c88e6e5c8f485f3bac251cd",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/AP/AP23/20130409/100582/HHRG-113-AP23-20130409.xml"
+  },
+  "linked-100630": {
+    "attempts": 1,
+    "key": "linked-100630",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:07:09 GMT",
+    "sha256": "690f9c1d6292a63531b529db918e6a9132f10aa457c84684aec95122ee6fa471",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/HM/HM05/20130425/100630/HHRG-113-HM05-20130425.xml"
+  },
+  "linked-100717": {
+    "attempts": 1,
+    "key": "linked-100717",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:07:19 GMT",
+    "sha256": "5ca1abbad128e7bff3e275282e76afbd46c2531df6f7d19046116f503e94249a",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/AP/AP02/20130425/100717/HHRG-113-AP02-20130425.xml"
+  },
+  "linked-100752": {
+    "attempts": 1,
+    "key": "linked-100752",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:03:26 GMT",
+    "sha256": "c9eb0b5cc8c506d6aa5fba124733656ba9f6d626920609f3011f3b8e03c7b516",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/JU/JU08/20130425/100752/HHRG-113-JU08-20130425.xml"
+  },
+  "linked-101326": {
+    "attempts": 1,
+    "key": "linked-101326",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:04:24 GMT",
+    "sha256": "f278b7c635a1e3b27336daca0933367d8ee44b46befb01ae57011a66af20f50d",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/JU/JU05/20130919/101326/HHRG-113-JU05-20130919.xml"
+  },
+  "linked-101986": {
+    "attempts": 1,
+    "key": "linked-101986",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:06:21 GMT",
+    "sha256": "c3da7a81c0dc7e68dc3715b54ed62aa56976330d42ec667a0e33f3b79c95b891",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/JU/JU08/20140326/101986/HHRG-113-JU08-20140326.xml"
+  },
+  "linked-102033": {
+    "attempts": 1,
+    "key": "linked-102033",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:06:57 GMT",
+    "sha256": "b28f23ea33356cd8f009c7627c818d64e3092a3853738f4b2a66ec62dd2cd711",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/IF/IF02/20140401/102033/HHRG-113-IF02-20140401.xml"
+  },
+  "linked-102451": {
+    "attempts": 1,
+    "key": "linked-102451",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:06:42 GMT",
+    "sha256": "2bbf34f47ab016aa55cc4a2d508318e754d8b15fe9df84f2a6b14697f373fa01",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/IF/IF14/20140711/102451/HMTG-113-IF14-20140711.xml"
+  },
+  "linked-103807": {
+    "attempts": 1,
+    "key": "linked-103807",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:04:20 GMT",
+    "sha256": "d48ec54dd8f164e8bc5cf520a3044390b87a301d5468b49d6f68081dd4c3f806",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/FA/FA00/20150723/103807/HHRG-114-FA00-20150723.xml"
+  },
+  "linked-105171": {
+    "attempts": 1,
+    "key": "linked-105171",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:06:37 GMT",
+    "sha256": "9e090e98ffeda8248b3ba48f3107b6a2b8232de37d8e52b8b725d7260c190abe",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/IF/IF02/20160708/105171/HHRG-114-IF02-20160708.xml"
+  },
+  "linked-105390": {
+    "attempts": 1,
+    "key": "linked-105390",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:06:32 GMT",
+    "sha256": "9ffeb5a83f48677c2c76b50d5c1ebead398c7125494a43a4b89f2e06cebfc8d4",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/JU/JU00/20160928/105390/HHRG-114-JU00-20160928.xml"
+  },
+  "linked-109874": {
+    "attempts": 1,
+    "key": "linked-109874",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:06:26 GMT",
+    "sha256": "9b99dd195f80355c0754754f359eb7639f8b502b16fec1a2c6d8e862029deffb",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/CN/CN00/20190801/109874/HHRG-116-CN00-20190801.xml"
+  },
+  "linked-114126": {
+    "attempts": 1,
+    "key": "linked-114126",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:04:12 GMT",
+    "sha256": "f6b0320801c1300224f58b8a8080899a98f0400e02d5adff63b99f1c88376d2b",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/BA/BA04/20211015/114126/HHRG-117-BA04-20211015.xml"
+  },
+  "linked-116557": {
+    "attempts": 1,
+    "key": "linked-116557",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:05:20 GMT",
+    "sha256": "547461aed03e89eba6b4e5bce7fb11a0884de0bff93224ed0f7acfcc2c972f7c",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/SM/SM00/20231108/116557/HHRG-118-SM00-20231108.xml"
+  },
+  "linked-116558": {
+    "attempts": 1,
+    "key": "linked-116558",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:05:58 GMT",
+    "sha256": "d97e54b62785d9db7f54406713383ee79750ccffd892d385093b1e771f81e4c6",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/SM/SM00/20231114/116558/HHRG-118-SM00-20231114.xml"
+  },
+  "linked-116713": {
+    "attempts": 1,
+    "key": "linked-116713",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:07:04 GMT",
+    "sha256": "ddc0575d76dd5cc3e8c46f04c1780e1134673ed4ef78e9b463097063cbfa3366",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/SM/SM00/20240111/116713/HHRG-118-SM00-20240111.xml"
+  },
+  "linked-116765": {
+    "attempts": 1,
+    "key": "linked-116765",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:04:00 GMT",
+    "sha256": "2df8dfc3309a9d2f19f43a58586c21f32738e858310fad0f4105826b51a2dbed",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/VR/VR00/20240130/116765/HHRG-118-VR00-20240130.xml"
+  },
+  "linked-116796": {
+    "attempts": 1,
+    "key": "linked-116796",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:06:47 GMT",
+    "sha256": "a4ea8922a8120f61332e88cf8eefd0dddd9fcaf6407691900c9a9d1e26751342",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/ED/ED02/20240215/116796/HHRG-118-ED02-20240215.xml"
+  },
+  "linked-117819": {
+    "attempts": 1,
+    "key": "linked-117819",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:03:52 GMT",
+    "sha256": "47462906f25f7b471aab928b387b73b272d00aaa05195cc6d7ac5a7b5e0cb552",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/PW/PW12/20250122/117819/HHRG-119-PW12-20250122.xml"
+  },
+  "linked-117827": {
+    "attempts": 1,
+    "key": "linked-117827",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:05:44 GMT",
+    "sha256": "49f0bccc4f0a3174f947efeab30317eef62eff1a0cce72246e467b84f2b0a8ac",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/JU/JU01/20250122/117827/HHRG-119-JU01-20250122.xml"
+  },
+  "linked-117831": {
+    "attempts": 1,
+    "key": "linked-117831",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:04:58 GMT",
+    "sha256": "02b526f18a7ea27ddb28fdf96c32763a2be47f1a01da5f5b6ec8cc46b282bc10",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/SM/SM00/20250122/117831/HMTG-119-SM00-20250122.xml"
+  },
+  "linked-117857": {
+    "attempts": 1,
+    "key": "linked-117857",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:03:40 GMT",
+    "sha256": "87f6b9d67779365b93410abed6a32066c8141381509d3c4ff86c74555e68e92c",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/IF/IF14/20250206/117857/HHRG-119-IF14-20250206.xml"
+  },
+  "linked-118015": {
+    "attempts": 1,
+    "key": "linked-118015",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:05:30 GMT",
+    "sha256": "958750ff6c17969d99b6ca2491f0778b99a0b5e43ce64216ddac0a7064522b00",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/FA/FA16/20250312/118015/HHRG-119-FA16-20250312.xml"
+  },
+  "linked-118091": {
+    "attempts": 1,
+    "key": "linked-118091",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:06:09 GMT",
+    "sha256": "8028ee830e2ff1ed839f49f6cb1e47b8e18d5d5b1aa91c1be7e58ea4921c62fb",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/FA/FA17/20250408/118091/HHRG-119-FA17-20250408.xml"
+  },
+  "linked-118191": {
+    "attempts": 1,
+    "key": "linked-118191",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:05:36 GMT",
+    "sha256": "26f270a37c4ca3db65cd5e66e2faacffd8ffceae1ec3cb12888375c84beb0bd2",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/AP/AP23/20250506/118191/HHRG-119-AP23-20250506.xml"
+  },
+  "linked-118584": {
+    "attempts": 1,
+    "key": "linked-118584",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:03:22 GMT",
+    "sha256": "a27222e9bc482b1dc237fd1b573e707c1f8ab9f702add87cecc1281fd390b7db",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/GO/GO27/20250909/118584/HHRG-119-GO27-20250909.xml"
+  },
+  "linked-119517": {
+    "attempts": 1,
+    "key": "linked-119517",
+    "method": "GET",
+    "retrieved": "Sat, 19 Dec 2026 07:07:13 GMT",
+    "sha256": "c2fe4dd6924e21880069f1aa061d3aaa55182f0810cc6f84987b73371e400ca4",
+    "status": 200,
+    "url": "https://docs.house.gov/meetings/VR/VR00/20260902/119517/HHRG-119-VR00-20260902.xml"
+  }
+}

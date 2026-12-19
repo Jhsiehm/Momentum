@@ -2,6 +2,12 @@
 
 Record each meaningful work batch with its date, changes, validation, and remaining work. Detailed research receipts remain in `docs/operations/`.
 
+## 2026-12-19 — Expanded committee and control study design
+
+- Prepared [expanded-agenda-v2](research/EXPANDED_AGENDA_20261219.md) on 144,388 H.R. and S. records from 108–119. Extended committee histories, House and Senate scheduling, daily party-control measures and matched comparisons of historical span, calendar source and chamber margins. The [weekly test](operations/runs/2026-12-19-expanded-agenda/weekly-protocol.md) separately evaluates committee work in the following week.
+- The [exposure check](operations/runs/2026-12-19-expanded-agenda/inputs/source-families.tsv) motivates a strict subset. Of 6,129 first-time stage-test 119th IDs only 37 have no prior evaluation relative. Pre-fit replay matched the v1 predictors on 103,949 windows. [Control support](operations/runs/2026-12-19-expanded-agenda/support.md) improved with recent training terms. General and full Senate ties coincided at every eligible checkpoint, so only one enters the model.
+- Tested the three-phase split, hidden-label mounts, clipping, locks and synthetic score replay. The full suite ran 1,250 tests with one unavailable local pilot and 21 matrix warnings. All 60 focused tests then passed in standard and optimized Docker with runtime warnings fatal. The [reproduction record](operations/runs/2026-12-19-expanded-agenda/replay.md) covers pre-fit issues. At registration there has been no fitting or predictive test on the real v2 study records. Predictive scoring and independent replay remain pending. No live change.
+
 ## 2026-12-19 — Scored and audited the committee agenda comparison
 
 - Pushed registration 2ab6962 before fitting. Ran 77 new stage fits, a separate weekly comparison and two no-fit replays in network-disabled Docker. [The receipt](operations/runs/2026-12-19-stage-agenda.md) includes every case, feature group, decision and reviewed error. None of 33 stage comparisons passed the 2% rule. Named notices reduced weekly Brier loss by 2.76%, 3.75% and 2.20%, with the last week-clustered interval crossing zero. Live models stayed frozen.

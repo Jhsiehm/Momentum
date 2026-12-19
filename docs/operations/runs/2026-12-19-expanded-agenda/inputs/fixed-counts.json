@@ -1,0 +1,96 @@
+{
+  "phases": {
+    "early": {
+      "committee": 5127,
+      "committee_next": 5122,
+      "day30": 28030,
+      "first": 3430,
+      "floor": 601,
+      "intro": 29486,
+      "intro_next": 29355,
+      "resolve": 261,
+      "second": 1567,
+      "short_committee": 5151,
+      "short_intro": 29861
+    },
+    "final": {
+      "committee": 1299,
+      "committee_next": 1299,
+      "day30": 12826,
+      "first": 326,
+      "floor": 40,
+      "intro": 13115,
+      "intro_next": 13092,
+      "resolve": 5,
+      "second": 33,
+      "short_committee": 82,
+      "short_intro": 1019
+    },
+    "past": {
+      "committee": 1478,
+      "committee_next": 1478,
+      "day30": 7153,
+      "first": 750,
+      "floor": 67,
+      "intro": 7742,
+      "intro_next": 7699,
+      "resolve": 43,
+      "second": 222,
+      "short_committee": 114,
+      "short_intro": 713
+    },
+    "rolling": {
+      "committee": 10306,
+      "committee_next": 10301,
+      "day30": 51240,
+      "first": 6312,
+      "floor": 1075,
+      "intro": 53769,
+      "intro_next": 53587,
+      "resolve": 411,
+      "second": 2391,
+      "short_committee": 9198,
+      "short_intro": 48157
+    },
+    "static": {
+      "committee": 8362,
+      "committee_next": 8357,
+      "day30": 41203,
+      "first": 5339,
+      "floor": 799,
+      "intro": 43267,
+      "intro_next": 43095,
+      "resolve": 374,
+      "second": 2144,
+      "short_committee": 8429,
+      "short_intro": 44076
+    },
+    "test": {
+      "committee": 4422,
+      "committee_next": 4422,
+      "day30": 34553,
+      "first": 1573,
+      "floor": 392,
+      "intro": 36334,
+      "intro_next": 36229,
+      "resolve": 39,
+      "second": 277,
+      "short_committee": 481,
+      "short_intro": 4384
+    }
+  },
+  "terms": {
+    "108": 19083,
+    "109": 24723,
+    "110": 26892,
+    "111": 26009,
+    "112": 24812,
+    "113": 17757,
+    "114": 32433,
+    "115": 22684,
+    "116": 27943,
+    "117": 38144,
+    "118": 41846,
+    "119": 43136
+  }
+}

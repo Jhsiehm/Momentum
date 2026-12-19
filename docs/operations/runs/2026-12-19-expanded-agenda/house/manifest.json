@@ -1,0 +1,276 @@
+{
+  "as_of": "2026-12-19",
+  "bicam_meetings": 7453,
+  "bicam_only": 259,
+  "bicam_only_selected": 52,
+  "bill_events": 6086,
+  "by_congress": {
+    "108": {
+      "bill_kinds": {},
+      "bills": 0,
+      "events": 0,
+      "notices": 0,
+      "panel_kinds": {},
+      "panels": 0,
+      "parents": 0
+    },
+    "109": {
+      "bill_kinds": {},
+      "bills": 0,
+      "events": 0,
+      "notices": 0,
+      "panel_kinds": {},
+      "panels": 0,
+      "parents": 0
+    },
+    "110": {
+      "bill_kinds": {},
+      "bills": 0,
+      "events": 0,
+      "notices": 0,
+      "panel_kinds": {},
+      "panels": 0,
+      "parents": 0
+    },
+    "111": {
+      "bill_kinds": {},
+      "bills": 0,
+      "events": 0,
+      "notices": 0,
+      "panel_kinds": {},
+      "panels": 0,
+      "parents": 0
+    },
+    "112": {
+      "bill_kinds": {},
+      "bills": 0,
+      "events": 28,
+      "notices": 0,
+      "panel_kinds": {},
+      "panels": 0,
+      "parents": 0
+    },
+    "113": {
+      "bill_kinds": {
+        "hearing": 143,
+        "markup": 343,
+        "other": 59
+      },
+      "bills": 454,
+      "events": 560,
+      "notices": 545,
+      "panel_kinds": {
+        "hearing": 127,
+        "markup": 229,
+        "other": 73
+      },
+      "panels": 429,
+      "parents": 19
+    },
+    "114": {
+      "bill_kinds": {
+        "hearing": 113,
+        "markup": 494,
+        "other": 75
+      },
+      "bills": 556,
+      "events": 629,
+      "notices": 682,
+      "panel_kinds": {
+        "hearing": 99,
+        "markup": 246,
+        "other": 73
+      },
+      "panels": 418,
+      "parents": 18
+    },
+    "115": {
+      "bill_kinds": {
+        "hearing": 261,
+        "markup": 715,
+        "other": 1
+      },
+      "bills": 744,
+      "events": 718,
+      "notices": 977,
+      "panel_kinds": {
+        "hearing": 257,
+        "markup": 259,
+        "other": 17
+      },
+      "panels": 533,
+      "parents": 20
+    },
+    "116": {
+      "bill_kinds": {
+        "hearing": 234,
+        "markup": 292,
+        "other": 61
+      },
+      "bills": 536,
+      "events": 538,
+      "notices": 587,
+      "panel_kinds": {
+        "hearing": 170,
+        "markup": 184,
+        "other": 68
+      },
+      "panels": 422,
+      "parents": 21
+    },
+    "117": {
+      "bill_kinds": {
+        "hearing": 328,
+        "markup": 392,
+        "other": 87
+      },
+      "bills": 660,
+      "events": 488,
+      "notices": 807,
+      "panel_kinds": {
+        "hearing": 128,
+        "markup": 189,
+        "other": 59
+      },
+      "panels": 376,
+      "parents": 25
+    },
+    "118": {
+      "bill_kinds": {
+        "hearing": 315,
+        "markup": 752,
+        "other": 77
+      },
+      "bills": 881,
+      "events": 546,
+      "notices": 1144,
+      "panel_kinds": {
+        "hearing": 120,
+        "markup": 214,
+        "other": 60
+      },
+      "panels": 394,
+      "parents": 22
+    },
+    "119": {
+      "bill_kinds": {
+        "hearing": 405,
+        "markup": 847,
+        "other": 92
+      },
+      "bills": 1004,
+      "events": 452,
+      "notices": 1344,
+      "panel_kinds": {
+        "hearing": 100,
+        "markup": 203,
+        "other": 46
+      },
+      "panels": 349,
+      "parents": 18
+    }
+  },
+  "by_year": {
+    "2009": 2,
+    "2011": 72,
+    "2012": 62,
+    "2013": 149,
+    "2014": 138,
+    "2015": 140,
+    "2016": 124,
+    "2017": 142,
+    "2018": 129,
+    "2019": 161,
+    "2020": 128,
+    "2021": 158,
+    "2022": 128,
+    "2023": 129,
+    "2024": 121,
+    "2025": 112,
+    "2026": 111
+  },
+  "catalog_ids": 15317,
+  "clerk_dates_reused": 229,
+  "clerk_listings": 15813,
+  "clerk_meetings": 15058,
+  "discovered": 3984,
+  "distinct_bills": 4835,
+  "distinct_panels": 115,
+  "distinct_parents": 27,
+  "document_count": 15651,
+  "document_reasons": {
+    "description_conflict": 24,
+    "eligible": 6203,
+    "file_link_conflict": 23,
+    "no_advance_meeting": 3087,
+    "no_direct_number": 3911,
+    "outside_advance_window": 1484,
+    "unconfirmed_release": 4,
+    "undated": 915
+  },
+  "earliest_day": "2009-02-25",
+  "event_reasons": {
+    "date_mismatch": 3,
+    "eligible": 2908,
+    "missing_xml": 25,
+    "outside_advance_window": 1012,
+    "postponed_snapshot": 29,
+    "type_conflict": 6,
+    "undated": 1
+  },
+  "files": {
+    "catalog.tsv": "3dd2fc8765ee152ee88e2c7627a9f95a55c96bea00f7e878b10a6a36a9791e6c",
+    "documents.tsv": "e7dff0dfe0f09320fa8468a954efd06f9cf918e6190b44fae1d80755054ceaa9",
+    "events.tsv": "be5c96bb2b20d7b547a222b43cdf74e892b764b9356b5309eddfad4eeaf9e4ca",
+    "notices.tsv": "eebfc16c8ea2e4cb40b788fa22fdbe17d52200b6b22e43f49f5d8c2d63d0267e",
+    "panels.tsv": "d38fd862dbc584dbe02917e45cd693ca2c41c733faac8fae6065cb235c085685",
+    "sources.json": "d3d2b3b692842384bc7003b9dac4cf4f507da2dfa5888c4103b057456c7dd1e6"
+  },
+  "hashes": {
+    "catalog.tsv": "3dd2fc8765ee152ee88e2c7627a9f95a55c96bea00f7e878b10a6a36a9791e6c",
+    "documents.tsv": "e7dff0dfe0f09320fa8468a954efd06f9cf918e6190b44fae1d80755054ceaa9",
+    "events.tsv": "be5c96bb2b20d7b547a222b43cdf74e892b764b9356b5309eddfad4eeaf9e4ca",
+    "notices.tsv": "eebfc16c8ea2e4cb40b788fa22fdbe17d52200b6b22e43f49f5d8c2d63d0267e",
+    "panels.tsv": "d38fd862dbc584dbe02917e45cd693ca2c41c733faac8fae6065cb235c085685",
+    "sources.json": "d3d2b3b692842384bc7003b9dac4cf4f507da2dfa5888c4103b057456c7dd1e6"
+  },
+  "http_attempts": {
+    "1": 8440,
+    "2": 1
+  },
+  "http_status": {
+    "200": 8419,
+    "404": 22
+  },
+  "latest_day": "2026-12-16",
+  "locator_archive": {
+    "sha256": "27e52cbc40c5a0281af5c89cecb62f0296d8c2b1585a0cece32d5f4b52ae196d",
+    "url": "https://downloads.bicam.net/committee-meetings/bicam_committeemeetings.zip"
+  },
+  "meetings_with_bill": 1391,
+  "months": 216,
+  "prior": {
+    "events": 343,
+    "manifest_sha256": "6f45514b014220cfb48b6a1a820becfe8526d1a22ac0639b93504f084e2e2499",
+    "notices": 1242,
+    "panel_entries": 279
+  },
+  "published_panel_events": 2921,
+  "selected_days": 2006,
+  "selection": {
+    "bicam_bill": 711,
+    "bicam_bill_document": 354,
+    "bicam_markup": 941,
+    "bicam_title": 1764,
+    "clerk_title": 3641,
+    "prior": 343
+  },
+  "source_count": 8441,
+  "statuses": {
+    "": 25,
+    "P": 29,
+    "R": 250,
+    "S": 3680
+  },
+  "version": "house-expanded-agenda-v2"
+}

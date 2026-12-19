@@ -1,0 +1,1710 @@
+{
+  "checks": {
+    "house_election": [
+      {
+        "computed": [
+          211,
+          222,
+          1
+        ],
+        "day": "1999-01-03",
+        "match": false,
+        "official": [
+          211,
+          223,
+          1
+        ]
+      },
+      {
+        "computed": [
+          211,
+          221,
+          2
+        ],
+        "day": "2001-01-03",
+        "match": false,
+        "official": [
+          212,
+          221,
+          2
+        ]
+      },
+      {
+        "computed": [
+          204,
+          229,
+          1
+        ],
+        "day": "2003-01-03",
+        "match": false,
+        "official": [
+          205,
+          229,
+          1
+        ]
+      },
+      {
+        "computed": [
+          201,
+          232,
+          1
+        ],
+        "day": "2005-01-03",
+        "match": false,
+        "official": [
+          202,
+          232,
+          1
+        ]
+      },
+      {
+        "computed": [
+          233,
+          202,
+          0
+        ],
+        "day": "2007-01-03",
+        "match": true,
+        "official": [
+          233,
+          202,
+          0
+        ]
+      },
+      {
+        "computed": [
+          256,
+          178,
+          0
+        ],
+        "day": "2009-01-03",
+        "match": false,
+        "official": [
+          257,
+          178,
+          0
+        ]
+      },
+      {
+        "computed": [
+          193,
+          242,
+          0
+        ],
+        "day": "2011-01-03",
+        "match": true,
+        "official": [
+          193,
+          242,
+          0
+        ]
+      },
+      {
+        "computed": [
+          200,
+          233,
+          0
+        ],
+        "day": "2013-01-03",
+        "match": false,
+        "official": [
+          201,
+          234,
+          0
+        ]
+      },
+      {
+        "computed": [
+          188,
+          246,
+          0
+        ],
+        "day": "2015-01-03",
+        "match": false,
+        "official": [
+          188,
+          247,
+          0
+        ]
+      },
+      {
+        "computed": [
+          193,
+          241,
+          0
+        ],
+        "day": "2017-01-03",
+        "match": false,
+        "official": [
+          194,
+          241,
+          0
+        ]
+      },
+      {
+        "computed": [
+          235,
+          198,
+          0
+        ],
+        "day": "2019-01-03",
+        "match": false,
+        "official": [
+          235,
+          199,
+          0
+        ]
+      },
+      {
+        "computed": [
+          222,
+          211,
+          0
+        ],
+        "day": "2021-01-03",
+        "match": false,
+        "official": [
+          222,
+          212,
+          0
+        ]
+      },
+      {
+        "computed": [
+          212,
+          222,
+          0
+        ],
+        "day": "2023-01-03",
+        "match": false,
+        "official": [
+          213,
+          222,
+          0
+        ]
+      },
+      {
+        "computed": [
+          215,
+          219,
+          0
+        ],
+        "day": "2025-01-03",
+        "match": false,
+        "official": [
+          215,
+          220,
+          0
+        ]
+      }
+    ],
+    "house_history": {
+      "ends": {
+        "computed": 165,
+        "computed_only": {
+          "2007-04-22": 1
+        },
+        "reported": 165,
+        "reported_only": {
+          "2007-04-21": 1
+        },
+        "shared": 164
+      },
+      "starts": {
+        "computed": 138,
+        "computed_only": {
+          "2017-01-10": 1,
+          "2019-01-04": 1
+        },
+        "reported": 136,
+        "reported_only": {},
+        "shared": 136
+      }
+    },
+    "prior_overlap": {
+      "days": 3615,
+      "differences": []
+    },
+    "senate_history": {
+      "ends": [
+        {
+          "bioguide": "C000269",
+          "day": "1999-10-24",
+          "match": true,
+          "state": "RI"
+        },
+        {
+          "bioguide": "C000813",
+          "day": "2000-07-18",
+          "match": true,
+          "state": "GA"
+        },
+        {
+          "bioguide": "W000288",
+          "day": "2002-10-25",
+          "match": true,
+          "state": "MN"
+        },
+        {
+          "bioguide": "C001043",
+          "day": "2002-11-23",
+          "match": true,
+          "state": "MO"
+        },
+        {
+          "bioguide": "G000365",
+          "day": "2002-11-30",
+          "match": true,
+          "state": "TX"
+        },
+        {
+          "bioguide": "M001085",
+          "day": "2002-12-02",
+          "match": true,
+          "state": "AK"
+        },
+        {
+          "bioguide": "C001042",
+          "day": "2006-01-17",
+          "match": true,
+          "state": "NJ"
+        },
+        {
+          "bioguide": "T000162",
+          "day": "2007-06-04",
+          "match": true,
+          "state": "WY"
+        },
+        {
+          "bioguide": "L000447",
+          "day": "2007-12-18",
+          "match": true,
+          "state": "MS"
+        },
+        {
+          "bioguide": "O000167",
+          "day": "2008-11-16",
+          "match": true,
+          "state": "IL"
+        },
+        {
+          "bioguide": "B000444",
+          "day": "2009-01-15",
+          "match": true,
+          "state": "DE"
+        },
+        {
+          "bioguide": "C001041",
+          "day": "2009-01-21",
+          "match": true,
+          "state": "NY"
+        },
+        {
+          "bioguide": "S001163",
+          "day": "2009-01-21",
+          "match": true,
+          "state": "CO"
+        },
+        {
+          "bioguide": "K000105",
+          "day": "2009-08-25",
+          "match": true,
+          "state": "MA"
+        },
+        {
+          "bioguide": "M001162",
+          "day": "2009-09-09",
+          "match": true,
+          "state": "FL"
+        },
+        {
+          "bioguide": "K000374",
+          "day": "2010-02-04",
+          "match": true,
+          "state": "MA"
+        },
+        {
+          "bioguide": "B001210",
+          "day": "2010-06-28",
+          "match": true,
+          "state": "WV"
+        },
+        {
+          "bioguide": "G000561",
+          "day": "2010-11-15",
+          "match": true,
+          "state": "WV"
+        },
+        {
+          "bioguide": "K000373",
+          "day": "2010-11-15",
+          "match": true,
+          "state": "DE"
+        },
+        {
+          "bioguide": "B001266",
+          "day": "2010-11-29",
+          "match": true,
+          "state": "IL"
+        },
+        {
+          "bioguide": "E000194",
+          "day": "2011-05-03",
+          "match": true,
+          "state": "NV"
+        },
+        {
+          "bioguide": "I000025",
+          "day": "2012-12-17",
+          "match": true,
+          "state": "HI"
+        },
+        {
+          "bioguide": "D000595",
+          "day": "2013-01-01",
+          "match": true,
+          "state": "SC"
+        },
+        {
+          "bioguide": "K000148",
+          "day": "2013-02-01",
+          "match": true,
+          "state": "MA"
+        },
+        {
+          "bioguide": "L000123",
+          "day": "2013-06-03",
+          "match": true,
+          "state": "NJ"
+        },
+        {
+          "bioguide": "C001099",
+          "day": "2013-07-16",
+          "match": true,
+          "state": "MA"
+        },
+        {
+          "bioguide": "C001100",
+          "day": "2013-10-31",
+          "match": true,
+          "state": "NJ"
+        },
+        {
+          "bioguide": "B000243",
+          "day": "2014-02-06",
+          "match": true,
+          "state": "MT"
+        },
+        {
+          "bioguide": "S001141",
+          "day": "2017-02-08",
+          "match": true,
+          "state": "AL"
+        },
+        {
+          "bioguide": "F000457",
+          "day": "2018-01-02",
+          "match": true,
+          "state": "MN"
+        },
+        {
+          "bioguide": "C000567",
+          "day": "2018-04-01",
+          "match": true,
+          "state": "MS"
+        },
+        {
+          "bioguide": "M000303",
+          "day": "2018-08-25",
+          "match": true,
+          "state": "AZ"
+        },
+        {
+          "bioguide": "K000352",
+          "day": "2018-12-31",
+          "match": true,
+          "state": "AZ"
+        },
+        {
+          "bioguide": "I000055",
+          "day": "2019-12-31",
+          "match": true,
+          "state": "GA"
+        },
+        {
+          "bioguide": "M001197",
+          "day": "2020-12-02",
+          "match": true,
+          "state": "AZ"
+        },
+        {
+          "bioguide": "H001075",
+          "day": "2021-01-18",
+          "match": true,
+          "state": "CA"
+        },
+        {
+          "bioguide": "L000594",
+          "day": "2021-01-20",
+          "match": true,
+          "state": "GA"
+        },
+        {
+          "bioguide": "S001197",
+          "day": "2023-01-08",
+          "match": true,
+          "state": "NE"
+        },
+        {
+          "bioguide": "F000062",
+          "day": "2023-09-28",
+          "match": false,
+          "state": "CA"
+        },
+        {
+          "bioguide": "M000639",
+          "day": "2024-08-20",
+          "match": true,
+          "state": "NJ"
+        },
+        {
+          "bioguide": "B001320",
+          "day": "2024-12-08",
+          "match": true,
+          "state": "CA"
+        },
+        {
+          "bioguide": "H001097",
+          "day": "2024-12-08",
+          "match": true,
+          "state": "NJ"
+        },
+        {
+          "bioguide": "V000137",
+          "day": "2025-01-10",
+          "match": true,
+          "state": "OH"
+        },
+        {
+          "bioguide": "R000595",
+          "day": "2025-01-20",
+          "match": true,
+          "state": "FL"
+        },
+        {
+          "bioguide": "M001190",
+          "day": "2026-03-23",
+          "match": true,
+          "state": "OK"
+        },
+        {
+          "bioguide": "G000359",
+          "day": "2026-07-11",
+          "match": true,
+          "state": "SC"
+        },
+        {
+          "bioguide": "A000383",
+          "day": "2026-11-30",
+          "match": true,
+          "state": "OK"
+        }
+      ],
+      "starts": [
+        {
+          "bioguide": "C001040",
+          "day": "1999-11-04",
+          "match": true,
+          "state": "RI"
+        },
+        {
+          "bioguide": "M001141",
+          "day": "2000-07-27",
+          "match": true,
+          "state": "GA"
+        },
+        {
+          "bioguide": "B001237",
+          "day": "2002-11-05",
+          "match": true,
+          "state": "MN"
+        },
+        {
+          "bioguide": "T000024",
+          "day": "2002-11-25",
+          "match": true,
+          "state": "MO"
+        },
+        {
+          "bioguide": "C001056",
+          "day": "2003-01-07",
+          "match": true,
+          "state": "TX"
+        },
+        {
+          "bioguide": "M001153",
+          "day": "2003-01-07",
+          "match": true,
+          "state": "AK"
+        },
+        {
+          "bioguide": "M000639",
+          "day": "2006-01-18",
+          "match": true,
+          "state": "NJ"
+        },
+        {
+          "bioguide": "B001261",
+          "day": "2007-06-25",
+          "match": true,
+          "state": "WY"
+        },
+        {
+          "bioguide": "W000437",
+          "day": "2008-01-22",
+          "match": true,
+          "state": "MS"
+        },
+        {
+          "bioguide": "B001266",
+          "day": "2009-01-15",
+          "match": true,
+          "state": "IL"
+        },
+        {
+          "bioguide": "K000373",
+          "day": "2009-01-16",
+          "match": true,
+          "state": "DE"
+        },
+        {
+          "bioguide": "B001267",
+          "day": "2009-01-22",
+          "match": true,
+          "state": "CO"
+        },
+        {
+          "bioguide": "G000555",
+          "day": "2009-01-27",
+          "match": true,
+          "state": "NY"
+        },
+        {
+          "bioguide": "F000457",
+          "day": "2009-07-07",
+          "match": true,
+          "state": "MN"
+        },
+        {
+          "bioguide": "L000572",
+          "day": "2009-09-10",
+          "match": true,
+          "state": "FL"
+        },
+        {
+          "bioguide": "K000374",
+          "day": "2009-09-25",
+          "match": true,
+          "state": "MA"
+        },
+        {
+          "bioguide": "B001268",
+          "day": "2010-02-04",
+          "match": true,
+          "state": "MA"
+        },
+        {
+          "bioguide": "G000561",
+          "day": "2010-07-20",
+          "match": true,
+          "state": "WV"
+        },
+        {
+          "bioguide": "C001088",
+          "day": "2010-11-15",
+          "match": true,
+          "state": "DE"
+        },
+        {
+          "bioguide": "M001183",
+          "day": "2010-11-15",
+          "match": true,
+          "state": "WV"
+        },
+        {
+          "bioguide": "K000360",
+          "day": "2010-11-29",
+          "match": true,
+          "state": "IL"
+        },
+        {
+          "bioguide": "H001041",
+          "day": "2011-05-09",
+          "match": true,
+          "state": "NV"
+        },
+        {
+          "bioguide": "S001194",
+          "day": "2012-12-27",
+          "match": true,
+          "state": "HI"
+        },
+        {
+          "bioguide": "C001099",
+          "day": "2013-02-07",
+          "match": true,
+          "state": "MA"
+        },
+        {
+          "bioguide": "C001100",
+          "day": "2013-06-10",
+          "match": true,
+          "state": "NJ"
+        },
+        {
+          "bioguide": "M000133",
+          "day": "2013-07-16",
+          "match": true,
+          "state": "MA"
+        },
+        {
+          "bioguide": "B001288",
+          "day": "2013-10-31",
+          "match": true,
+          "state": "NJ"
+        },
+        {
+          "bioguide": "W000818",
+          "day": "2014-02-11",
+          "match": true,
+          "state": "MT"
+        },
+        {
+          "bioguide": "S001202",
+          "day": "2017-02-09",
+          "match": true,
+          "state": "AL"
+        },
+        {
+          "bioguide": "H001079",
+          "day": "2018-04-09",
+          "match": true,
+          "state": "MS"
+        },
+        {
+          "bioguide": "K000352",
+          "day": "2018-09-05",
+          "match": true,
+          "state": "AZ"
+        },
+        {
+          "bioguide": "S001217",
+          "day": "2019-01-08",
+          "match": true,
+          "state": "FL"
+        },
+        {
+          "bioguide": "L000594",
+          "day": "2020-01-06",
+          "match": true,
+          "state": "GA"
+        },
+        {
+          "bioguide": "K000377",
+          "day": "2020-12-02",
+          "match": true,
+          "state": "AZ"
+        },
+        {
+          "bioguide": "O000174",
+          "day": "2021-01-20",
+          "match": true,
+          "state": "GA"
+        },
+        {
+          "bioguide": "P000145",
+          "day": "2021-01-20",
+          "match": true,
+          "state": "CA"
+        },
+        {
+          "bioguide": "W000790",
+          "day": "2021-01-20",
+          "match": true,
+          "state": "GA"
+        },
+        {
+          "bioguide": "R000618",
+          "day": "2023-01-23",
+          "match": true,
+          "state": "NE"
+        },
+        {
+          "bioguide": "B001320",
+          "day": "2023-10-03",
+          "match": true,
+          "state": "CA"
+        },
+        {
+          "bioguide": "H001097",
+          "day": "2024-09-09",
+          "match": true,
+          "state": "NJ"
+        },
+        {
+          "bioguide": "K000394",
+          "day": "2024-12-09",
+          "match": true,
+          "state": "NJ"
+        },
+        {
+          "bioguide": "S001150",
+          "day": "2024-12-09",
+          "match": true,
+          "state": "CA"
+        },
+        {
+          "bioguide": "J000312",
+          "day": "2025-01-14",
+          "match": true,
+          "state": "WV"
+        },
+        {
+          "bioguide": "H001104",
+          "day": "2025-01-21",
+          "match": true,
+          "state": "OH"
+        },
+        {
+          "bioguide": "M001244",
+          "day": "2025-01-21",
+          "match": true,
+          "state": "FL"
+        },
+        {
+          "bioguide": "A000383",
+          "day": "2026-03-24",
+          "match": true,
+          "state": "OK"
+        },
+        {
+          "bioguide": "G000608",
+          "day": "2026-07-14",
+          "match": true,
+          "state": "SC"
+        },
+        {
+          "bioguide": "H001082",
+          "day": "2026-11-30",
+          "match": true,
+          "state": "OK"
+        }
+      ]
+    },
+    "senate_session": [
+      {
+        "computed": [
+          45,
+          55,
+          0
+        ],
+        "day": "1999-01-06",
+        "match": true,
+        "official": [
+          45,
+          55,
+          0
+        ]
+      },
+      {
+        "computed": [
+          45,
+          55,
+          0
+        ],
+        "day": "2000-01-24",
+        "match": true,
+        "official": [
+          45,
+          55,
+          0
+        ]
+      },
+      {
+        "computed": [
+          46,
+          54,
+          0
+        ],
+        "day": "2000-07-27",
+        "match": true,
+        "official": [
+          46,
+          54,
+          0
+        ]
+      },
+      {
+        "computed": [
+          50,
+          50,
+          0
+        ],
+        "day": "2001-01-03",
+        "match": true,
+        "official": [
+          50,
+          50,
+          0
+        ]
+      },
+      {
+        "computed": [
+          50,
+          50,
+          0
+        ],
+        "day": "2001-01-20",
+        "match": true,
+        "official": [
+          50,
+          50,
+          0
+        ]
+      },
+      {
+        "computed": [
+          50,
+          49,
+          1
+        ],
+        "day": "2001-06-06",
+        "match": true,
+        "official": [
+          50,
+          49,
+          1
+        ]
+      },
+      {
+        "computed": [
+          50,
+          49,
+          1
+        ],
+        "day": "2002-01-23",
+        "match": true,
+        "official": [
+          50,
+          49,
+          1
+        ]
+      },
+      {
+        "computed": [
+          49,
+          49,
+          2
+        ],
+        "day": "2002-11-12",
+        "match": true,
+        "official": [
+          49,
+          49,
+          2
+        ]
+      },
+      {
+        "computed": [
+          48,
+          51,
+          1
+        ],
+        "day": "2003-01-07",
+        "match": true,
+        "official": [
+          48,
+          51,
+          1
+        ]
+      },
+      {
+        "computed": [
+          48,
+          51,
+          1
+        ],
+        "day": "2004-01-20",
+        "match": true,
+        "official": [
+          48,
+          51,
+          1
+        ]
+      },
+      {
+        "computed": [
+          44,
+          55,
+          1
+        ],
+        "day": "2005-01-04",
+        "match": true,
+        "official": [
+          44,
+          55,
+          1
+        ]
+      },
+      {
+        "computed": [
+          44,
+          55,
+          1
+        ],
+        "day": "2006-01-03",
+        "match": true,
+        "official": [
+          44,
+          55,
+          1
+        ]
+      },
+      {
+        "computed": [
+          49,
+          49,
+          2
+        ],
+        "day": "2007-01-04",
+        "match": true,
+        "official": [
+          49,
+          49,
+          2
+        ]
+      },
+      {
+        "computed": [
+          49,
+          48,
+          2
+        ],
+        "day": "2008-01-03",
+        "match": false,
+        "official": [
+          49,
+          49,
+          2
+        ]
+      },
+      {
+        "computed": [
+          55,
+          41,
+          2
+        ],
+        "day": "2009-01-06",
+        "match": false,
+        "official": [
+          56,
+          41,
+          2
+        ]
+      },
+      {
+        "computed": [
+          57,
+          40,
+          2
+        ],
+        "day": "2009-04-30",
+        "match": true,
+        "official": [
+          57,
+          40,
+          2
+        ]
+      },
+      {
+        "computed": [
+          58,
+          40,
+          2
+        ],
+        "day": "2009-07-07",
+        "match": true,
+        "official": [
+          58,
+          40,
+          2
+        ]
+      },
+      {
+        "computed": [
+          58,
+          40,
+          2
+        ],
+        "day": "2010-01-05",
+        "match": true,
+        "official": [
+          58,
+          40,
+          2
+        ]
+      },
+      {
+        "computed": [
+          57,
+          41,
+          2
+        ],
+        "day": "2010-02-04",
+        "match": true,
+        "official": [
+          57,
+          41,
+          2
+        ]
+      },
+      {
+        "computed": [
+          56,
+          42,
+          2
+        ],
+        "day": "2010-11-29",
+        "match": true,
+        "official": [
+          56,
+          42,
+          2
+        ]
+      },
+      {
+        "computed": [
+          51,
+          47,
+          2
+        ],
+        "day": "2011-01-05",
+        "match": true,
+        "official": [
+          51,
+          47,
+          2
+        ]
+      },
+      {
+        "computed": [
+          51,
+          47,
+          2
+        ],
+        "day": "2012-01-03",
+        "match": true,
+        "official": [
+          51,
+          47,
+          2
+        ]
+      },
+      {
+        "computed": [
+          53,
+          45,
+          2
+        ],
+        "day": "2013-01-03",
+        "match": true,
+        "official": [
+          53,
+          45,
+          2
+        ]
+      },
+      {
+        "computed": [
+          52,
+          46,
+          2
+        ],
+        "day": "2013-06-10",
+        "match": true,
+        "official": [
+          52,
+          46,
+          2
+        ]
+      },
+      {
+        "computed": [
+          53,
+          45,
+          2
+        ],
+        "day": "2013-10-31",
+        "match": true,
+        "official": [
+          53,
+          45,
+          2
+        ]
+      },
+      {
+        "computed": [
+          53,
+          45,
+          2
+        ],
+        "day": "2014-01-03",
+        "match": true,
+        "official": [
+          53,
+          45,
+          2
+        ]
+      },
+      {
+        "computed": [
+          44,
+          54,
+          2
+        ],
+        "day": "2015-01-06",
+        "match": true,
+        "official": [
+          44,
+          54,
+          2
+        ]
+      },
+      {
+        "computed": [
+          44,
+          54,
+          2
+        ],
+        "day": "2016-01-04",
+        "match": true,
+        "official": [
+          44,
+          54,
+          2
+        ]
+      },
+      {
+        "computed": [
+          46,
+          52,
+          2
+        ],
+        "day": "2017-01-03",
+        "match": true,
+        "official": [
+          46,
+          52,
+          2
+        ]
+      },
+      {
+        "computed": [
+          47,
+          51,
+          2
+        ],
+        "day": "2018-01-03",
+        "match": true,
+        "official": [
+          47,
+          51,
+          2
+        ]
+      },
+      {
+        "computed": [
+          45,
+          52,
+          2
+        ],
+        "day": "2019-01-03",
+        "match": false,
+        "official": [
+          45,
+          53,
+          2
+        ]
+      },
+      {
+        "computed": [
+          45,
+          52,
+          2
+        ],
+        "day": "2020-01-03",
+        "match": false,
+        "official": [
+          45,
+          53,
+          2
+        ]
+      },
+      {
+        "computed": [
+          46,
+          52,
+          2
+        ],
+        "day": "2020-12-02",
+        "match": true,
+        "official": [
+          46,
+          52,
+          2
+        ]
+      },
+      {
+        "computed": [
+          46,
+          51,
+          2
+        ],
+        "day": "2021-01-03",
+        "match": true,
+        "official": [
+          46,
+          51,
+          2
+        ]
+      },
+      {
+        "computed": [
+          48,
+          50,
+          2
+        ],
+        "day": "2021-01-20",
+        "match": true,
+        "official": [
+          48,
+          50,
+          2
+        ]
+      },
+      {
+        "computed": [
+          48,
+          50,
+          2
+        ],
+        "day": "2022-01-03",
+        "match": true,
+        "official": [
+          48,
+          50,
+          2
+        ]
+      },
+      {
+        "computed": [
+          48,
+          49,
+          3
+        ],
+        "day": "2023-01-03",
+        "match": true,
+        "official": [
+          48,
+          49,
+          3
+        ]
+      },
+      {
+        "computed": [
+          48,
+          49,
+          3
+        ],
+        "day": "2024-01-03",
+        "match": true,
+        "official": [
+          48,
+          49,
+          3
+        ]
+      },
+      {
+        "computed": [
+          47,
+          49,
+          4
+        ],
+        "day": "2024-05-31",
+        "match": true,
+        "official": [
+          47,
+          49,
+          4
+        ]
+      },
+      {
+        "computed": [
+          45,
+          52,
+          2
+        ],
+        "day": "2025-01-03",
+        "match": false,
+        "official": [
+          45,
+          53,
+          2
+        ]
+      },
+      {
+        "computed": [
+          45,
+          53,
+          2
+        ],
+        "day": "2026-01-03",
+        "match": true,
+        "official": [
+          45,
+          53,
+          2
+        ]
+      }
+    ]
+  },
+  "code": {
+    "agenda_context.py": "3fe52071f5121df57862ba93e80d8537179fc4a6ff0d0bd363a22fc6ba1c8d32",
+    "expanded_control.py": "dc36bd50114ad823f539723a566a9d6350f36e94588a53df472077dc95003170"
+  },
+  "congresses": {
+    "106": {
+      "days": 731,
+      "house": {
+        "full_ties": 0,
+        "max_abs_gap": 14,
+        "min_abs_gap": 9,
+        "opposing_plurality": 0,
+        "ties": 0,
+        "vacancy_days": 392
+      },
+      "senate": {
+        "full_ties": 0,
+        "max_abs_gap": 10,
+        "min_abs_gap": 8,
+        "opposing_plurality": 0,
+        "ties": 0,
+        "vacancy_days": 20
+      }
+    },
+    "107": {
+      "days": 730,
+      "house": {
+        "full_ties": 0,
+        "max_abs_gap": 14,
+        "min_abs_gap": 9,
+        "opposing_plurality": 0,
+        "ties": 0,
+        "vacancy_days": 525
+      },
+      "senate": {
+        "full_ties": 154,
+        "max_abs_gap": 2,
+        "min_abs_gap": 0,
+        "opposing_plurality": 5,
+        "ties": 158,
+        "vacancy_days": 47
+      }
+    },
+    "108": {
+      "days": 731,
+      "house": {
+        "full_ties": 0,
+        "max_abs_gap": 24,
+        "min_abs_gap": 21,
+        "opposing_plurality": 0,
+        "ties": 0,
+        "vacancy_days": 352
+      },
+      "senate": {
+        "full_ties": 0,
+        "max_abs_gap": 2,
+        "min_abs_gap": 0,
+        "opposing_plurality": 0,
+        "ties": 4,
+        "vacancy_days": 4
+      }
+    },
+    "109": {
+      "days": 730,
+      "house": {
+        "full_ties": 0,
+        "max_abs_gap": 30,
+        "min_abs_gap": 27,
+        "opposing_plurality": 0,
+        "ties": 0,
+        "vacancy_days": 680
+      },
+      "senate": {
+        "full_ties": 0,
+        "max_abs_gap": 11,
+        "min_abs_gap": 10,
+        "opposing_plurality": 0,
+        "ties": 0,
+        "vacancy_days": 1
+      }
+    },
+    "110": {
+      "days": 731,
+      "house": {
+        "full_ties": 0,
+        "max_abs_gap": 38,
+        "min_abs_gap": 29,
+        "opposing_plurality": 0,
+        "ties": 0,
+        "vacancy_days": 612
+      },
+      "senate": {
+        "full_ties": 0,
+        "max_abs_gap": 3,
+        "min_abs_gap": 1,
+        "opposing_plurality": 0,
+        "ties": 0,
+        "vacancy_days": 104
+      }
+    },
+    "111": {
+      "days": 730,
+      "house": {
+        "full_ties": 0,
+        "max_abs_gap": 81,
+        "min_abs_gap": 75,
+        "opposing_plurality": 0,
+        "ties": 0,
+        "vacancy_days": 661
+      },
+      "senate": {
+        "full_ties": 0,
+        "max_abs_gap": 20,
+        "min_abs_gap": 15,
+        "opposing_plurality": 0,
+        "ties": 0,
+        "vacancy_days": 238
+      }
+    },
+    "112": {
+      "days": 731,
+      "house": {
+        "full_ties": 0,
+        "max_abs_gap": 52,
+        "min_abs_gap": 47,
+        "opposing_plurality": 0,
+        "ties": 0,
+        "vacancy_days": 694
+      },
+      "senate": {
+        "full_ties": 0,
+        "max_abs_gap": 7,
+        "min_abs_gap": 5,
+        "opposing_plurality": 0,
+        "ties": 0,
+        "vacancy_days": 18
+      }
+    },
+    "113": {
+      "days": 730,
+      "house": {
+        "full_ties": 0,
+        "max_abs_gap": 35,
+        "min_abs_gap": 31,
+        "opposing_plurality": 0,
+        "ties": 0,
+        "vacancy_days": 638
+      },
+      "senate": {
+        "full_ties": 0,
+        "max_abs_gap": 10,
+        "min_abs_gap": 8,
+        "opposing_plurality": 0,
+        "ties": 0,
+        "vacancy_days": 18
+      }
+    },
+    "114": {
+      "days": 731,
+      "house": {
+        "full_ties": 0,
+        "max_abs_gap": 61,
+        "min_abs_gap": 56,
+        "opposing_plurality": 0,
+        "ties": 0,
+        "vacancy_days": 653
+      },
+      "senate": {
+        "full_ties": 0,
+        "max_abs_gap": 8,
+        "min_abs_gap": 8,
+        "opposing_plurality": 0,
+        "ties": 0,
+        "vacancy_days": 0
+      }
+    },
+    "115": {
+      "days": 730,
+      "house": {
+        "full_ties": 0,
+        "max_abs_gap": 48,
+        "min_abs_gap": 39,
+        "opposing_plurality": 0,
+        "ties": 0,
+        "vacancy_days": 717
+      },
+      "senate": {
+        "full_ties": 0,
+        "max_abs_gap": 5,
+        "min_abs_gap": 1,
+        "opposing_plurality": 0,
+        "ties": 0,
+        "vacancy_days": 24
+      }
+    },
+    "116": {
+      "days": 731,
+      "house": {
+        "full_ties": 0,
+        "max_abs_gap": 38,
+        "min_abs_gap": 34,
+        "opposing_plurality": 0,
+        "ties": 0,
+        "vacancy_days": 725
+      },
+      "senate": {
+        "full_ties": 0,
+        "max_abs_gap": 6,
+        "min_abs_gap": 4,
+        "opposing_plurality": 0,
+        "ties": 0,
+        "vacancy_days": 11
+      }
+    },
+    "117": {
+      "days": 730,
+      "house": {
+        "full_ties": 0,
+        "max_abs_gap": 13,
+        "min_abs_gap": 3,
+        "opposing_plurality": 0,
+        "ties": 0,
+        "vacancy_days": 730
+      },
+      "senate": {
+        "full_ties": 713,
+        "max_abs_gap": 4,
+        "min_abs_gap": 0,
+        "opposing_plurality": 0,
+        "ties": 713,
+        "vacancy_days": 17
+      }
+    },
+    "118": {
+      "days": 731,
+      "house": {
+        "full_ties": 0,
+        "max_abs_gap": 10,
+        "min_abs_gap": 4,
+        "opposing_plurality": 0,
+        "ties": 0,
+        "vacancy_days": 643
+      },
+      "senate": {
+        "full_ties": 0,
+        "max_abs_gap": 3,
+        "min_abs_gap": 0,
+        "opposing_plurality": 0,
+        "ties": 1,
+        "vacancy_days": 41
+      }
+    },
+    "119": {
+      "days": 707,
+      "house": {
+        "full_ties": 0,
+        "max_abs_gap": 8,
+        "min_abs_gap": 3,
+        "opposing_plurality": 0,
+        "ties": 0,
+        "vacancy_days": 707
+      },
+      "senate": {
+        "full_ties": 0,
+        "max_abs_gap": 6,
+        "min_abs_gap": 4,
+        "opposing_plurality": 0,
+        "ties": 0,
+        "vacancy_days": 22
+      }
+    }
+  },
+  "days": 10204,
+  "days_sha256": "a30346cff579d807ff7bb58e6a11b7451a534837cca20f45ad632e020ec00800",
+  "first": "1999-01-03",
+  "inputs": {
+    "data/agenda-20261219/context-sources/house-115.html": "309a476825ccdffee37e38c7265a239793498c4dee9b8ad0cdd865173f566e86",
+    "data/agenda-20261219/context-sources/house-116.html": "0b566a5a8a5d8a403183786a1f0ca833c22acfa1229851a031e6c155a9674f93",
+    "data/agenda-20261219/context-sources/house-117.html": "19c2a72ab365ae543f2b3196e884587ec8c8c6c67a00527f9a06734169c62951",
+    "data/agenda-20261219/context-sources/house-118.html": "57cdb4d000f9b4fe99314f702c57c0be70efc38a2ac09e6adf36afc7911c0b91",
+    "data/agenda-20261219/context-sources/house-119.html": "ccc584baf9466fbfd5943eff15e4309df7d4801ba521b69d0d49f5a20c6acacc",
+    "data/agenda-20261219/context-sources/house-history-119.html": "7833d8104d5d0d0ecf36162ce516bfd36a8a677577b43171dc116dfbfea43381",
+    "data/agenda-20261219/context-sources/senate.html": "a108311c85e55410156297a333a6d86e65001a476adc4fb2246ee29a478c5b71",
+    "data/agenda-20261219/context/seat-days.jsonl": "4a101d89533c6599f024d5358a637e2a005b78b6af2054204181df09b5c46dc0",
+    "data/expanded-20261219/control-sources/house-106.html": "9f0eb5bc2266ca1274769b59ee3ca81e160366b84ddafb4f5b104260d23e28d9",
+    "data/expanded-20261219/control-sources/house-107.html": "b8e8d2e24bb381c9b141f2768e1822e7a6cf77b34ff521429af03766c2070724",
+    "data/expanded-20261219/control-sources/house-108.html": "37a189eb209fd7f741ee26282e58af72e4034e5da7d186b41f9c6e3ac99c1515",
+    "data/expanded-20261219/control-sources/house-109.html": "2f7e40dbb712fe2d739669bb60fef6fce372bf771b012393d986267fe6e9e234",
+    "data/expanded-20261219/control-sources/house-110.html": "73437fa62fbad3e1dccd488a103b44b197fb2324c3d954a86cc045b7aef7143c",
+    "data/expanded-20261219/control-sources/house-111.html": "a2d9be8d22bdd4b060e2831a8a35365766477de17f20fd33ea0b7b7f55c0b3ba",
+    "data/expanded-20261219/control-sources/house-112.html": "81ee9bff7a8181340e1d14435b2ef66038d2ac157715710a4ccdcdb04ba2f2ef",
+    "data/expanded-20261219/control-sources/house-113.html": "fe362f5c7a35fd9ecdefb3811b03e3d92b8aafb85580b9502491006a9e8291ff",
+    "data/expanded-20261219/control-sources/house-114.html": "0f305f183e32d14aaf5f5581b111a1aba10b5b1b3388fbc9bf9bef858ebaa8e9",
+    "data/expanded-20261219/control-sources/senate-AK.html": "c7ecd517eb3040a90e12d0824b5adb3637cebf883ebd0c87b11a80437070d954",
+    "data/expanded-20261219/control-sources/senate-AL.html": "f42f3daa59278718baa5441cb7c94fad4f52124aa2dc216574702d3f18f44828",
+    "data/expanded-20261219/control-sources/senate-AZ.html": "d4311f21ba66983fca4afbd82eae024f003c530f16d876f8c285c5b8edb1bd0f",
+    "data/expanded-20261219/control-sources/senate-CA.html": "85326643face0570511f219c08a9c6f975542d12af2e74ce3edc2177eeb14d06",
+    "data/expanded-20261219/control-sources/senate-CO.html": "0a71e467bd531d3406d42d9c362c952dc66aa89202f36887cb87e22f2fe0c2b6",
+    "data/expanded-20261219/control-sources/senate-DE.html": "fcb815c03b21f46d54dfc76054bc9cbdd4ce5477c20d9cf8a9f3f17542946d8e",
+    "data/expanded-20261219/control-sources/senate-FL.html": "6e0ba6b6912500393bbd854d1ac50b3009c255bb0652be718203e3478d5bed46",
+    "data/expanded-20261219/control-sources/senate-GA.html": "758f2ede27ba40bf4fa34ac018c373790bd07fb07674ab1525a006cfd4d1a178",
+    "data/expanded-20261219/control-sources/senate-HI.html": "623fd091c86c2305619b6cde2f854df30bc1e1b6e73a8678f7d3552754e4d41f",
+    "data/expanded-20261219/control-sources/senate-IL.html": "e871751f104f9f3b32217e85aba067776e87baebe214a7d6b53e2a46e3dcbfa4",
+    "data/expanded-20261219/control-sources/senate-MA.html": "a335be4c725faa3b746e0e09107feafdf2e56aed50752eb251e7fe5782d648b9",
+    "data/expanded-20261219/control-sources/senate-MN.html": "27d048a4f5b4449de9a692a2269753baf0a6ef64ec14ad75f29efd91d016bc7a",
+    "data/expanded-20261219/control-sources/senate-MO.html": "d55d6f6f0511e97d9925a1cbdcfe2540d64088c2b3b76b2801e1c92602ca8b03",
+    "data/expanded-20261219/control-sources/senate-MS.html": "5c90ff16a97bfac429cccf3701045c2329d6d50a015492af069e278201a8bb4a",
+    "data/expanded-20261219/control-sources/senate-MT.html": "1c4825d98ce539e7966ecaec8be80d5ca9c0f08e97dbff215c1b38ca8ab4240e",
+    "data/expanded-20261219/control-sources/senate-NE.html": "2370aa3e7c506964c4fc9c4918082feff3763c62e7c5edf79749afaca4768e03",
+    "data/expanded-20261219/control-sources/senate-NJ.html": "b9d2239c5b75a96367eba7ef3e269e9fdf2352f6b3a565ed90917d0095a17703",
+    "data/expanded-20261219/control-sources/senate-NV.html": "0ae10dd1e6836394d0e416120967668a1b2a579394147c75aa13f0346fc9e264",
+    "data/expanded-20261219/control-sources/senate-NY.html": "11ef2aef08e2de9ead682d4521f210b7fb272e2f1107c5c7502fb9206d37aa4f",
+    "data/expanded-20261219/control-sources/senate-OH.html": "3da00bd4c89ac1a078e34c0a710bc445124b44c67e95144dd1cde976957ced14",
+    "data/expanded-20261219/control-sources/senate-OK.html": "55155a360fe45a034cbfaf83857f27b1b934965cdae1cc02a576a8d3dce0db68",
+    "data/expanded-20261219/control-sources/senate-RI.html": "241b416b6277393226a278f2b58ddd9ad97564691111f3b3e5f82d7847e306b9",
+    "data/expanded-20261219/control-sources/senate-SC.html": "88ca66fc6de5a69aa84ec7c3ca944bd9a19c423bfce86a29230fd6f10753988f",
+    "data/expanded-20261219/control-sources/senate-TX.html": "db48a028c85a47243fc0a96924e7217f499068e680adef491f28ec8f5153ed1e",
+    "data/expanded-20261219/control-sources/senate-WV.html": "af1f10745f59f610d0bd285361645a27792a23a8d88a002ae4c765844a925ea1",
+    "data/expanded-20261219/control-sources/senate-WY.html": "aafb0830a5e9a08d6b8d31ed04e1c78639b0b56f505f61f2deae8923e3fb86f0",
+    "data/expanded-20261219/control-sources/senate-appointments.html": "79c178c76e1278bd07e9706897882b1680c1b0d7487cdcbdf1760d13cb98da9c",
+    "data/expanded-20261219/control-sources/senate-leadership.html": "beb88be2014599d1db0bf536b2db7da48b08b113fb5bce5f933a2220e782bec0",
+    "data/expanded-20261219/control-sources/senate-list.pdf": "17f908134f25b3ebbc732d20f8bdae40df27b4c83b107d17d4c0321a00acb165",
+    "data/stage-study/members.json": "98e46745929f8337897172ea228657bbe02272d456d517c89903ea4ccbab1f7d",
+    "data/stage-study/party-sources/control.html": "ebd4e89bfd54ced2bcc4d2c95d8743a32895e22eeae219dd02ac95dc822c6c23",
+    "data/stage-study/party-sources/house.html": "68f685aec1399c29d73ab372dbcc5042d8e1faa6d876ac748e15f09ac98a9aeb",
+    "data/stage-study/party-sources/senate.html": "dcc4dd461e1fb5e11972b8479a113c3db94aee73131bd8d5caefa37b79f2b4f5"
+  },
+  "last": "2026-12-10",
+  "service_intervals": 6802
+}
