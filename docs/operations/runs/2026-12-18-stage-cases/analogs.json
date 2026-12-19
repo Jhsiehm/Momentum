@@ -1,0 +1,662 @@
+[
+  {
+    "chamber": {
+      "events": 1220,
+      "high": 0.03728257087117091,
+      "low": 0.03339190391512347,
+      "n": 34575,
+      "rate": 0.035285610990600146
+    },
+    "id": "hr221-119",
+    "level": "House / Government Operations and Politics",
+    "matched": {
+      "events": 151,
+      "high": 0.06274438242224387,
+      "low": 0.04602471544466288,
+      "n": 2808,
+      "rate": 0.053774928774928774
+    },
+    "party": "R",
+    "sponsor": "Rep. Burlison, Eric [R-MO-7]",
+    "stage": "intro",
+    "target": "origin"
+  },
+  {
+    "chamber": {
+      "events": 1220,
+      "high": 0.03728257087117091,
+      "low": 0.03339190391512347,
+      "n": 34575,
+      "rate": 0.035285610990600146
+    },
+    "id": "hr237-119",
+    "level": "House / Health",
+    "matched": {
+      "events": 89,
+      "high": 0.025530647192551676,
+      "low": 0.01693740319406323,
+      "n": 4278,
+      "rate": 0.020804114071996258
+    },
+    "party": "R",
+    "sponsor": "Rep. Schweikert, David [R-AZ-1]",
+    "stage": "intro",
+    "target": "origin"
+  },
+  {
+    "chamber": {
+      "events": 1220,
+      "high": 0.03728257087117091,
+      "low": 0.03339190391512347,
+      "n": 34575,
+      "rate": 0.035285610990600146
+    },
+    "id": "hr233-119",
+    "level": "House / Education",
+    "matched": {
+      "events": 10,
+      "high": 0.011424115641200671,
+      "low": 0.0033857022387284623,
+      "n": 1606,
+      "rate": 0.0062266500622665
+    },
+    "party": "R",
+    "sponsor": "Rep. Malliotakis, Nicole [R-NY-11]",
+    "stage": "intro",
+    "target": "origin"
+  },
+  {
+    "chamber": {
+      "events": 1220,
+      "high": 0.03728257087117091,
+      "low": 0.03339190391512347,
+      "n": 34575,
+      "rate": 0.035285610990600146
+    },
+    "id": "hr214-119",
+    "level": "House / Government Operations and Politics",
+    "matched": {
+      "events": 151,
+      "high": 0.06274438242224387,
+      "low": 0.04602471544466288,
+      "n": 2808,
+      "rate": 0.053774928774928774
+    },
+    "party": "D",
+    "sponsor": "Del. Norton, Eleanor Holmes [D-DC-At Large]",
+    "stage": "intro",
+    "target": "origin"
+  },
+  {
+    "chamber": {
+      "events": 1220,
+      "high": 0.03728257087117091,
+      "low": 0.03339190391512347,
+      "n": 34575,
+      "rate": 0.035285610990600146
+    },
+    "id": "hr10179-119",
+    "level": "House / Government Operations and Politics",
+    "matched": {
+      "events": 151,
+      "high": 0.06274438242224387,
+      "low": 0.04602471544466288,
+      "n": 2808,
+      "rate": 0.053774928774928774
+    },
+    "party": "D",
+    "sponsor": "Rep. Subramanyam, Suhas [D-VA-10]",
+    "stage": "intro",
+    "target": "origin"
+  },
+  {
+    "chamber": {
+      "events": 1402,
+      "high": 0.30473210360767106,
+      "low": 0.2790379609277072,
+      "n": 4806,
+      "rate": 0.29171868497711195
+    },
+    "id": "hr177-119",
+    "level": "House / Public Lands and Natural Resources",
+    "matched": {
+      "events": 76,
+      "high": 0.1839564276588388,
+      "low": 0.1217100812617349,
+      "n": 506,
+      "rate": 0.15019762845849802
+    },
+    "party": "R",
+    "sponsor": "Rep. McClintock, Tom [R-CA-5]",
+    "stage": "committee",
+    "target": "origin"
+  },
+  {
+    "chamber": {
+      "events": 1402,
+      "high": 0.30473210360767106,
+      "low": 0.2790379609277072,
+      "n": 4806,
+      "rate": 0.29171868497711195
+    },
+    "id": "hr184-119",
+    "level": "House / Public Lands and Natural Resources",
+    "matched": {
+      "events": 76,
+      "high": 0.1839564276588388,
+      "low": 0.1217100812617349,
+      "n": 506,
+      "rate": 0.15019762845849802
+    },
+    "party": "R",
+    "sponsor": "Rep. McClintock, Tom [R-CA-5]",
+    "stage": "committee",
+    "target": "origin"
+  },
+  {
+    "chamber": {
+      "events": 1402,
+      "high": 0.30473210360767106,
+      "low": 0.2790379609277072,
+      "n": 4806,
+      "rate": 0.29171868497711195
+    },
+    "id": "hr210-119",
+    "level": "House / Armed Forces and National Security",
+    "matched": {
+      "events": 152,
+      "high": 0.3060091560228015,
+      "low": 0.23326747510463292,
+      "n": 567,
+      "rate": 0.26807760141093473
+    },
+    "party": "D",
+    "sponsor": "Rep. Brownley, Julia [D-CA-26]",
+    "stage": "committee",
+    "target": "origin"
+  },
+  {
+    "chamber": {
+      "events": 212,
+      "high": 0.09111832859464004,
+      "low": 0.07040189278213334,
+      "n": 2645,
+      "rate": 0.08015122873345935
+    },
+    "id": "s1555-119",
+    "level": "Senate / Commerce",
+    "matched": {
+      "events": 3,
+      "high": 0.06110478852537228,
+      "low": 0.007314003256778782,
+      "n": 140,
+      "rate": 0.02142857142857143
+    },
+    "party": "R",
+    "sponsor": "Sen. Ernst, Joni [R-IA]",
+    "stage": "committee",
+    "target": "origin"
+  },
+  {
+    "chamber": {
+      "events": 212,
+      "high": 0.09111832859464004,
+      "low": 0.07040189278213334,
+      "n": 2645,
+      "rate": 0.08015122873345935
+    },
+    "id": "s2252-119",
+    "level": "Senate / International Affairs",
+    "matched": {
+      "events": 21,
+      "high": 0.2229859950012123,
+      "low": 0.10249670877463361,
+      "n": 137,
+      "rate": 0.15328467153284672
+    },
+    "party": "D",
+    "sponsor": "Sen. Shaheen, Jeanne [D-NH]",
+    "stage": "committee",
+    "target": "origin"
+  },
+  {
+    "chamber": {
+      "events": 510,
+      "high": 0.9768877165604841,
+      "low": 0.944587127170146,
+      "n": 529,
+      "rate": 0.9640831758034026
+    },
+    "id": "hr11236-119",
+    "level": "House / Government Operations and Politics",
+    "matched": {
+      "events": 63,
+      "high": 0.9844217256655662,
+      "low": 0.8746668588675809,
+      "n": 66,
+      "rate": 0.9545454545454546
+    },
+    "party": "R",
+    "sponsor": "Rep. Luna, Anna Paulina [R-FL-13]",
+    "stage": "floor",
+    "target": "origin"
+  },
+  {
+    "chamber": {
+      "events": 510,
+      "high": 0.9768877165604841,
+      "low": 0.944587127170146,
+      "n": 529,
+      "rate": 0.9640831758034026
+    },
+    "id": "hr1329-119",
+    "level": "House / Arts, Culture, Religion",
+    "matched": {
+      "events": 3,
+      "high": 1.0,
+      "low": 0.4385029682449681,
+      "n": 3,
+      "rate": 1.0
+    },
+    "party": "R",
+    "sponsor": "Rep. Malliotakis, Nicole [R-NY-11]",
+    "stage": "floor",
+    "target": "origin"
+  },
+  {
+    "chamber": {
+      "events": 510,
+      "high": 0.9768877165604841,
+      "low": 0.944587127170146,
+      "n": 529,
+      "rate": 0.9640831758034026
+    },
+    "id": "hr2312-119",
+    "level": "House / Labor and Employment",
+    "matched": {
+      "events": 2,
+      "high": 1.0,
+      "low": 0.34238022750666547,
+      "n": 2,
+      "rate": 1.0
+    },
+    "party": "R",
+    "sponsor": "Rep. Womack, Steve [R-AR-3]",
+    "stage": "floor",
+    "target": "origin"
+  },
+  {
+    "chamber": {
+      "events": 510,
+      "high": 0.9768877165604841,
+      "low": 0.944587127170146,
+      "n": 529,
+      "rate": 0.9640831758034026
+    },
+    "id": "hr2270-119",
+    "level": "House / Labor and Employment",
+    "matched": {
+      "events": 2,
+      "high": 1.0,
+      "low": 0.34238022750666547,
+      "n": 2,
+      "rate": 1.0
+    },
+    "party": "R",
+    "sponsor": "Rep. Messmer, Mark [R-IN-8]",
+    "stage": "floor",
+    "target": "origin"
+  },
+  {
+    "chamber": {
+      "events": 510,
+      "high": 0.9768877165604841,
+      "low": 0.944587127170146,
+      "n": 529,
+      "rate": 0.9640831758034026
+    },
+    "id": "hr8872-119",
+    "level": "House / Social Welfare",
+    "matched": {
+      "events": 1,
+      "high": 0.9999999999999999,
+      "low": 0.20654931437724644,
+      "n": 1,
+      "rate": 1.0
+    },
+    "party": "R",
+    "sponsor": "Rep. Carey, Mike [R-OH-15]",
+    "stage": "floor",
+    "target": "origin"
+  },
+  {
+    "chamber": {
+      "events": 335,
+      "high": 0.13289464241364546,
+      "low": 0.1087259261164991,
+      "n": 2785,
+      "rate": 0.12028725314183124
+    },
+    "id": "hr7008-119",
+    "level": "House / Congress",
+    "matched": {
+      "events": 6,
+      "high": 0.5398959232467192,
+      "low": 0.15364379087792587,
+      "n": 19,
+      "rate": 0.3157894736842105
+    },
+    "party": "R",
+    "sponsor": "Rep. Steil, Bryan [R-WI-1]",
+    "stage": "first",
+    "target": "second"
+  },
+  {
+    "chamber": {
+      "events": 188,
+      "high": 0.2792644863119086,
+      "low": 0.21801339044426643,
+      "n": 760,
+      "rate": 0.24736842105263157
+    },
+    "id": "s855-119",
+    "level": "Senate / Government Operations and Politics",
+    "matched": {
+      "events": 14,
+      "high": 0.2023502106065227,
+      "low": 0.077349813888471,
+      "n": 110,
+      "rate": 0.12727272727272726
+    },
+    "party": "R",
+    "sponsor": "Sen. Paul, Rand [R-KY]",
+    "stage": "first",
+    "target": "second"
+  },
+  {
+    "chamber": {
+      "events": 335,
+      "high": 0.13289464241364546,
+      "low": 0.1087259261164991,
+      "n": 2785,
+      "rate": 0.12028725314183124
+    },
+    "id": "hr1665-119",
+    "level": "House / Science, Technology, Communications",
+    "matched": {
+      "events": 11,
+      "high": 0.12818140534219155,
+      "low": 0.04200570311551563,
+      "n": 148,
+      "rate": 0.07432432432432433
+    },
+    "party": "R",
+    "sponsor": "Rep. Cammack, Kat [R-FL-3]",
+    "stage": "first",
+    "target": "second"
+  },
+  {
+    "chamber": {
+      "events": 335,
+      "high": 0.13289464241364546,
+      "low": 0.1087259261164991,
+      "n": 2785,
+      "rate": 0.12028725314183124
+    },
+    "id": "hr7257-119",
+    "level": "House / Energy",
+    "matched": {
+      "events": 1,
+      "high": 0.07173365554421313,
+      "low": 0.002357551139048751,
+      "n": 75,
+      "rate": 0.013333333333333334
+    },
+    "party": "R",
+    "sponsor": "Rep. Latta, Robert E. [R-OH-5]",
+    "stage": "first",
+    "target": "second"
+  },
+  {
+    "chamber": {
+      "events": 188,
+      "high": 0.2792644863119086,
+      "low": 0.21801339044426643,
+      "n": 760,
+      "rate": 0.24736842105263157
+    },
+    "id": "s4600-119",
+    "level": "Senate / International Affairs",
+    "matched": {
+      "events": 13,
+      "high": 0.5010789644821648,
+      "low": 0.21212415179959707,
+      "n": 38,
+      "rate": 0.34210526315789475
+    },
+    "party": "D",
+    "sponsor": "Sen. Duckworth, Tammy [D-IL]",
+    "stage": "first",
+    "target": "second"
+  },
+  {
+    "chamber": {
+      "events": 435,
+      "high": 0.9646142188195296,
+      "low": 0.9233788340223995,
+      "n": 459,
+      "rate": 0.9477124183006536
+    },
+    "id": "hr197-119",
+    "level": "House / Public Lands and Natural Resources",
+    "matched": {
+      "events": 29,
+      "high": 1.0,
+      "low": 0.883030201500265,
+      "n": 29,
+      "rate": 1.0
+    },
+    "party": "R",
+    "sponsor": "Rep. Stauber, Pete [R-MN-8]",
+    "stage": "second",
+    "target": "law"
+  },
+  {
+    "chamber": {
+      "events": 435,
+      "high": 0.9646142188195296,
+      "low": 0.9233788340223995,
+      "n": 459,
+      "rate": 0.9477124183006536
+    },
+    "id": "hr1681-119",
+    "level": "House / Science, Technology, Communications",
+    "matched": {
+      "events": 13,
+      "high": 0.9626387408969335,
+      "low": 0.6211801716767842,
+      "n": 15,
+      "rate": 0.8666666666666667
+    },
+    "party": "R",
+    "sponsor": "Rep. Evans, Gabe [R-CO-8]",
+    "stage": "second",
+    "target": "law"
+  },
+  {
+    "chamber": {
+      "events": 435,
+      "high": 0.9646142188195296,
+      "low": 0.9233788340223995,
+      "n": 459,
+      "rate": 0.9477124183006536
+    },
+    "id": "hr2493-119",
+    "level": "House / Health",
+    "matched": {
+      "events": 25,
+      "high": 1.0,
+      "low": 0.8668077490609579,
+      "n": 25,
+      "rate": 1.0
+    },
+    "party": "R",
+    "sponsor": "Rep. Carter, Earl L. \"Buddy\" [R-GA-1]",
+    "stage": "second",
+    "target": "law"
+  },
+  {
+    "chamber": {
+      "events": 299,
+      "high": 0.9754906169933444,
+      "low": 0.9300269837291271,
+      "n": 312,
+      "rate": 0.9583333333333334
+    },
+    "id": "s3798-119",
+    "level": "Senate / Crime and Law Enforcement",
+    "matched": {
+      "events": 36,
+      "high": 0.9952130255480593,
+      "low": 0.8617593013626994,
+      "n": 37,
+      "rate": 0.972972972972973
+    },
+    "party": "R",
+    "sponsor": "Sen. Cruz, Ted [R-TX]",
+    "stage": "second",
+    "target": "law"
+  },
+  {
+    "chamber": {
+      "events": 435,
+      "high": 0.9646142188195296,
+      "low": 0.9233788340223995,
+      "n": 459,
+      "rate": 0.9477124183006536
+    },
+    "id": "hr9342-119",
+    "level": "House / Congress",
+    "matched": {
+      "events": 5,
+      "high": 1.0,
+      "low": 0.5655175352168389,
+      "n": 5,
+      "rate": 1.0
+    },
+    "party": "R",
+    "sponsor": "Rep. Bice, Stephanie I. [R-OK-5]",
+    "stage": "second",
+    "target": "law"
+  },
+  {
+    "chamber": {
+      "events": 79,
+      "high": 0.9378125666334389,
+      "low": 0.8053898870598051,
+      "n": 89,
+      "rate": 0.8876404494382022
+    },
+    "id": "hr2290-119",
+    "level": "House / Public Lands and Natural Resources",
+    "matched": {
+      "events": 5,
+      "high": 1.0,
+      "low": 0.5655175352168389,
+      "n": 5,
+      "rate": 1.0
+    },
+    "party": "D",
+    "sponsor": "Rep. Dingell, Debbie [D-MI-6]",
+    "stage": "resolve",
+    "target": "law"
+  },
+  {
+    "chamber": {
+      "events": 79,
+      "high": 0.9378125666334389,
+      "low": 0.8053898870598051,
+      "n": 89,
+      "rate": 0.8876404494382022
+    },
+    "id": "hr2317-119",
+    "level": "House / Public Lands and Natural Resources",
+    "matched": {
+      "events": 5,
+      "high": 1.0,
+      "low": 0.5655175352168389,
+      "n": 5,
+      "rate": 1.0
+    },
+    "party": "R",
+    "sponsor": "Rep. Amodei, Mark E. [R-NV-2]",
+    "stage": "resolve",
+    "target": "law"
+  },
+  {
+    "chamber": {
+      "events": 31,
+      "high": 0.9832191169128077,
+      "low": 0.803937551913527,
+      "n": 33,
+      "rate": 0.9393939393939394
+    },
+    "id": "s1353-119",
+    "level": "Senate / Armed Forces and National Security",
+    "matched": {
+      "events": 7,
+      "high": 0.9775825085499423,
+      "low": 0.5291118177871563,
+      "n": 8,
+      "rate": 0.875
+    },
+    "party": "R",
+    "sponsor": "Sen. Murkowski, Lisa [R-AK]",
+    "stage": "resolve",
+    "target": "law"
+  },
+  {
+    "chamber": {
+      "events": 31,
+      "high": 0.9832191169128077,
+      "low": 0.803937551913527,
+      "n": 33,
+      "rate": 0.9393939393939394
+    },
+    "id": "s4668-119",
+    "level": "Senate / Sports and Recreation",
+    "matched": {
+      "events": 0,
+      "high": null,
+      "low": null,
+      "n": 0,
+      "rate": null
+    },
+    "party": "R",
+    "sponsor": "Sen. Cruz, Ted [R-TX]",
+    "stage": "resolve",
+    "target": "law"
+  },
+  {
+    "chamber": {
+      "events": 79,
+      "high": 0.9378125666334389,
+      "low": 0.8053898870598051,
+      "n": 89,
+      "rate": 0.8876404494382022
+    },
+    "id": "hr3944-119",
+    "level": "House / Economics and Public Finance",
+    "matched": {
+      "events": 18,
+      "high": 0.950189875002746,
+      "low": 0.653639397193797,
+      "n": 21,
+      "rate": 0.8571428571428571
+    },
+    "party": "R",
+    "sponsor": "Rep. Carter, John R. [R-TX-31]",
+    "stage": "resolve",
+    "target": "law"
+  }
+]

@@ -1,0 +1,2881 @@
+{
+  "Completed": {
+    "committee": {
+      "available": 18327,
+      "congress": {
+        "118": 1000
+      },
+      "disposition": {
+        "Failed passage vote": 3,
+        "Law": 109,
+        "No law recorded": 887,
+        "Veto recorded": 1
+      },
+      "earliest": "2024-01-25",
+      "enacted": 109,
+      "last_without_law": {
+        "committee": 674,
+        "first": 212,
+        "floor": 4,
+        "second": 1
+      },
+      "latest": "2024-12-18",
+      "missing": {
+        "committees": 0,
+        "intro": 0,
+        "policy": 0,
+        "subjects": 5,
+        "title": 0
+      },
+      "n": 1000,
+      "ongoing": 0,
+      "reached": {
+        "committee": 1000,
+        "first": 322,
+        "floor": 326,
+        "house": 267,
+        "intro": 1000,
+        "resolve": 4,
+        "second": 110,
+        "senate": 165
+      },
+      "source": {
+        "GovInfo": 1000
+      },
+      "tied_excluded": 2,
+      "tied_selected": 4
+    },
+    "first": {
+      "available": 10563,
+      "congress": {
+        "117": 65,
+        "118": 935
+      },
+      "disposition": {
+        "Failed passage vote": 1,
+        "Law": 300,
+        "No law recorded": 698,
+        "Veto recorded": 1
+      },
+      "earliest": "2022-12-12",
+      "enacted": 300,
+      "last_without_law": {
+        "first": 696,
+        "resolve": 1,
+        "second": 3
+      },
+      "latest": "2024-12-21",
+      "missing": {
+        "committees": 27,
+        "intro": 0,
+        "policy": 0,
+        "subjects": 1,
+        "title": 0
+      },
+      "n": 1000,
+      "ongoing": 0,
+      "reached": {
+        "committee": 793,
+        "first": 1000,
+        "floor": 1000,
+        "house": 796,
+        "intro": 1000,
+        "resolve": 21,
+        "second": 304,
+        "senate": 508
+      },
+      "source": {
+        "GovInfo": 1000
+      },
+      "tied_excluded": 14,
+      "tied_selected": 4
+    },
+    "floor": {
+      "available": 10826,
+      "congress": {
+        "117": 43,
+        "118": 957
+      },
+      "disposition": {
+        "Failed passage vote": 15,
+        "Law": 291,
+        "No law recorded": 693,
+        "Veto recorded": 1
+      },
+      "earliest": "2022-12-15",
+      "enacted": 291,
+      "last_without_law": {
+        "first": 682,
+        "floor": 23,
+        "resolve": 1,
+        "second": 3
+      },
+      "latest": "2024-12-21",
+      "missing": {
+        "committees": 33,
+        "intro": 0,
+        "policy": 0,
+        "subjects": 2,
+        "title": 0
+      },
+      "n": 1000,
+      "ongoing": 0,
+      "reached": {
+        "committee": 784,
+        "first": 977,
+        "floor": 1000,
+        "house": 780,
+        "intro": 1000,
+        "resolve": 20,
+        "second": 295,
+        "senate": 492
+      },
+      "source": {
+        "GovInfo": 1000
+      },
+      "tied_excluded": 2,
+      "tied_selected": 4
+    },
+    "house": {
+      "available": 9229,
+      "congress": {
+        "117": 245,
+        "118": 755
+      },
+      "disposition": {
+        "Failed passage vote": 1,
+        "Law": 400,
+        "No law recorded": 598,
+        "Veto recorded": 1
+      },
+      "earliest": "2022-07-26",
+      "enacted": 400,
+      "last_without_law": {
+        "first": 596,
+        "resolve": 1,
+        "second": 3
+      },
+      "latest": "2024-12-20",
+      "missing": {
+        "committees": 17,
+        "intro": 0,
+        "policy": 0,
+        "subjects": 0,
+        "title": 0
+      },
+      "n": 1000,
+      "ongoing": 0,
+      "reached": {
+        "committee": 817,
+        "first": 1000,
+        "floor": 1000,
+        "house": 1000,
+        "intro": 1000,
+        "resolve": 28,
+        "second": 404,
+        "senate": 404
+      },
+      "source": {
+        "GovInfo": 1000
+      },
+      "tied_excluded": 14,
+      "tied_selected": 1
+    },
+    "intro": {
+      "available": 126740,
+      "congress": {
+        "118": 1000
+      },
+      "disposition": {
+        "Failed passage vote": 1,
+        "Law": 4,
+        "No law recorded": 995
+      },
+      "earliest": "2024-10-04",
+      "enacted": 4,
+      "last_without_law": {
+        "committee": 17,
+        "first": 8,
+        "floor": 1,
+        "intro": 970
+      },
+      "latest": "2025-01-03",
+      "missing": {
+        "committees": 6,
+        "intro": 0,
+        "policy": 0,
+        "subjects": 881,
+        "title": 0
+      },
+      "n": 1000,
+      "ongoing": 0,
+      "reached": {
+        "committee": 18,
+        "first": 12,
+        "floor": 13,
+        "house": 4,
+        "intro": 1000,
+        "resolve": 0,
+        "second": 4,
+        "senate": 12
+      },
+      "source": {
+        "GovInfo": 1000
+      },
+      "tied_excluded": 12,
+      "tied_selected": 16
+    },
+    "resolve": {
+      "available": 1046,
+      "congress": {
+        "106": 124,
+        "107": 99,
+        "108": 102,
+        "109": 92,
+        "110": 100,
+        "111": 92,
+        "112": 57,
+        "113": 38,
+        "114": 77,
+        "115": 96,
+        "116": 55,
+        "117": 48,
+        "118": 20
+      },
+      "disposition": {
+        "Law": 932,
+        "No law recorded": 56,
+        "Veto recorded": 12
+      },
+      "earliest": "1999-11-04",
+      "enacted": 932,
+      "last_without_law": {
+        "resolve": 68
+      },
+      "latest": "2024-12-21",
+      "missing": {
+        "committees": 17,
+        "intro": 0,
+        "policy": 0,
+        "subjects": 1,
+        "title": 0
+      },
+      "n": 1000,
+      "ongoing": 0,
+      "reached": {
+        "committee": 791,
+        "first": 1000,
+        "floor": 1000,
+        "house": 1000,
+        "intro": 1000,
+        "resolve": 1000,
+        "second": 1000,
+        "senate": 1000
+      },
+      "source": {
+        "BICAM": 223,
+        "GovInfo": 777
+      },
+      "tied_excluded": 0,
+      "tied_selected": 1
+    },
+    "second": {
+      "available": 4122,
+      "congress": {
+        "115": 22,
+        "116": 343,
+        "117": 362,
+        "118": 273
+      },
+      "disposition": {
+        "Law": 979,
+        "No law recorded": 19,
+        "Veto recorded": 2
+      },
+      "earliest": "2018-12-21",
+      "enacted": 979,
+      "last_without_law": {
+        "resolve": 7,
+        "second": 14
+      },
+      "latest": "2024-12-21",
+      "missing": {
+        "committees": 46,
+        "intro": 0,
+        "policy": 3,
+        "subjects": 0,
+        "title": 0
+      },
+      "n": 1000,
+      "ongoing": 0,
+      "reached": {
+        "committee": 661,
+        "first": 1000,
+        "floor": 1000,
+        "house": 1000,
+        "intro": 1000,
+        "resolve": 124,
+        "second": 1000,
+        "senate": 1000
+      },
+      "source": {
+        "GovInfo": 1000
+      },
+      "tied_excluded": 1,
+      "tied_selected": 12
+    },
+    "senate": {
+      "available": 5456,
+      "congress": {
+        "116": 73,
+        "117": 474,
+        "118": 453
+      },
+      "disposition": {
+        "Law": 674,
+        "No law recorded": 325,
+        "Veto recorded": 1
+      },
+      "earliest": "2020-12-15",
+      "enacted": 674,
+      "last_without_law": {
+        "first": 317,
+        "resolve": 3,
+        "second": 6
+      },
+      "latest": "2024-12-21",
+      "missing": {
+        "committees": 60,
+        "intro": 0,
+        "policy": 3,
+        "subjects": 1,
+        "title": 0
+      },
+      "n": 1000,
+      "ongoing": 0,
+      "reached": {
+        "committee": 668,
+        "first": 1000,
+        "floor": 1000,
+        "house": 683,
+        "intro": 1000,
+        "resolve": 71,
+        "second": 683,
+        "senate": 1000
+      },
+      "source": {
+        "GovInfo": 1000
+      },
+      "tied_excluded": 6,
+      "tied_selected": 1
+    }
+  },
+  "Latest": {
+    "committee": {
+      "available": 20567,
+      "congress": {
+        "119": 1000
+      },
+      "disposition": {
+        "Law": 17,
+        "Open": 983
+      },
+      "earliest": "2026-02-10",
+      "enacted": 17,
+      "last_without_law": {},
+      "latest": "2026-12-10",
+      "missing": {
+        "committees": 0,
+        "intro": 0,
+        "policy": 0,
+        "subjects": 34,
+        "title": 0
+      },
+      "n": 1000,
+      "ongoing": 1000,
+      "reached": {
+        "committee": 1000,
+        "first": 298,
+        "floor": 301,
+        "house": 230,
+        "intro": 1000,
+        "resolve": 8,
+        "second": 76,
+        "senate": 144
+      },
+      "source": {
+        "GovInfo": 1000
+      },
+      "tied_excluded": 5,
+      "tied_selected": 14
+    },
+    "first": {
+      "available": 11686,
+      "congress": {
+        "119": 1000
+      },
+      "disposition": {
+        "Law": 114,
+        "Open": 886
+      },
+      "earliest": "2025-05-05",
+      "enacted": 114,
+      "last_without_law": {},
+      "latest": "2026-12-17",
+      "missing": {
+        "committees": 21,
+        "intro": 0,
+        "policy": 1,
+        "subjects": 11,
+        "title": 0
+      },
+      "n": 1000,
+      "ongoing": 1000,
+      "reached": {
+        "committee": 848,
+        "first": 1000,
+        "floor": 1000,
+        "house": 798,
+        "intro": 1000,
+        "resolve": 30,
+        "second": 265,
+        "senate": 467
+      },
+      "source": {
+        "GovInfo": 1000
+      },
+      "tied_excluded": 7,
+      "tied_selected": 3
+    },
+    "floor": {
+      "available": 11971,
+      "congress": {
+        "119": 1000
+      },
+      "disposition": {
+        "Law": 107,
+        "Open": 893
+      },
+      "earliest": "2025-05-13",
+      "enacted": 107,
+      "last_without_law": {},
+      "latest": "2026-12-17",
+      "missing": {
+        "committees": 28,
+        "intro": 0,
+        "policy": 2,
+        "subjects": 15,
+        "title": 0
+      },
+      "n": 1000,
+      "ongoing": 1000,
+      "reached": {
+        "committee": 844,
+        "first": 980,
+        "floor": 1000,
+        "house": 778,
+        "intro": 1000,
+        "resolve": 30,
+        "second": 256,
+        "senate": 458
+      },
+      "source": {
+        "GovInfo": 1000
+      },
+      "tied_excluded": 13,
+      "tied_selected": 2
+    },
+    "house": {
+      "available": 10147,
+      "congress": {
+        "118": 82,
+        "119": 918
+      },
+      "disposition": {
+        "Law": 182,
+        "No law recorded": 40,
+        "Open": 777,
+        "Veto recorded": 1
+      },
+      "earliest": "2024-12-05",
+      "enacted": 182,
+      "last_without_law": {
+        "first": 40,
+        "second": 1
+      },
+      "latest": "2026-12-16",
+      "missing": {
+        "committees": 15,
+        "intro": 0,
+        "policy": 1,
+        "subjects": 6,
+        "title": 0
+      },
+      "n": 1000,
+      "ongoing": 918,
+      "reached": {
+        "committee": 795,
+        "first": 1000,
+        "floor": 1000,
+        "house": 1000,
+        "intro": 1000,
+        "resolve": 33,
+        "second": 338,
+        "senate": 338
+      },
+      "source": {
+        "GovInfo": 1000
+      },
+      "tied_excluded": 0,
+      "tied_selected": 5
+    },
+    "intro": {
+      "available": 144363,
+      "congress": {
+        "119": 1000
+      },
+      "disposition": {
+        "Open": 1000
+      },
+      "earliest": "2026-11-09",
+      "enacted": 0,
+      "last_without_law": {},
+      "latest": "2026-12-17",
+      "missing": {
+        "committees": 6,
+        "intro": 0,
+        "policy": 491,
+        "subjects": 990,
+        "title": 0
+      },
+      "n": 1000,
+      "ongoing": 1000,
+      "reached": {
+        "committee": 5,
+        "first": 10,
+        "floor": 15,
+        "house": 9,
+        "intro": 1000,
+        "resolve": 0,
+        "second": 5,
+        "senate": 6
+      },
+      "source": {
+        "GovInfo": 1000
+      },
+      "tied_excluded": 0,
+      "tied_selected": 15
+    },
+    "resolve": {
+      "available": 1077,
+      "congress": {
+        "106": 93,
+        "107": 99,
+        "108": 102,
+        "109": 92,
+        "110": 100,
+        "111": 92,
+        "112": 57,
+        "113": 38,
+        "114": 77,
+        "115": 96,
+        "116": 55,
+        "117": 48,
+        "118": 20,
+        "119": 31
+      },
+      "disposition": {
+        "Law": 919,
+        "No law recorded": 53,
+        "Open": 16,
+        "Veto recorded": 12
+      },
+      "earliest": "2000-05-22",
+      "enacted": 919,
+      "last_without_law": {
+        "resolve": 65
+      },
+      "latest": "2026-12-16",
+      "missing": {
+        "committees": 18,
+        "intro": 0,
+        "policy": 0,
+        "subjects": 1,
+        "title": 0
+      },
+      "n": 1000,
+      "ongoing": 31,
+      "reached": {
+        "committee": 782,
+        "first": 1000,
+        "floor": 1000,
+        "house": 1000,
+        "intro": 1000,
+        "resolve": 1000,
+        "second": 1000,
+        "senate": 1000
+      },
+      "source": {
+        "BICAM": 192,
+        "GovInfo": 808
+      },
+      "tied_excluded": 1,
+      "tied_selected": 2
+    },
+    "second": {
+      "available": 4418,
+      "congress": {
+        "116": 69,
+        "117": 362,
+        "118": 273,
+        "119": 296
+      },
+      "disposition": {
+        "Law": 835,
+        "No law recorded": 9,
+        "Open": 155,
+        "Veto recorded": 1
+      },
+      "earliest": "2020-12-10",
+      "enacted": 835,
+      "last_without_law": {
+        "resolve": 3,
+        "second": 7
+      },
+      "latest": "2026-12-17",
+      "missing": {
+        "committees": 42,
+        "intro": 0,
+        "policy": 4,
+        "subjects": 3,
+        "title": 0
+      },
+      "n": 1000,
+      "ongoing": 296,
+      "reached": {
+        "committee": 697,
+        "first": 1000,
+        "floor": 1000,
+        "house": 1000,
+        "intro": 1000,
+        "resolve": 108,
+        "second": 1000,
+        "senate": 1000
+      },
+      "source": {
+        "GovInfo": 1000
+      },
+      "tied_excluded": 7,
+      "tied_selected": 4
+    },
+    "senate": {
+      "available": 5957,
+      "congress": {
+        "117": 46,
+        "118": 453,
+        "119": 501
+      },
+      "disposition": {
+        "Law": 444,
+        "No law recorded": 195,
+        "Open": 360,
+        "Veto recorded": 1
+      },
+      "earliest": "2022-12-19",
+      "enacted": 444,
+      "last_without_law": {
+        "first": 192,
+        "resolve": 1,
+        "second": 3
+      },
+      "latest": "2026-12-17",
+      "missing": {
+        "committees": 51,
+        "intro": 0,
+        "policy": 3,
+        "subjects": 9,
+        "title": 0
+      },
+      "n": 1000,
+      "ongoing": 501,
+      "reached": {
+        "committee": 723,
+        "first": 1000,
+        "floor": 1000,
+        "house": 603,
+        "intro": 1000,
+        "resolve": 54,
+        "second": 603,
+        "senate": 1000
+      },
+      "source": {
+        "GovInfo": 1000
+      },
+      "tied_excluded": 43,
+      "tied_selected": 11
+    }
+  },
+  "archives": "8fb76412bbbd68f3f10f3d97a92d291a0b239ec98f3b4d86b5fa1f00895e00ce",
+  "code": "d01a08241e3e5a713126746000839529a987a770cf3f2a3efcd012073a8dd439",
+  "fits": 0,
+  "forecast_pairs": 0,
+  "full": {
+    "108": {
+      "congress": {
+        "108": 8464
+      },
+      "disposition": {
+        "Failed passage vote": 8,
+        "Law": 476,
+        "No law recorded": 7980
+      },
+      "enacted": 476,
+      "last_without_law": {
+        "committee": 650,
+        "first": 502,
+        "floor": 20,
+        "intro": 6796,
+        "resolve": 11,
+        "second": 9
+      },
+      "missing": {
+        "committees": 84,
+        "intro": 0,
+        "policy": 0,
+        "subjects": 1,
+        "title": 0
+      },
+      "n": 8464,
+      "ongoing": 0,
+      "reached": {
+        "committee": 1420,
+        "first": 998,
+        "floor": 1018,
+        "house": 764,
+        "intro": 8464,
+        "resolve": 102,
+        "second": 496,
+        "senate": 730
+      },
+      "source": {
+        "GovInfo": 8464
+      }
+    },
+    "109": {
+      "congress": {
+        "109": 10554
+      },
+      "disposition": {
+        "Failed passage vote": 16,
+        "Law": 465,
+        "No law recorded": 10072,
+        "Veto recorded": 1
+      },
+      "enacted": 465,
+      "last_without_law": {
+        "committee": 652,
+        "first": 472,
+        "floor": 21,
+        "intro": 8928,
+        "resolve": 5,
+        "second": 11
+      },
+      "missing": {
+        "committees": 105,
+        "intro": 0,
+        "policy": 0,
+        "subjects": 1,
+        "title": 0
+      },
+      "n": 10554,
+      "ongoing": 0,
+      "reached": {
+        "committee": 1312,
+        "first": 953,
+        "floor": 974,
+        "house": 769,
+        "intro": 10554,
+        "resolve": 92,
+        "second": 481,
+        "senate": 665
+      },
+      "source": {
+        "GovInfo": 10554
+      }
+    },
+    "110": {
+      "congress": {
+        "110": 11077
+      },
+      "disposition": {
+        "Failed passage vote": 15,
+        "Law": 442,
+        "No law recorded": 10613,
+        "Veto recorded": 7
+      },
+      "enacted": 442,
+      "last_without_law": {
+        "committee": 970,
+        "first": 690,
+        "floor": 43,
+        "intro": 8909,
+        "resolve": 12,
+        "second": 11
+      },
+      "missing": {
+        "committees": 128,
+        "intro": 0,
+        "policy": 0,
+        "subjects": 0,
+        "title": 0
+      },
+      "n": 11077,
+      "ongoing": 0,
+      "reached": {
+        "committee": 1832,
+        "first": 1155,
+        "floor": 1198,
+        "house": 1083,
+        "intro": 11077,
+        "resolve": 100,
+        "second": 465,
+        "senate": 537
+      },
+      "source": {
+        "GovInfo": 11077
+      }
+    },
+    "111": {
+      "congress": {
+        "111": 10621
+      },
+      "disposition": {
+        "Failed passage vote": 17,
+        "Law": 366,
+        "No law recorded": 10237,
+        "Veto recorded": 1
+      },
+      "enacted": 366,
+      "last_without_law": {
+        "committee": 823,
+        "first": 518,
+        "floor": 27,
+        "intro": 8877,
+        "resolve": 1,
+        "second": 9
+      },
+      "missing": {
+        "committees": 84,
+        "intro": 0,
+        "policy": 7,
+        "subjects": 112,
+        "title": 0
+      },
+      "n": 10621,
+      "ongoing": 0,
+      "reached": {
+        "committee": 1414,
+        "first": 894,
+        "floor": 921,
+        "house": 837,
+        "intro": 10621,
+        "resolve": 92,
+        "second": 376,
+        "senate": 433
+      },
+      "source": {
+        "GovInfo": 10621
+      }
+    },
+    "112": {
+      "congress": {
+        "112": 10439
+      },
+      "disposition": {
+        "Failed passage vote": 16,
+        "Law": 272,
+        "No law recorded": 10151
+      },
+      "enacted": 272,
+      "last_without_law": {
+        "committee": 899,
+        "first": 360,
+        "floor": 44,
+        "intro": 8858,
+        "second": 6
+      },
+      "missing": {
+        "committees": 87,
+        "intro": 0,
+        "policy": 21,
+        "subjects": 62,
+        "title": 0
+      },
+      "n": 10439,
+      "ongoing": 0,
+      "reached": {
+        "committee": 1369,
+        "first": 638,
+        "floor": 682,
+        "house": 567,
+        "intro": 10439,
+        "resolve": 57,
+        "second": 278,
+        "senate": 349
+      },
+      "source": {
+        "GovInfo": 10439
+      }
+    },
+    "113": {
+      "congress": {
+        "113": 8905
+      },
+      "disposition": {
+        "Failed passage vote": 5,
+        "Law": 282,
+        "No law recorded": 8618
+      },
+      "enacted": 282,
+      "last_without_law": {
+        "committee": 882,
+        "first": 449,
+        "floor": 42,
+        "intro": 7248,
+        "second": 2
+      },
+      "missing": {
+        "committees": 103,
+        "intro": 0,
+        "policy": 4,
+        "subjects": 61,
+        "title": 0
+      },
+      "n": 8905,
+      "ongoing": 0,
+      "reached": {
+        "committee": 1428,
+        "first": 733,
+        "floor": 775,
+        "house": 655,
+        "intro": 8905,
+        "resolve": 38,
+        "second": 284,
+        "senate": 362
+      },
+      "source": {
+        "GovInfo": 8905
+      }
+    },
+    "114": {
+      "congress": {
+        "114": 10074
+      },
+      "disposition": {
+        "Failed passage vote": 7,
+        "Law": 326,
+        "No law recorded": 9737,
+        "Veto recorded": 4
+      },
+      "enacted": 326,
+      "last_without_law": {
+        "committee": 1048,
+        "first": 630,
+        "floor": 18,
+        "intro": 8040,
+        "resolve": 5,
+        "second": 7
+      },
+      "missing": {
+        "committees": 50,
+        "intro": 0,
+        "policy": 42,
+        "subjects": 390,
+        "title": 0
+      },
+      "n": 10074,
+      "ongoing": 0,
+      "reached": {
+        "committee": 1822,
+        "first": 968,
+        "floor": 986,
+        "house": 888,
+        "intro": 10074,
+        "resolve": 77,
+        "second": 338,
+        "senate": 418
+      },
+      "source": {
+        "GovInfo": 10074
+      }
+    },
+    "115": {
+      "congress": {
+        "115": 11199
+      },
+      "disposition": {
+        "Failed passage vote": 6,
+        "Law": 417,
+        "No law recorded": 10776
+      },
+      "enacted": 417,
+      "last_without_law": {
+        "committee": 980,
+        "first": 833,
+        "floor": 5,
+        "intro": 8955,
+        "resolve": 3,
+        "second": 6
+      },
+      "missing": {
+        "committees": 30,
+        "intro": 0,
+        "policy": 69,
+        "subjects": 413,
+        "title": 0
+      },
+      "n": 11199,
+      "ongoing": 0,
+      "reached": {
+        "committee": 1984,
+        "first": 1259,
+        "floor": 1264,
+        "house": 1133,
+        "intro": 11199,
+        "resolve": 96,
+        "second": 426,
+        "senate": 552
+      },
+      "source": {
+        "GovInfo": 11199
+      }
+    },
+    "116": {
+      "congress": {
+        "116": 14148
+      },
+      "disposition": {
+        "Failed passage vote": 1,
+        "Law": 333,
+        "No law recorded": 13813,
+        "Veto recorded": 1
+      },
+      "enacted": 333,
+      "last_without_law": {
+        "committee": 1000,
+        "first": 696,
+        "floor": 9,
+        "intro": 12100,
+        "resolve": 4,
+        "second": 6
+      },
+      "missing": {
+        "committees": 62,
+        "intro": 0,
+        "policy": 71,
+        "subjects": 226,
+        "title": 0
+      },
+      "n": 14148,
+      "ongoing": 0,
+      "reached": {
+        "committee": 1742,
+        "first": 1039,
+        "floor": 1048,
+        "house": 899,
+        "intro": 14148,
+        "resolve": 55,
+        "second": 343,
+        "senate": 483
+      },
+      "source": {
+        "GovInfo": 14148
+      }
+    },
+    "117": {
+      "congress": {
+        "117": 15055
+      },
+      "disposition": {
+        "Failed passage vote": 4,
+        "Law": 358,
+        "No law recorded": 14693
+      },
+      "enacted": 358,
+      "last_without_law": {
+        "committee": 1202,
+        "first": 629,
+        "floor": 12,
+        "intro": 12850,
+        "resolve": 2,
+        "second": 2
+      },
+      "missing": {
+        "committees": 96,
+        "intro": 0,
+        "policy": 44,
+        "subjects": 5780,
+        "title": 0
+      },
+      "n": 15055,
+      "ongoing": 0,
+      "reached": {
+        "committee": 1901,
+        "first": 991,
+        "floor": 1003,
+        "house": 879,
+        "intro": 15055,
+        "resolve": 48,
+        "second": 362,
+        "senate": 474
+      },
+      "source": {
+        "GovInfo": 15055
+      }
+    },
+    "118": {
+      "congress": {
+        "118": 16204
+      },
+      "disposition": {
+        "Failed passage vote": 14,
+        "Law": 269,
+        "No law recorded": 15920,
+        "Veto recorded": 1
+      },
+      "enacted": 269,
+      "last_without_law": {
+        "committee": 1343,
+        "first": 662,
+        "floor": 22,
+        "intro": 13904,
+        "resolve": 1,
+        "second": 3
+      },
+      "missing": {
+        "committees": 49,
+        "intro": 0,
+        "policy": 6,
+        "subjects": 10183,
+        "title": 0
+      },
+      "n": 16204,
+      "ongoing": 0,
+      "reached": {
+        "committee": 2103,
+        "first": 935,
+        "floor": 957,
+        "house": 755,
+        "intro": 16204,
+        "resolve": 20,
+        "second": 273,
+        "senate": 453
+      },
+      "source": {
+        "GovInfo": 16204
+      }
+    },
+    "119": {
+      "congress": {
+        "119": 17623
+      },
+      "disposition": {
+        "Law": 141,
+        "Open": 17482
+      },
+      "enacted": 141,
+      "last_without_law": {},
+      "missing": {
+        "committees": 66,
+        "intro": 0,
+        "policy": 514,
+        "subjects": 13419,
+        "title": 0
+      },
+      "n": 17623,
+      "ongoing": 17623,
+      "reached": {
+        "committee": 2240,
+        "first": 1123,
+        "floor": 1145,
+        "house": 918,
+        "intro": 17623,
+        "resolve": 31,
+        "second": 296,
+        "senate": 501
+      },
+      "source": {
+        "GovInfo": 17623
+      }
+    }
+  },
+  "memberships": 16000,
+  "plan": "af960c785347584930be26ca4decf9ecf5b84be387fb793136fe4fd538c755e5",
+  "priority": {
+    "117": {
+      "dispositions": {
+        "at risk": 13401,
+        "date boundary": 10,
+        "early passage": 127,
+        "incomplete window": 1517,
+        "reserved number": 11
+      },
+      "groups": [
+        {
+          "chamber": "Both",
+          "events": 84,
+          "n": 8304,
+          "signal": "bipartisan",
+          "value": "No"
+        },
+        {
+          "chamber": "Both",
+          "events": 0,
+          "n": 55,
+          "signal": "bipartisan",
+          "value": "Unknown"
+        },
+        {
+          "chamber": "Both",
+          "events": 201,
+          "n": 5042,
+          "signal": "bipartisan",
+          "value": "Yes"
+        },
+        {
+          "chamber": "House",
+          "events": 69,
+          "n": 5532,
+          "signal": "bipartisan",
+          "value": "No"
+        },
+        {
+          "chamber": "House",
+          "events": 166,
+          "n": 3129,
+          "signal": "bipartisan",
+          "value": "Yes"
+        },
+        {
+          "chamber": "Senate",
+          "events": 15,
+          "n": 2772,
+          "signal": "bipartisan",
+          "value": "No"
+        },
+        {
+          "chamber": "Senate",
+          "events": 0,
+          "n": 55,
+          "signal": "bipartisan",
+          "value": "Unknown"
+        },
+        {
+          "chamber": "Senate",
+          "events": 35,
+          "n": 1913,
+          "signal": "bipartisan",
+          "value": "Yes"
+        },
+        {
+          "chamber": "Both",
+          "events": 271,
+          "n": 13339,
+          "signal": "calendar",
+          "value": "No"
+        },
+        {
+          "chamber": "Both",
+          "events": 14,
+          "n": 62,
+          "signal": "calendar",
+          "value": "Yes"
+        },
+        {
+          "chamber": "House",
+          "events": 227,
+          "n": 8630,
+          "signal": "calendar",
+          "value": "No"
+        },
+        {
+          "chamber": "House",
+          "events": 8,
+          "n": 31,
+          "signal": "calendar",
+          "value": "Yes"
+        },
+        {
+          "chamber": "Senate",
+          "events": 44,
+          "n": 4709,
+          "signal": "calendar",
+          "value": "No"
+        },
+        {
+          "chamber": "Senate",
+          "events": 6,
+          "n": 31,
+          "signal": "calendar",
+          "value": "Yes"
+        },
+        {
+          "chamber": "Both",
+          "events": 158,
+          "n": 12808,
+          "signal": "committee",
+          "value": "No"
+        },
+        {
+          "chamber": "Both",
+          "events": 127,
+          "n": 593,
+          "signal": "committee",
+          "value": "Yes"
+        },
+        {
+          "chamber": "House",
+          "events": 129,
+          "n": 8284,
+          "signal": "committee",
+          "value": "No"
+        },
+        {
+          "chamber": "House",
+          "events": 106,
+          "n": 377,
+          "signal": "committee",
+          "value": "Yes"
+        },
+        {
+          "chamber": "Senate",
+          "events": 29,
+          "n": 4524,
+          "signal": "committee",
+          "value": "No"
+        },
+        {
+          "chamber": "Senate",
+          "events": 21,
+          "n": 216,
+          "signal": "committee",
+          "value": "Yes"
+        }
+      ]
+    },
+    "118": {
+      "dispositions": {
+        "at risk": 14330,
+        "date boundary": 7,
+        "early passage": 98,
+        "incomplete window": 1769,
+        "reserved number": 9
+      },
+      "groups": [
+        {
+          "chamber": "Both",
+          "events": 52,
+          "n": 8734,
+          "signal": "bipartisan",
+          "value": "No"
+        },
+        {
+          "chamber": "Both",
+          "events": 0,
+          "n": 107,
+          "signal": "bipartisan",
+          "value": "Unknown"
+        },
+        {
+          "chamber": "Both",
+          "events": 98,
+          "n": 5489,
+          "signal": "bipartisan",
+          "value": "Yes"
+        },
+        {
+          "chamber": "House",
+          "events": 44,
+          "n": 5891,
+          "signal": "bipartisan",
+          "value": "No"
+        },
+        {
+          "chamber": "House",
+          "events": 67,
+          "n": 3475,
+          "signal": "bipartisan",
+          "value": "Yes"
+        },
+        {
+          "chamber": "Senate",
+          "events": 8,
+          "n": 2843,
+          "signal": "bipartisan",
+          "value": "No"
+        },
+        {
+          "chamber": "Senate",
+          "events": 0,
+          "n": 107,
+          "signal": "bipartisan",
+          "value": "Unknown"
+        },
+        {
+          "chamber": "Senate",
+          "events": 31,
+          "n": 2014,
+          "signal": "bipartisan",
+          "value": "Yes"
+        },
+        {
+          "chamber": "Both",
+          "events": 129,
+          "n": 14216,
+          "signal": "calendar",
+          "value": "No"
+        },
+        {
+          "chamber": "Both",
+          "events": 21,
+          "n": 114,
+          "signal": "calendar",
+          "value": "Yes"
+        },
+        {
+          "chamber": "House",
+          "events": 97,
+          "n": 9307,
+          "signal": "calendar",
+          "value": "No"
+        },
+        {
+          "chamber": "House",
+          "events": 14,
+          "n": 59,
+          "signal": "calendar",
+          "value": "Yes"
+        },
+        {
+          "chamber": "Senate",
+          "events": 32,
+          "n": 4909,
+          "signal": "calendar",
+          "value": "No"
+        },
+        {
+          "chamber": "Senate",
+          "events": 7,
+          "n": 55,
+          "signal": "calendar",
+          "value": "Yes"
+        },
+        {
+          "chamber": "Both",
+          "events": 56,
+          "n": 13521,
+          "signal": "committee",
+          "value": "No"
+        },
+        {
+          "chamber": "Both",
+          "events": 94,
+          "n": 809,
+          "signal": "committee",
+          "value": "Yes"
+        },
+        {
+          "chamber": "House",
+          "events": 37,
+          "n": 8790,
+          "signal": "committee",
+          "value": "No"
+        },
+        {
+          "chamber": "House",
+          "events": 74,
+          "n": 576,
+          "signal": "committee",
+          "value": "Yes"
+        },
+        {
+          "chamber": "Senate",
+          "events": 19,
+          "n": 4731,
+          "signal": "committee",
+          "value": "No"
+        },
+        {
+          "chamber": "Senate",
+          "events": 20,
+          "n": 233,
+          "signal": "committee",
+          "value": "Yes"
+        }
+      ]
+    }
+  },
+  "projection_index": "62e18e31972292dc53491e7993103a7c25db873eae0696e4fb610a2c65066dda",
+  "review": {
+    "hr10-117": [
+      "reserved number"
+    ],
+    "hr10-118": [
+      "reserved number"
+    ],
+    "hr10-119": [
+      "reserved number"
+    ],
+    "hr11-117": [
+      "reserved number"
+    ],
+    "hr12-117": [
+      "reserved number"
+    ],
+    "hr1286-110": [
+      "procedural resolution tag"
+    ],
+    "hr13-117": [
+      "reserved number"
+    ],
+    "hr13-118": [
+      "reserved number"
+    ],
+    "hr1309-112": [
+      "action before introduction"
+    ],
+    "hr1309-116": [
+      "procedural resolution tag"
+    ],
+    "hr1315-112": [
+      "action before introduction"
+    ],
+    "hr14-117": [
+      "reserved number"
+    ],
+    "hr15-117": [
+      "reserved number"
+    ],
+    "hr1526-113": [
+      "action before introduction"
+    ],
+    "hr1539-112": [
+      "action before introduction"
+    ],
+    "hr1573-112": [
+      "action before introduction"
+    ],
+    "hr1580-111": [
+      "action before introduction"
+    ],
+    "hr16-117": [
+      "reserved number"
+    ],
+    "hr1610-112": [
+      "action before introduction"
+    ],
+    "hr1667-112": [
+      "action before introduction"
+    ],
+    "hr17-117": [
+      "reserved number"
+    ],
+    "hr1736-111": [
+      "action before introduction"
+    ],
+    "hr18-118": [
+      "reserved number"
+    ],
+    "hr19-118": [
+      "reserved number"
+    ],
+    "hr1905-106": [
+      "action before introduction"
+    ],
+    "hr1906-106": [
+      "action before introduction"
+    ],
+    "hr2-110": [
+      "procedural resolution tag"
+    ],
+    "hr2-117": [
+      "reserved number"
+    ],
+    "hr2-119": [
+      "reserved number"
+    ],
+    "hr20-117": [
+      "reserved number"
+    ],
+    "hr2020-111": [
+      "action before introduction"
+    ],
+    "hr2029-114": [
+      "action before introduction"
+    ],
+    "hr2072-112": [
+      "action before introduction"
+    ],
+    "hr2130-114": [
+      "procedural resolution tag"
+    ],
+    "hr2176-110": [
+      "procedural resolution tag"
+    ],
+    "hr2218-113": [
+      "action before introduction"
+    ],
+    "hr2226-113": [
+      "action before introduction"
+    ],
+    "hr2279-113": [
+      "action before introduction"
+    ],
+    "hr2318-113": [
+      "action before introduction"
+    ],
+    "hr2354-114": [
+      "action before introduction"
+    ],
+    "hr2356-114": [
+      "action before introduction"
+    ],
+    "hr2357-114": [
+      "action before introduction"
+    ],
+    "hr2374-113": [
+      "action before introduction"
+    ],
+    "hr2428-112": [
+      "action before introduction"
+    ],
+    "hr2436-112": [
+      "action before introduction"
+    ],
+    "hr2439-112": [
+      "action before introduction"
+    ],
+    "hr2440-112": [
+      "action before introduction"
+    ],
+    "hr2441-112": [
+      "action before introduction"
+    ],
+    "hr2442-111": [
+      "procedural resolution tag"
+    ],
+    "hr2462-112": [
+      "action before introduction"
+    ],
+    "hr2483-112": [
+      "action before introduction"
+    ],
+    "hr2569-111": [
+      "action before introduction"
+    ],
+    "hr2577-114": [
+      "action before introduction"
+    ],
+    "hr2665-116": [
+      "action before introduction"
+    ],
+    "hr2666-114": [
+      "procedural resolution tag"
+    ],
+    "hr2687-113": [
+      "action before introduction"
+    ],
+    "hr2693-111": [
+      "action before introduction"
+    ],
+    "hr2738-108": [
+      "procedural resolution tag"
+    ],
+    "hr2739-108": [
+      "procedural resolution tag"
+    ],
+    "hr2744-109": [
+      "action before introduction"
+    ],
+    "hr2749-111": [
+      "procedural resolution tag"
+    ],
+    "hr2779-116": [
+      "action before introduction"
+    ],
+    "hr2780-117": [
+      "action before introduction"
+    ],
+    "hr2857-110": [
+      "procedural resolution tag"
+    ],
+    "hr2956-110": [
+      "procedural resolution tag"
+    ],
+    "hr2965-111": [
+      "action before introduction"
+    ],
+    "hr2998-115": [
+      "action before introduction"
+    ],
+    "hr3-118": [
+      "reserved number"
+    ],
+    "hr3-119": [
+      "reserved number"
+    ],
+    "hr3020-114": [
+      "action before introduction"
+    ],
+    "hr3049-114": [
+      "action before introduction"
+    ],
+    "hr3106-114": [
+      "action before introduction"
+    ],
+    "hr3162-115": [
+      "action before introduction"
+    ],
+    "hr3170-111": [
+      "procedural resolution tag"
+    ],
+    "hr3188-112": [
+      "action before introduction"
+    ],
+    "hr3189-114": [
+      "action before introduction"
+    ],
+    "hr3213-112": [
+      "action before introduction"
+    ],
+    "hr3221-110": [
+      "action before introduction"
+    ],
+    "hr3221-115": [
+      "action before introduction"
+    ],
+    "hr3266-115": [
+      "action before introduction"
+    ],
+    "hr3267-115": [
+      "action before introduction"
+    ],
+    "hr3273-113": [
+      "procedural resolution tag"
+    ],
+    "hr3280-115": [
+      "action before introduction"
+    ],
+    "hr3293-111": [
+      "procedural resolution tag"
+    ],
+    "hr3340-114": [
+      "procedural resolution tag"
+    ],
+    "hr3350-113": [
+      "procedural resolution tag"
+    ],
+    "hr3353-115": [
+      "action before introduction"
+    ],
+    "hr3358-115": [
+      "action before introduction"
+    ],
+    "hr3432-116": [
+      "action before introduction"
+    ],
+    "hr3448-113": [
+      "action before introduction"
+    ],
+    "hr3519-113": [
+      "action before introduction"
+    ],
+    "hr3521-110": [
+      "procedural resolution tag"
+    ],
+    "hr3559-112": [
+      "action before introduction"
+    ],
+    "hr3587-117": [
+      "action before introduction"
+    ],
+    "hr3623-113": [
+      "action before introduction"
+    ],
+    "hr3630-116": [
+      "action before introduction"
+    ],
+    "hr3631-116": [
+      "action before introduction"
+    ],
+    "hr3644-112": [
+      "action before introduction"
+    ],
+    "hr3658-110": [
+      "procedural resolution tag"
+    ],
+    "hr3667-110": [
+      "procedural resolution tag"
+    ],
+    "hr3791-114": [
+      "procedural resolution tag"
+    ],
+    "hr3792-111": [
+      "action before introduction"
+    ],
+    "hr384-111": [
+      "procedural resolution tag"
+    ],
+    "hr3857-115": [
+      "action before introduction"
+    ],
+    "hr3868-114": [
+      "action before introduction"
+    ],
+    "hr3898-115": [
+      "action before introduction"
+    ],
+    "hr3971-115": [
+      "action before introduction"
+    ],
+    "hr3978-115": [
+      "action before introduction"
+    ],
+    "hr4-112": [
+      "procedural resolution tag"
+    ],
+    "hr4-118": [
+      "reserved number"
+    ],
+    "hr4154-111": [
+      "procedural resolution tag"
+    ],
+    "hr4164-113": [
+      "action before introduction"
+    ],
+    "hr4167-113": [
+      "action before introduction"
+    ],
+    "hr4168-114": [
+      "action before introduction"
+    ],
+    "hr4264-112": [
+      "action before introduction"
+    ],
+    "hr4267-115": [
+      "action before introduction"
+    ],
+    "hr4279-115": [
+      "action before introduction"
+    ],
+    "hr4302-115": [
+      "action before introduction"
+    ],
+    "hr4351-110": [
+      "procedural resolution tag"
+    ],
+    "hr4361-114": [
+      "procedural resolution tag"
+    ],
+    "hr4466-113": [
+      "action before introduction"
+    ],
+    "hr4471-112": [
+      "action before introduction"
+    ],
+    "hr4480-112": [
+      "action before introduction"
+    ],
+    "hr4498-114": [
+      "action before introduction"
+    ],
+    "hr4502-117": [
+      "procedural resolution tag"
+    ],
+    "hr4554-113": [
+      "action before introduction"
+    ],
+    "hr4564-113": [
+      "action before introduction"
+    ],
+    "hr4565-113": [
+      "action before introduction"
+    ],
+    "hr4568-113": [
+      "action before introduction"
+    ],
+    "hr4569-113": [
+      "action before introduction"
+    ],
+    "hr4570-113": [
+      "action before introduction"
+    ],
+    "hr4571-113": [
+      "action before introduction"
+    ],
+    "hr4618-116": [
+      "action before introduction"
+    ],
+    "hr4620-114": [
+      "action before introduction"
+    ],
+    "hr4650-116": [
+      "action before introduction"
+    ],
+    "hr4665-116": [
+      "action before introduction"
+    ],
+    "hr4671-116": [
+      "action before introduction"
+    ],
+    "hr4683-114": [
+      "action before introduction"
+    ],
+    "hr4697-113": [
+      "action before introduction"
+    ],
+    "hr4734-113": [
+      "action before introduction"
+    ],
+    "hr4745-113": [
+      "action before introduction"
+    ],
+    "hr476-110": [
+      "procedural resolution tag"
+    ],
+    "hr4791-115": [
+      "action before introduction"
+    ],
+    "hr4800-113": [
+      "action before introduction"
+    ],
+    "hr4804-113": [
+      "action before introduction"
+    ],
+    "hr4811-113": [
+      "action before introduction"
+    ],
+    "hr4821-118": [
+      "action before introduction"
+    ],
+    "hr4861-115": [
+      "action before introduction"
+    ],
+    "hr4890-109": [
+      "procedural resolution tag"
+    ],
+    "hr4995-116": [
+      "action before introduction"
+    ],
+    "hr4996-116": [
+      "action before introduction"
+    ],
+    "hr4997-116": [
+      "action before introduction"
+    ],
+    "hr5-117": [
+      "procedural resolution tag"
+    ],
+    "hr5-119": [
+      "reserved number"
+    ],
+    "hr5000-116": [
+      "action before introduction"
+    ],
+    "hr5019-111": [
+      "action before introduction"
+    ],
+    "hr5026-111": [
+      "action before introduction"
+    ],
+    "hr5035-116": [
+      "action before introduction"
+    ],
+    "hr5038-116": [
+      "procedural resolution tag"
+    ],
+    "hr5054-114": [
+      "action before introduction"
+    ],
+    "hr5121-108": [
+      "action before introduction"
+    ],
+    "hr5136-111": [
+      "procedural resolution tag"
+    ],
+    "hr5143-114": [
+      "action before introduction"
+    ],
+    "hr5148-113": [
+      "action before introduction"
+    ],
+    "hr5243-114": [
+      "procedural resolution tag"
+    ],
+    "hr5287-115": [
+      "action before introduction"
+    ],
+    "hr5293-114": [
+      "action before introduction"
+    ],
+    "hr5311-114": [
+      "action before introduction"
+    ],
+    "hr5323-115": [
+      "action before introduction"
+    ],
+    "hr5325-114": [
+      "action before introduction"
+    ],
+    "hr5349-110": [
+      "procedural resolution tag"
+    ],
+    "hr5351-110": [
+      "procedural resolution tag"
+    ],
+    "hr5424-114": [
+      "action before introduction"
+    ],
+    "hr5429-114": [
+      "action before introduction"
+    ],
+    "hr5485-114": [
+      "action before introduction"
+    ],
+    "hr5552-116": [
+      "action before introduction"
+    ],
+    "hr5618-111": [
+      "procedural resolution tag"
+    ],
+    "hr5638-109": [
+      "procedural resolution tag"
+    ],
+    "hr5711-114": [
+      "action before introduction"
+    ],
+    "hr5729-114": [
+      "action before introduction"
+    ],
+    "hr5749-110": [
+      "procedural resolution tag"
+    ],
+    "hr5793-115": [
+      "action before introduction"
+    ],
+    "hr5819-110": [
+      "action before introduction"
+    ],
+    "hr5882-112": [
+      "action before introduction"
+    ],
+    "hr5894-115": [
+      "action before introduction"
+    ],
+    "hr5912-114": [
+      "action before introduction"
+    ],
+    "hr5937-110": [
+      "procedural resolution tag"
+    ],
+    "hr5961-115": [
+      "action before introduction"
+    ],
+    "hr6-118": [
+      "reserved number"
+    ],
+    "hr6068-115": [
+      "action before introduction"
+    ],
+    "hr6072-115": [
+      "action before introduction"
+    ],
+    "hr6094-109": [
+      "procedural resolution tag"
+    ],
+    "hr6095-109": [
+      "procedural resolution tag"
+    ],
+    "hr6119-117": [
+      "procedural resolution tag"
+    ],
+    "hr6157-115": [
+      "action before introduction"
+    ],
+    "hr6185-118": [
+      "action before introduction"
+    ],
+    "hr6192-115": [
+      "action before introduction"
+    ],
+    "hr6192-118": [
+      "action before introduction"
+    ],
+    "hr6258-115": [
+      "action before introduction"
+    ],
+    "hr6385-115": [
+      "action before introduction"
+    ],
+    "hr6470-115": [
+      "action before introduction"
+    ],
+    "hr6544-118": [
+      "action before introduction"
+    ],
+    "hr6545-110": [
+      "procedural resolution tag"
+    ],
+    "hr6599-110": [
+      "procedural resolution tag"
+    ],
+    "hr679-111": [
+      "action before introduction"
+    ],
+    "hr7060-110": [
+      "procedural resolution tag"
+    ],
+    "hr729-116": [
+      "procedural resolution tag"
+    ],
+    "hr766-119": [
+      "law lacks dual passage",
+      "law metadata only"
+    ],
+    "hr7888-118": [
+      "procedural resolution tag"
+    ],
+    "hr8-118": [
+      "reserved number"
+    ],
+    "hr8-119": [
+      "reserved number"
+    ],
+    "hr8771-118": [
+      "action before introduction"
+    ],
+    "hr8772-118": [
+      "action before introduction"
+    ],
+    "hr9-117": [
+      "reserved number"
+    ],
+    "hr9-118": [
+      "reserved number"
+    ],
+    "hr9026-118": [
+      "action before introduction"
+    ],
+    "hr9027-118": [
+      "action before introduction"
+    ],
+    "hr910-112": [
+      "action before introduction"
+    ],
+    "hr9686-118": [
+      "action before introduction"
+    ],
+    "hr9711-118": [
+      "action before introduction"
+    ],
+    "hr9714-118": [
+      "action before introduction"
+    ],
+    "hr9716-118": [
+      "action before introduction"
+    ],
+    "hr9751-118": [
+      "action before introduction"
+    ],
+    "s10-109": [
+      "action before introduction"
+    ],
+    "s1005-108": [
+      "action before introduction"
+    ],
+    "s1025-108": [
+      "action before introduction"
+    ],
+    "s1042-109": [
+      "action before introduction"
+    ],
+    "s1043-109": [
+      "action before introduction"
+    ],
+    "s1044-109": [
+      "action before introduction"
+    ],
+    "s1045-109": [
+      "action before introduction"
+    ],
+    "s1047-108": [
+      "action before introduction"
+    ],
+    "s1048-108": [
+      "action before introduction"
+    ],
+    "s1049-108": [
+      "action before introduction"
+    ],
+    "s1050-108": [
+      "action before introduction"
+    ],
+    "s1053-109": [
+      "action before introduction"
+    ],
+    "s1059-106": [
+      "action before introduction"
+    ],
+    "s1160-108": [
+      "action before introduction"
+    ],
+    "s1197-113": [
+      "action before introduction"
+    ],
+    "s1230-109": [
+      "action before introduction"
+    ],
+    "s1244-113": [
+      "action before introduction"
+    ],
+    "s1245-113": [
+      "action before introduction"
+    ],
+    "s1253-112": [
+      "action before introduction"
+    ],
+    "s1283-113": [
+      "action before introduction"
+    ],
+    "s1284-113": [
+      "action before introduction"
+    ],
+    "s1294-111": [
+      "action before introduction"
+    ],
+    "s1298-111": [
+      "action before introduction"
+    ],
+    "s1356-108": [
+      "action before introduction"
+    ],
+    "s1356-114": [
+      "action before introduction"
+    ],
+    "s1357-108": [
+      "action before introduction"
+    ],
+    "s1371-113": [
+      "action before introduction"
+    ],
+    "s1372-107": [
+      "action before introduction"
+    ],
+    "s1372-113": [
+      "action before introduction"
+    ],
+    "s1376-114": [
+      "action before introduction"
+    ],
+    "s1382-108": [
+      "action before introduction"
+    ],
+    "s1383-108": [
+      "action before introduction"
+    ],
+    "s1390-111": [
+      "action before introduction"
+    ],
+    "s1391-108": [
+      "action before introduction"
+    ],
+    "s1402-106": [
+      "action before introduction"
+    ],
+    "s1406-111": [
+      "action before introduction"
+    ],
+    "s1407-111": [
+      "action before introduction"
+    ],
+    "s1424-108": [
+      "action before introduction"
+    ],
+    "s1426-108": [
+      "action before introduction"
+    ],
+    "s1427-108": [
+      "action before introduction"
+    ],
+    "s1429-113": [
+      "action before introduction"
+    ],
+    "s1432-111": [
+      "action before introduction"
+    ],
+    "s1434-111": [
+      "action before introduction"
+    ],
+    "s1436-111": [
+      "action before introduction"
+    ],
+    "s1446-109": [
+      "action before introduction"
+    ],
+    "s1538-110": [
+      "action before introduction"
+    ],
+    "s1547-110": [
+      "action before introduction"
+    ],
+    "s1557-115": [
+      "action before introduction"
+    ],
+    "s1558-114": [
+      "action before introduction"
+    ],
+    "s1566-109": [
+      "action before introduction"
+    ],
+    "s1567-109": [
+      "action before introduction"
+    ],
+    "s1572-112": [
+      "action before introduction"
+    ],
+    "s1573-112": [
+      "action before introduction"
+    ],
+    "s1583-108": [
+      "action before introduction"
+    ],
+    "s1584-108": [
+      "action before introduction"
+    ],
+    "s1585-108": [
+      "action before introduction"
+    ],
+    "s1589-108": [
+      "action before introduction"
+    ],
+    "s1596-112": [
+      "action before introduction"
+    ],
+    "s1599-112": [
+      "action before introduction"
+    ],
+    "s1601-112": [
+      "action before introduction"
+    ],
+    "s1609-115": [
+      "action before introduction"
+    ],
+    "s1610-110": [
+      "action before introduction"
+    ],
+    "s1611-110": [
+      "action before introduction"
+    ],
+    "s1612-110": [
+      "action before introduction"
+    ],
+    "s1645-110": [
+      "action before introduction"
+    ],
+    "s1645-114": [
+      "action before introduction"
+    ],
+    "s1648-115": [
+      "action before introduction"
+    ],
+    "s1655-115": [
+      "action before introduction"
+    ],
+    "s1662-115": [
+      "action before introduction"
+    ],
+    "s1680-108": [
+      "action before introduction"
+    ],
+    "s1686-110": [
+      "action before introduction"
+    ],
+    "s1695-114": [
+      "action before introduction"
+    ],
+    "s1696-110": [
+      "action before introduction"
+    ],
+    "s1710-110": [
+      "action before introduction"
+    ],
+    "s1725-114": [
+      "action before introduction"
+    ],
+    "s1745-110": [
+      "action before introduction"
+    ],
+    "s1751-110": [
+      "action before introduction"
+    ],
+    "s1771-115": [
+      "action before introduction"
+    ],
+    "s1777-109": [
+      "action before introduction"
+    ],
+    "s1789-110": [
+      "action before introduction"
+    ],
+    "s1790-116": [
+      "action before introduction"
+    ],
+    "s1800-114": [
+      "action before introduction"
+    ],
+    "s1859-110": [
+      "action before introduction"
+    ],
+    "s1871-109": [
+      "action before introduction"
+    ],
+    "s1910-114": [
+      "action before introduction"
+    ],
+    "s1931-117": [
+      "action before introduction"
+    ],
+    "s1932-109": [
+      "action before introduction"
+    ],
+    "s1953-109": [
+      "action before introduction"
+    ],
+    "s2020-109": [
+      "action before introduction"
+    ],
+    "s2029-109": [
+      "action before introduction"
+    ],
+    "s2032-109": [
+      "action before introduction"
+    ],
+    "s2068-115": [
+      "action before introduction"
+    ],
+    "s2226-118": [
+      "action before introduction"
+    ],
+    "s2256-119": [
+      "action before introduction"
+    ],
+    "s2257-119": [
+      "action before introduction"
+    ],
+    "s2296-119": [
+      "action before introduction"
+    ],
+    "s23-108": [
+      "procedural resolution tag"
+    ],
+    "s2323-112": [
+      "action before introduction"
+    ],
+    "s2338-110": [
+      "action before introduction"
+    ],
+    "s2349-109": [
+      "action before introduction"
+    ],
+    "s2354-119": [
+      "action before introduction"
+    ],
+    "s2375-112": [
+      "action before introduction"
+    ],
+    "s2389-113": [
+      "action before introduction"
+    ],
+    "s2400-108": [
+      "action before introduction"
+    ],
+    "s2401-108": [
+      "action before introduction"
+    ],
+    "s2402-108": [
+      "action before introduction"
+    ],
+    "s2403-108": [
+      "action before introduction"
+    ],
+    "s2410-113": [
+      "action before introduction"
+    ],
+    "s2431-119": [
+      "action before introduction"
+    ],
+    "s2437-113": [
+      "action before introduction"
+    ],
+    "s2438-113": [
+      "action before introduction"
+    ],
+    "s2453-108": [
+      "action before introduction"
+    ],
+    "s2465-112": [
+      "action before introduction"
+    ],
+    "s2465-119": [
+      "action before introduction"
+    ],
+    "s2470-116": [
+      "action before introduction"
+    ],
+    "s2499-113": [
+      "action before introduction"
+    ],
+    "s2520-116": [
+      "action before introduction"
+    ],
+    "s2524-116": [
+      "action before introduction"
+    ],
+    "s2534-113": [
+      "action before introduction"
+    ],
+    "s2537-108": [
+      "action before introduction"
+    ],
+    "s2559-108": [
+      "action before introduction"
+    ],
+    "s2581-116": [
+      "action before introduction"
+    ],
+    "s2582-116": [
+      "action before introduction"
+    ],
+    "s2583-116": [
+      "action before introduction"
+    ],
+    "s2584-116": [
+      "action before introduction"
+    ],
+    "s2604-117": [
+      "action before introduction"
+    ],
+    "s2605-117": [
+      "action before introduction"
+    ],
+    "s2605-118": [
+      "action before introduction"
+    ],
+    "s2663-115": [
+      "action before introduction"
+    ],
+    "s2666-108": [
+      "action before introduction"
+    ],
+    "s2674-108": [
+      "action before introduction"
+    ],
+    "s2766-109": [
+      "action before introduction"
+    ],
+    "s2767-109": [
+      "action before introduction"
+    ],
+    "s2768-109": [
+      "action before introduction"
+    ],
+    "s2769-109": [
+      "action before introduction"
+    ],
+    "s2803-108": [
+      "action before introduction"
+    ],
+    "s2804-108": [
+      "action before introduction"
+    ],
+    "s2806-108": [
+      "action before introduction"
+    ],
+    "s2809-108": [
+      "action before introduction"
+    ],
+    "s2810-108": [
+      "action before introduction"
+    ],
+    "s2812-108": [
+      "action before introduction"
+    ],
+    "s2825-108": [
+      "action before introduction"
+    ],
+    "s2826-108": [
+      "action before introduction"
+    ],
+    "s2840-108": [
+      "action before introduction"
+    ],
+    "s2856-109": [
+      "action before introduction"
+    ],
+    "s2943-106": [
+      "action before introduction"
+    ],
+    "s2943-114": [
+      "action before introduction"
+    ],
+    "s2955-114": [
+      "action before introduction"
+    ],
+    "s2956-114": [
+      "action before introduction"
+    ],
+    "s2975-115": [
+      "action before introduction"
+    ],
+    "s2976-115": [
+      "action before introduction"
+    ],
+    "s2987-115": [
+      "action before introduction"
+    ],
+    "s3000-114": [
+      "action before introduction"
+    ],
+    "s3001-110": [
+      "action before introduction"
+    ],
+    "s3023-115": [
+      "action before introduction"
+    ],
+    "s3024-115": [
+      "action before introduction"
+    ],
+    "s3044-119": [
+      "action before introduction"
+    ],
+    "s3067-114": [
+      "action before introduction"
+    ],
+    "s3071-115": [
+      "action before introduction"
+    ],
+    "s3107-115": [
+      "action before introduction"
+    ],
+    "s3108-115": [
+      "action before introduction"
+    ],
+    "s3117-114": [
+      "action before introduction"
+    ],
+    "s3158-115": [
+      "action before introduction"
+    ],
+    "s3159-115": [
+      "action before introduction"
+    ],
+    "s3181-110": [
+      "action before introduction"
+    ],
+    "s3182-110": [
+      "action before introduction"
+    ],
+    "s3215-112": [
+      "action before introduction"
+    ],
+    "s3216-112": [
+      "action before introduction"
+    ],
+    "s3230-110": [
+      "action before introduction"
+    ],
+    "s3241-112": [
+      "action before introduction"
+    ],
+    "s3258-110": [
+      "action before introduction"
+    ],
+    "s3260-110": [
+      "action before introduction"
+    ],
+    "s3261-110": [
+      "action before introduction"
+    ],
+    "s3288-110": [
+      "action before introduction"
+    ],
+    "s3289-110": [
+      "action before introduction"
+    ],
+    "s3290-119": [
+      "action before introduction"
+    ],
+    "s3295-112": [
+      "action before introduction"
+    ],
+    "s3301-110": [
+      "action before introduction"
+    ],
+    "s3301-112": [
+      "action before introduction"
+    ],
+    "s3454-111": [
+      "action before introduction"
+    ],
+    "s349-110": [
+      "action before introduction"
+    ],
+    "s350-111": [
+      "action before introduction"
+    ],
+    "s351-108": [
+      "action before introduction"
+    ],
+    "s3549-109": [
+      "action before introduction"
+    ],
+    "s3550-110": [
+      "action before introduction"
+    ],
+    "s3551-110": [
+      "action before introduction"
+    ],
+    "s3564-110": [
+      "action before introduction"
+    ],
+    "s3565-110": [
+      "action before introduction"
+    ],
+    "s3589-109": [
+      "action before introduction"
+    ],
+    "s3606-111": [
+      "action before introduction"
+    ],
+    "s3607-111": [
+      "action before introduction"
+    ],
+    "s3615-111": [
+      "action before introduction"
+    ],
+    "s3617-110": [
+      "action before introduction"
+    ],
+    "s3635-111": [
+      "action before introduction"
+    ],
+    "s3636-111": [
+      "action before introduction"
+    ],
+    "s3639-110": [
+      "action before introduction"
+    ],
+    "s3641-110": [
+      "procedural resolution tag"
+    ],
+    "s3644-111": [
+      "action before introduction"
+    ],
+    "s3660-109": [
+      "action before introduction"
+    ],
+    "s3676-111": [
+      "action before introduction"
+    ],
+    "s3677-111": [
+      "action before introduction"
+    ],
+    "s3708-109": [
+      "action before introduction"
+    ],
+    "s3709-109": [
+      "action before introduction"
+    ],
+    "s372-110": [
+      "action before introduction"
+    ],
+    "s3778-109": [
+      "action before introduction"
+    ],
+    "s3799-111": [
+      "action before introduction"
+    ],
+    "s3800-111": [
+      "action before introduction"
+    ],
+    "s3850-109": [
+      "action before introduction"
+    ],
+    "s3852-109": [
+      "action before introduction"
+    ],
+    "s3938-109": [
+      "action before introduction"
+    ],
+    "s4638-118": [
+      "action before introduction"
+    ],
+    "s4678-118": [
+      "action before introduction"
+    ],
+    "s4690-118": [
+      "action before introduction"
+    ],
+    "s476-108": [
+      "action before introduction"
+    ],
+    "s4795-118": [
+      "action before introduction"
+    ],
+    "s4797-118": [
+      "action before introduction"
+    ],
+    "s4802-118": [
+      "action before introduction"
+    ],
+    "s4875-118": [
+      "action before introduction"
+    ],
+    "s4897-116": [
+      "action before introduction"
+    ],
+    "s600-109": [
+      "action before introduction"
+    ],
+    "s667-109": [
+      "action before introduction"
+    ],
+    "s671-108": [
+      "action before introduction"
+    ],
+    "s880-108": [
+      "action before introduction"
+    ],
+    "s900-106": [
+      "action before introduction"
+    ],
+    "s907-109": [
+      "action before introduction"
+    ],
+    "s925-108": [
+      "action before introduction"
+    ]
+  },
+  "review_correction": {
+    "actual_vehicle": "s766-119",
+    "id": "hr766-119",
+    "law_sha256": "3e159c684aed940cecf56a82c462416aff8dbc6ccec5c53826f7b7e218135833",
+    "note": "Removed duplicate law assertion from 119 inventory only. Original summary kept locally.",
+    "original": "e3268bfd385c08c2aafd340042766dcf603d8da0542959b19d7174c1198f10c4"
+  },
+  "scanned_official": 144388,
+  "scanned_supplement": 269,
+  "selected_unique": 7278,
+  "supplement": "e969b06c19b7596e885f66a430bd565cf4f9c8a1c3c48be79e356aa5fc0aa265",
+  "version": "stage-trends-20261218-v2"
+}

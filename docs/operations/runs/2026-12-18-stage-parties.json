@@ -1,0 +1,82 @@
+{
+  "115": {
+    "House": {
+      "D": 194,
+      "R": 241,
+      "other": 0,
+      "vacant": 0,
+      "majority": "R"
+    },
+    "Senate": {
+      "D": 46,
+      "R": 52,
+      "other": 2,
+      "vacant": 0,
+      "majority": "R"
+    }
+  },
+  "116": {
+    "House": {
+      "D": 235,
+      "R": 199,
+      "other": 0,
+      "vacant": 1,
+      "majority": "D"
+    },
+    "Senate": {
+      "D": 45,
+      "R": 53,
+      "other": 2,
+      "vacant": 0,
+      "majority": "R"
+    }
+  },
+  "117": {
+    "House": {
+      "D": 222,
+      "R": 212,
+      "other": 0,
+      "vacant": 1,
+      "majority": "D"
+    },
+    "Senate": {
+      "D": 48,
+      "R": 50,
+      "other": 2,
+      "vacant": 0,
+      "majority": "D"
+    }
+  },
+  "118": {
+    "House": {
+      "D": 213,
+      "R": 222,
+      "other": 0,
+      "vacant": 0,
+      "majority": "R"
+    },
+    "Senate": {
+      "D": 48,
+      "R": 49,
+      "other": 3,
+      "vacant": 0,
+      "majority": "D"
+    }
+  },
+  "119": {
+    "House": {
+      "D": 215,
+      "R": 220,
+      "other": 0,
+      "vacant": 0,
+      "majority": "R"
+    },
+    "Senate": {
+      "D": 45,
+      "R": 53,
+      "other": 2,
+      "vacant": 0,
+      "majority": "R"
+    }
+  }
+}

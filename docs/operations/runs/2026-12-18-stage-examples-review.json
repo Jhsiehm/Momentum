@@ -1,0 +1,778 @@
+[
+  {
+    "additional_concurrence": [],
+    "congress": 117,
+    "counts": {
+      "at risk": 8661,
+      "bills": 9709,
+      "date boundary": 5,
+      "early passage": 93,
+      "events": 235,
+      "incomplete window": 939,
+      "no cosponsor items": 1633,
+      "reserved number": 11
+    },
+    "kind": "hr",
+    "mismatches": [],
+    "rule_differences": [
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Pappas asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 1744, a bill originally introduced by Representative Hastings, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr1744-117",
+        "issue": "floor only",
+        "old": "2021-07-26"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Cole asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 2271, a bill originally introduced by Representative Young, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr2271-117",
+        "issue": "floor only",
+        "old": "2022-05-17"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORHIP - Mr. Beyer asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 2974, a bill originally introduced by Representative Delgado, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr2974-117",
+        "issue": "floor only",
+        "old": "2022-06-13"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Stauber asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 3231, a bill originally introduced by Representative Young, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr3231-117",
+        "issue": "floor only",
+        "old": "2022-07-20"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Murphy (NC) asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 3921, a bill originally introduced by Representative Walorski, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr3921-117",
+        "issue": "floor only",
+        "old": "2022-11-15"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Nadler asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 4130, a bill originally introduced by Representative Deutch, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr4130-117",
+        "issue": "floor only",
+        "old": "2022-11-16"
+      },
+      {
+        "corrected": "2021-09-21",
+        "evidence": "SUPPLEMENTAL FILING AUTHORITY - Without objection, the Committee on Armed Services is authorized to file a supplemental report on the bill H.R. 4350.",
+        "id": "hr4350-117",
+        "issue": "floor date",
+        "old": "2021-09-17"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Calvert asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 4394, a bill originally introduced by Representative Nunes, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr4394-117",
+        "issue": "floor only",
+        "old": "2022-01-13"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Schweikert asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 4720, a bill originally introduced by Representative Reed, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr4720-117",
+        "issue": "floor only",
+        "old": "2022-07-28"
+      },
+      {
+        "corrected": null,
+        "evidence": "Mr. Hoyer asked unanimous consent that the Committee on Energy and Commerce be discharged from further consideration of H.R. 4791 and offered an amendment to the bill. Objection heard. (text: CR H4302)",
+        "id": "hr4791-117",
+        "issue": "floor only",
+        "old": "2021-07-30"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Ms. Bonamici asked unanimous consent that she may hereafter be considered to be the first sponsor of H.R. 5296, as bill originally introduced by Representative Crist of Florida, for the purposes of adding cosponsors and requesting re-printings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr5296-117",
+        "issue": "floor only",
+        "old": "2022-12-01"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Carter (GA) asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 5996, a bill originally introduced by Representative Fortenberry, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr5996-117",
+        "issue": "floor only",
+        "old": "2022-05-10"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Hern asked unanimous consent that he may hereafter be considered to be the first sponsor of H.R. 7229, as bill originally introduced by Representative Walorski of Indiana, for the purposes of adding cosponsors and requesting re-printings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr7229-117",
+        "issue": "floor only",
+        "old": "2022-11-14"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Walberg asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 7353 a bill originally introduced by Representative Walorski, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr7353-117",
+        "issue": "floor only",
+        "old": "2022-09-20"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORHIP - Mr. Larsen (WA) asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 783, a bill originally introduced by Representative Young, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr783-117",
+        "issue": "floor only",
+        "old": "2022-07-29"
+      },
+      {
+        "corrected": "2022-07-13",
+        "evidence": "Without objection, the Committee on Armed Services was authorized to file a supplemental report on the bill, H.R. 7900.",
+        "id": "hr7900-117",
+        "issue": "floor date",
+        "old": "2022-07-07"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Smith (NE) asked unanimous consent that he may hereafter be con sidered as the first sponsor of H.R. 8137, a bill originally introduced by Represenative Walorski, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr8137-117",
+        "issue": "floor only",
+        "old": "2022-09-28"
+      },
+      {
+        "corrected": null,
+        "evidence": "UNANIMOUS CONSENT REQUEST - Mr. DeSaulnier asked unanimous consent that the ordering of the yeas and nays on the motion that the House suspend the rules and pass the bill H.R. 978 be vacated, to the end that the motion be considered as withdrawn. Agreed to without objection.",
+        "id": "hr978-117",
+        "issue": "floor only",
+        "old": "2021-09-29"
+      }
+    ]
+  },
+  {
+    "additional_concurrence": [],
+    "congress": 117,
+    "counts": {
+      "at risk": 4740,
+      "bills": 5357,
+      "date boundary": 5,
+      "early passage": 34,
+      "events": 50,
+      "incomplete window": 578,
+      "no cosponsor items": 765
+    },
+    "kind": "s",
+    "mismatches": [],
+    "rule_differences": [
+      {
+        "corrected": "2021-05-27",
+        "event": false,
+        "id": "s1931-117",
+        "issue": "committee in window",
+        "old": "2021-05-26"
+      },
+      {
+        "corrected": "2021-08-04",
+        "event": false,
+        "id": "s2604-117",
+        "issue": "committee in window",
+        "old": "2021-06-16"
+      },
+      {
+        "corrected": "2021-08-04",
+        "event": false,
+        "id": "s2605-117",
+        "issue": "committee in window",
+        "old": "2021-06-09"
+      }
+    ]
+  },
+  {
+    "additional_concurrence": [],
+    "congress": 118,
+    "counts": {
+      "at risk": 9366,
+      "bills": 10564,
+      "date boundary": 5,
+      "early passage": 75,
+      "events": 111,
+      "incomplete window": 1109,
+      "no cosponsor items": 1652,
+      "reserved number": 9
+    },
+    "kind": "hr",
+    "mismatches": [],
+    "rule_differences": [
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Pappas asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 1118, a bill originally introduced by Representative Cicilline, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr1118-118",
+        "issue": "floor only",
+        "old": "2023-07-11"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mrs. McIver asked unanimous consent that she may hereafter be considered as the first sponsor of H.R. 1361, a bill originally introduced by Representative Payne, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr1361-118",
+        "issue": "floor only",
+        "old": "2024-12-16"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. LaHood asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 1402, a bill originally introduced by Representative Higgins (NY), for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr1402-118",
+        "issue": "floor only",
+        "old": "2024-05-23"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mrs. Sykes asked unanimous consent that she may hereafter be considered as the first sponsor of H.R. 1633, a bill originally introduced by Representative Johnson (OH), for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr1633-118",
+        "issue": "floor only",
+        "old": "2024-01-29"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Joyce (PA) asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 1634, a bill originally introduced by Representative Johnson (OH), for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr1634-118",
+        "issue": "floor only",
+        "old": "2024-02-28"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Gimenez asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 1719, a bill originally introduced by Representative Pascrell, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr1719-118",
+        "issue": "floor only",
+        "old": "2024-09-25"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mrs. McIver asked unanimous consent that she may hereafter be considered as the first sponsor of H.R. 1765, a bill originally introduced by Representative Payne, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr1765-118",
+        "issue": "floor only",
+        "old": "2024-12-16"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Steil asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 1803, a bill originally introduced by Representative Gallagher, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr1803-118",
+        "issue": "floor only",
+        "old": "2024-04-29"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Magaziner asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 2752, a bill originally introduced by Representative Cicilline, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr2752-118",
+        "issue": "floor only",
+        "old": "2023-07-25"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Fong asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 2989, a bill originally introduced by Representative McCarthy, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr2989-118",
+        "issue": "floor only",
+        "old": "2024-07-24"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. McGarvey asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 3498, a bill originally introduced by Representative Higgins (NY), for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr3498-118",
+        "issue": "floor only",
+        "old": "2024-05-23"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Burlison asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 374, a bill originally introduced by Representative Gaetz, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr374-118",
+        "issue": "floor only",
+        "old": "2024-12-05"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Lopez asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 3954, a bill originally introduced by Representative Buck, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr3954-118",
+        "issue": "floor only",
+        "old": "2024-07-24"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Pfluger asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 4006, a bill originally introduced by Representative Johnson (OH), for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr4006-118",
+        "issue": "floor only",
+        "old": "2024-04-09"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Joyce (OH) asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 4105, a bill originally introduced by Representative Buck, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr4105-118",
+        "issue": "floor only",
+        "old": "2024-05-23"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Rose asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 4128, a bill originally introduced by Representative Payne, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr4128-118",
+        "issue": "floor only",
+        "old": "2024-05-07"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Biggs asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 4205, a bill originally introduced by Representative Santos, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr4205-118",
+        "issue": "floor only",
+        "old": "2024-06-12"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Ms. Caraveo asked unanimous consent that she may hereafter be considered as the first sponsor of H.R. 4213, a bill originally introduced by Representative Buck, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr4213-118",
+        "issue": "floor only",
+        "old": "2024-06-14"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Jackson (IL) asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 4261, a bill originally introduced by Representative Payne, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr4261-118",
+        "issue": "floor only",
+        "old": "2024-12-03"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Weber (TX) asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 4506, a bill originally introduced by Representative Johnson (OH), for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr4506-118",
+        "issue": "floor only",
+        "old": "2024-03-05"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Cline asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 4545, a bill originally introduced by Representative Gallagher, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr4545-118",
+        "issue": "floor only",
+        "old": "2024-12-10"
+      },
+      {
+        "corrected": "2023-07-24",
+        "event": true,
+        "id": "hr4821-118",
+        "issue": "committee in window",
+        "old": "2023-03-22"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSPORSHIP - Mr. Strong asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 4864, a bill originally introduced by Representative Gaetz, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr4864-118",
+        "issue": "floor only",
+        "old": "2024-12-18"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Davis (IL) asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 5408, a bill originally introduced by Representative Higgins (NY), for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr5408-118",
+        "issue": "floor only",
+        "old": "2024-02-05"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Fong asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 5617, a bill originally introduced by Representative McCarthy, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr5617-118",
+        "issue": "floor only",
+        "old": "2024-07-24"
+      },
+      {
+        "corrected": "2023-12-05",
+        "event": true,
+        "id": "hr6544-118",
+        "issue": "committee in window",
+        "old": "2023-07-18"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mrs. McBath asked unanimous consent that she may hereafter be considered as the first sponsor of H.R. 698, a bill originally introduced by Representative Cicilline, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr698-118",
+        "issue": "floor only",
+        "old": "2023-06-05"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Lieu asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 7840, a bill originally introduced by Representative Jackson Lee, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr7840-118",
+        "issue": "floor only",
+        "old": "2024-12-12"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Ms. Blunt Rochester asked unanimous consent that she may hereafter be considered as the first sponsor of H.R. 793, a bill originally introduced by Representative Johnson (OH), for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr793-118",
+        "issue": "floor only",
+        "old": "2024-02-06"
+      },
+      {
+        "corrected": "2024-11-12",
+        "evidence": "UNANIMOUS CONSENT REQUEST - The Chair recongized Mr. Good (VA) for a unanimous consent request. Mr. Good (VA) asked unanimous consent that H.R. 82 be laid on the table. Without objection the unanimous consent request was agreed to.",
+        "id": "hr82-118",
+        "issue": "floor date",
+        "old": "2024-11-05"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Ms. Bonamici asked unanimous consent that she may hereafter be considered as the first sponsor of H.R. 822, a bill originally introduced by Representative Stewart, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr822-118",
+        "issue": "floor only",
+        "old": "2023-11-09"
+      },
+      {
+        "corrected": "2024-06-17",
+        "event": false,
+        "id": "hr8772-118",
+        "issue": "committee in window",
+        "old": "2024-05-08"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Joyce (OH) asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 895, a bill originally introduced by Representative Buck, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr895-118",
+        "issue": "floor only",
+        "old": "2024-05-23"
+      },
+      {
+        "corrected": "2024-07-11",
+        "event": false,
+        "id": "hr9026-118",
+        "issue": "committee in window",
+        "old": "2024-04-17"
+      },
+      {
+        "corrected": "2024-07-12",
+        "event": false,
+        "id": "hr9027-118",
+        "issue": "committee in window",
+        "old": "2024-04-16"
+      }
+    ]
+  },
+  {
+    "additional_concurrence": [],
+    "congress": 118,
+    "counts": {
+      "at risk": 4964,
+      "bills": 5649,
+      "date boundary": 2,
+      "early passage": 23,
+      "events": 39,
+      "incomplete window": 660,
+      "no cosponsor items": 831
+    },
+    "kind": "s",
+    "mismatches": [],
+    "rule_differences": [
+      {
+        "corrected": "2023-07-27",
+        "event": false,
+        "id": "s2605-118",
+        "issue": "committee in window",
+        "old": "2023-03-22"
+      },
+      {
+        "corrected": "2024-07-08",
+        "event": false,
+        "id": "s4638-118",
+        "issue": "committee in window",
+        "old": "2024-02-29"
+      },
+      {
+        "corrected": "2024-07-11",
+        "event": false,
+        "id": "s4678-118",
+        "issue": "committee in window",
+        "old": "2024-05-08"
+      },
+      {
+        "corrected": "2024-07-11",
+        "event": false,
+        "id": "s4690-118",
+        "issue": "committee in window",
+        "old": "2024-04-16"
+      },
+      {
+        "corrected": "2024-07-25",
+        "event": false,
+        "id": "s4795-118",
+        "issue": "committee in window",
+        "old": "2024-04-17"
+      },
+      {
+        "corrected": "2024-07-25",
+        "event": false,
+        "id": "s4797-118",
+        "issue": "committee in window",
+        "old": "2024-04-09"
+      },
+      {
+        "corrected": "2024-07-25",
+        "event": false,
+        "id": "s4802-118",
+        "issue": "committee in window",
+        "old": "2024-04-10"
+      }
+    ]
+  },
+  {
+    "additional_concurrence": [],
+    "congress": 119,
+    "counts": {
+      "bills": 11572
+    },
+    "kind": "hr",
+    "mismatches": [],
+    "rule_differences": [
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mrs. Biggs (SC) asked unanimous consent that she may hereafter be considered as the first sponsor of H.R. 1000, a bill originally introduced by Representative Green (TN), for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr1000-119",
+        "issue": "floor only",
+        "old": "2025-09-08"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Magaziner asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 1034, a bill originally introduced by Representative Turner (TX), for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr1034-119",
+        "issue": "floor only",
+        "old": "2025-11-20"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Jackson (IL) asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 1114, a bill originally introduced by Representative Cherfilus-McCormick, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr1114-119",
+        "issue": "floor only",
+        "old": "2026-09-02"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Gallagher asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 1420, a bill originally introduced by Representative LaMalfa, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr1420-119",
+        "issue": "floor only",
+        "old": "2026-07-16"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Ms. Dexter asked unanimous consent that she may hereafter be considered as the first sponsor of H.R. 1510, a bill originally introduced by Representative Turner (TX), for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr1510-119",
+        "issue": "floor only",
+        "old": "2025-09-08"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Ms. Randall asked unanimous consent that she may hereafter be considered as the first sponsor of H.R. 1522, a bill originally introduced by Representative Connolly, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr1522-119",
+        "issue": "floor only",
+        "old": "2025-07-22"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Min asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 1558, a bill originally introduced by Representative Connolly, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr1558-119",
+        "issue": "floor only",
+        "old": "2025-09-15"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Walkinshaw asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 1559, a bill originally introduced by Representative Connolly, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr1559-119",
+        "issue": "floor only",
+        "old": "2025-11-20"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Walkinshaw asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 1560, a bill originally introduced by Representative Connolly, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr1560-119",
+        "issue": "floor only",
+        "old": "2025-11-20"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Walkinshaw asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 1600, a bill originally introduced by Representative Connolly, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr1600-119",
+        "issue": "floor only",
+        "old": "2026-01-08"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Walkinshaw asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 1601, a bill originally introduced by Representative Connolly, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr1601-119",
+        "issue": "floor only",
+        "old": "2026-01-08"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Walkinshaw asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 1670, a bill originally introduced by Representative Connolly, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr1670-119",
+        "issue": "floor only",
+        "old": "2025-09-16"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Ms. Houlahan asked unanimous consent that she may hereafter be considered as the first sponsor of H.R. 1742, a bill originally introduced by Representative Sherrill, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr1742-119",
+        "issue": "floor only",
+        "old": "2026-02-11"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Murphy asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 1849, a bill originally introduced by Representative LaMalfa, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr1849-119",
+        "issue": "floor only",
+        "old": "2026-02-04"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Walkinshaw asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 2180, a bill originally introduced by Representative Connolly, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr2180-119",
+        "issue": "floor only",
+        "old": "2025-11-20"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Bell asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 2181, a bill originally introduced by Representative Connolly, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr2181-119",
+        "issue": "floor only",
+        "old": "2025-09-08"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Pfluger asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 2323, a bill originally introduced by Representative Gonzales (TX), for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr2323-119",
+        "issue": "floor only",
+        "old": "2026-06-23"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. LaHood asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 2424, a bill originally introduced by Representative LaMalfa, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr2424-119",
+        "issue": "floor only",
+        "old": "2026-04-30"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Murphy asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 2433, a bill originally introduced by Representative Green (TN), for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr2433-119",
+        "issue": "floor only",
+        "old": "2026-02-04"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Hurd (CO) asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 3300, a bill originally introduced by Representative LaMalfa, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr3300-119",
+        "issue": "floor only",
+        "old": "2026-06-29"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Walkinshaw asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 3317, a bill originally introduced by Representative Connolly, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr3317-119",
+        "issue": "floor only",
+        "old": "2026-04-27"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Ms. Houlahan asked unanimous consent that she may hereafter be considered as the first sponsor of H.R. 3370, a bill originally introduced by Representative Sherrill, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr3370-119",
+        "issue": "floor only",
+        "old": "2026-02-11"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Alford asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 4327, a bill originally introduced by Representative Greene (GA), for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr4327-119",
+        "issue": "floor only",
+        "old": "2026-01-21"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Jackson (IL) asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 4586, a bill originally introduced by Representative Cherfilus-McCormick for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr4586-119",
+        "issue": "floor only",
+        "old": "2026-09-02"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Walkinshaw asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 491, a bill originally introduced by Representative Connolly, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr491-119",
+        "issue": "floor only",
+        "old": "2025-09-16"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Walkinshaw asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 492, a bill originally introduced by Representative Connolly, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr492-119",
+        "issue": "floor only",
+        "old": "2025-09-16"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Walkinshaw asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 493, a bill originally introduced by Representative Connolly, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr493-119",
+        "issue": "floor only",
+        "old": "2025-09-16"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Gallagher asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 4970, a bill originally introduced by Representative LaMalfa, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr4970-119",
+        "issue": "floor only",
+        "old": "2026-07-16"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORHSIP - Mr. Magaziner asked unanimous consent that he may be hereafter be considered as the first sponsor of H.R. 537, a bill originally introduced by Representative Sherrill, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr537-119",
+        "issue": "floor only",
+        "old": "2026-03-05"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Ms. Ocasio-Cortez asked unanimous consent that she may hereafter be considered as the first sponsor of H.R. 5658, a bill originally introduced by Representative Sherrill, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr5658-119",
+        "issue": "floor only",
+        "old": "2026-02-04"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Walkinshaw asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 670, a bill originally introduced by Representative Connolly, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr670-119",
+        "issue": "floor only",
+        "old": "2026-01-08"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Ms. Tenney asked unanimous consent that she may hereafter be considered as the first sponsor of H.R. 7380, a bill originally introduced by Representative Swalwell of California, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr7380-119",
+        "issue": "floor only",
+        "old": "2026-04-20"
+      },
+      {
+        "corrected": null,
+        "evidence": "ASSUMING FIRST SPONSORSHIP - Mr. Walkinshaw asked unanimous consent that he may hereafter be considered as the first sponsor of H.R. 759, a bill originally introduced by Representative Connolly, for the purpose of adding cosponsors and requesting reprintings pursuant to clause 7 of rule XII. Agreed to without objection.",
+        "id": "hr759-119",
+        "issue": "floor only",
+        "old": "2025-11-20"
+      }
+    ]
+  },
+  {
+    "additional_concurrence": [
+      {
+        "concurrence": "2026-12-17",
+        "id": "s1353-119"
+      },
+      {
+        "concurrence": "2026-03-17",
+        "id": "s1383-119"
+      },
+      {
+        "concurrence": "2026-12-17",
+        "id": "s4668-119"
+      }
+    ],
+    "congress": 119,
+    "counts": {
+      "bills": 6056
+    },
+    "kind": "s",
+    "mismatches": [],
+    "rule_differences": []
+  }
+]

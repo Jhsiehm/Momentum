@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-18 — Bill advancement and congressional member histories
+
+- Added [30 examples, stage cohorts and a passage performance audit](docs/operations/runs/2026-12-18-stage-trends.md). The historical comparison covers 53,182 eligible introductions and separates passage, additional chamber action and enactment.
+- Added reproducible case tables and spreadsheet builders, committee and topic breakdowns, a review of 696 second-chamber stalls and a local lookup for bill sponsors, cosponsors and individual House and Senate roll calls.
+- Compared previous-Congress sponsor and voting histories among similar bills. Prior sponsor passage showed a more consistent association than party agreement. No passage model was fitted or validated, and prospective gates remain unchanged.
+
 ## 2026-11-12 — Forecasting-first passage study and independently checked source ledger
 
 - Added a comprehensive execution plan and separate day-30 / next-90-day passage protocol, with a strong stage/chamber/time-remaining reference and matched probability, calibration and prioritization diagnostics.

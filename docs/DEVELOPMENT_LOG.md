@@ -2,6 +2,14 @@
 
 Record each meaningful work batch with its date, changes, validation, and remaining work. Detailed research receipts remain in `docs/operations/`.
 
+## 2026-12-18 — Passage audit, stage cohorts and member histories
+
+- [Execution receipt and reproduction](operations/runs/2026-12-18-stage-trends.md) and [performance audit](operations/runs/2026-12-18-passage-performance-audit.md) separate the unscored Passage90 study from the 2,053-case exposed day-180 enactment replay. No new real fitting, score, timestamp, certification, prospective launch or model promotion. Evidence and evaluation gates remain unchanged.
+- Built 16 overlapping lists of 1,000 H.R. or S. bills, covering 7,278 IDs, plus 30 documented examples. Added all 56,626 historical case dispositions, 53,182 eligible origin-passage opportunities, matched chair comparisons, time, policy and chamber control breakdowns, and a 696-case second-chamber review. Retained corrected and preliminary source results separately.
+- Added service histories for 1,573 House and Senate members, 96,129 sponsor and cosponsor episodes for 7,284 bills, and 8,484,910 Voteview positions. Linked official rolls and separated the December 18 supplement. Agent replays reconciled all retained member positions and prior assignments and all 120 numeric cells of the supplementary match. The matched prior passage gap was +2.84 points and the less stable party agreement gap was +0.39.
+- Created three local workbooks, two expanded data archives and a bill/member lookup. Inspected sample renders on all 29 sheets and verified styling, native relationships, saved formulas, filters and worksheet order. Retained only derived summaries, reproducible code and hashes in Git. Full run with `.venv/bin/python -m unittest discover -s tests -q` ran 1,006 tests and passed with one pre-existing missing retained bill-context pilot skip. All 28 new focused tests passed in normal and optimized Python. Synthetic test fits are separate from the research.
+- Outstanding constraints include retrospective source edits, missing topics, pre-108 gaps, unavailable Senate roll 328 member detail, nonrandom recorded votes and no human-certified prospective outcomes. The [case guide](operations/runs/2026-12-18-stage-cases/README.md) links every analysis table. All observed differences require future time-correct validation.
+
 ## 2026-11-12 — Forecasting-first implementation, bounded live source pilot and independent audits
 
 - Wrote [the comprehensive ordered plan](research/FORECASTING_FIRST_PLAN_V1.md) and [separate passage90 protocol](research/PASSAGE90_PROTOCOL_V1.md), explicitly applying prior selection, provenance, label, baseline and exposure lessons. Preserved original study targets and scientific gates. Proposed future cohort: Congress 120 introductions January 3–June 30, 2027; fixed November 15 analysis, contingent on prelaunch readiness.
