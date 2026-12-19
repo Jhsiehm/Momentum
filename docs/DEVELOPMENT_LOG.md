@@ -2,6 +2,11 @@
 
 Record each meaningful work batch with its date, changes, validation, and remaining work. Detailed research receipts remain in `docs/operations/`.
 
+## 2026-12-19 — Registered hierarchical stage comparison
+
+- Sealed the [plan](research/STAGE_HIERARCHY_20261219.md), [registration](operations/runs/2026-12-19-stage-hierarchy/registration.json), input hashes, three fixed alternatives, comparator, grouping rules and separate Docker mounts before fitting. Retained all 35,279 original training windows and 76,379 historical test windows. The new split has 20,615 windows on 6,402 bills. Five older train/test family bridges appear only with the extended graph. All earlier components are excluded from the new cohort.
+- Verified the source extraction and all 74,254 metadata identities. All 33 focused synthetic tests passed in ordinary and optimized offline Docker, including the independent checker, eligibility, text-channel isolation, dense score equations and multiple simultaneous offsets. Early synthetic checks led to a heritage-name exclusion, handling of overlapping emergency supplemental language and a corrected empty-cohort test fixture. No real fit or predictive score in this batch. Real forward replay, text audit, UI and detailed receipts follow separately.
+
 ## 2026-12-19 — Policy, type, industry and topic comparisons
 
 - The first full run timed out in the existing HTTP collection/session roundtrip. The test passed alone with no timeout change. The full rerun after other heavy jobs finished ran 1,049 tests with no failures and one pre-existing skip for missing local pilot evidence. The receipt lists the exact single-thread numerical environment, focused tests, commands and all retained issues.
