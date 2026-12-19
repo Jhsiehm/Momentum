@@ -1,0 +1,269 @@
+{
+  "code": {
+    "stage_backtest_data.py": "f6f997358103abd7a4abc14d983622d1b3a87bf6425fb4da667f71a8a9584cf2",
+    "stage_correlates.py": "3ddab8e58039b37c64f4194b7eb9996ec10fad845fbefc0646a616289fd31e9b",
+    "stage_trends.py": "d01a08241e3e5a713126746000839529a987a770cf3f2a3efcd012073a8dd439"
+  },
+  "congresses": [
+    115,
+    116
+  ],
+  "counts": {
+    "115/hr/committee": {
+      "advanced already": 32,
+      "eligible": 1244,
+      "short window": 5,
+      "stage absent": 6113
+    },
+    "115/hr/committee_next": {
+      "advanced already": 32,
+      "eligible": 1243,
+      "same day": 1,
+      "short window": 5,
+      "stage absent": 6113
+    },
+    "115/hr/day30": {
+      "date boundary": 5,
+      "early passage": 197,
+      "eligible": 6492,
+      "incomplete window": 700
+    },
+    "115/hr/first": {
+      "eligible": 916,
+      "same day": 3,
+      "short window": 79,
+      "stage absent": 6396
+    },
+    "115/hr/floor": {
+      "eligible": 72,
+      "same day": 924,
+      "short window": 5,
+      "stage absent": 6393
+    },
+    "115/hr/intro": {
+      "eligible": 7016,
+      "same day": 9,
+      "short window": 369
+    },
+    "115/hr/intro_next": {
+      "eligible": 6978,
+      "same day": 48,
+      "short window": 368
+    },
+    "115/hr/resolve": {
+      "eligible": 43,
+      "same day": 1,
+      "short window": 24,
+      "stage absent": 7326
+    },
+    "115/hr/second": {
+      "eligible": 176,
+      "same day": 1,
+      "short window": 114,
+      "stage absent": 7103
+    },
+    "115/s/committee": {
+      "advanced already": 2,
+      "eligible": 656,
+      "same day": 1,
+      "short window": 44,
+      "stage absent": 3102
+    },
+    "115/s/committee_next": {
+      "advanced already": 2,
+      "eligible": 656,
+      "same day": 1,
+      "short window": 44,
+      "stage absent": 3102
+    },
+    "115/s/day30": {
+      "date boundary": 2,
+      "early passage": 16,
+      "eligible": 3380,
+      "incomplete window": 407
+    },
+    "115/s/first": {
+      "eligible": 199,
+      "same day": 2,
+      "short window": 60,
+      "stage absent": 3544
+    },
+    "115/s/floor": {
+      "eligible": 4,
+      "same day": 259,
+      "stage absent": 3542
+    },
+    "115/s/intro": {
+      "eligible": 3533,
+      "same day": 14,
+      "short window": 258
+    },
+    "115/s/intro_next": {
+      "eligible": 3502,
+      "same day": 46,
+      "short window": 257
+    },
+    "115/s/resolve": {
+      "eligible": 13,
+      "same day": 1,
+      "short window": 14,
+      "stage absent": 3777
+    },
+    "115/s/second": {
+      "eligible": 86,
+      "same day": 1,
+      "short window": 48,
+      "stage absent": 3670
+    },
+    "116/hr/committee": {
+      "advanced already": 21,
+      "eligible": 1121,
+      "same day": 2,
+      "short window": 9,
+      "stage absent": 7909
+    },
+    "116/hr/committee_next": {
+      "advanced already": 21,
+      "eligible": 1121,
+      "same day": 2,
+      "short window": 9,
+      "stage absent": 7909
+    },
+    "116/hr/day30": {
+      "date boundary": 3,
+      "early passage": 138,
+      "eligible": 8030,
+      "incomplete window": 891
+    },
+    "116/hr/first": {
+      "eligible": 674,
+      "same day": 1,
+      "short window": 102,
+      "stage absent": 8285
+    },
+    "116/hr/floor": {
+      "eligible": 47,
+      "same day": 730,
+      "short window": 1,
+      "stage absent": 8284
+    },
+    "116/hr/intro": {
+      "eligible": 8511,
+      "same day": 9,
+      "short window": 542
+    },
+    "116/hr/intro_next": {
+      "eligible": 8486,
+      "same day": 34,
+      "short window": 542
+    },
+    "116/hr/resolve": {
+      "eligible": 20,
+      "same day": 1,
+      "short window": 14,
+      "stage absent": 9027
+    },
+    "116/hr/second": {
+      "eligible": 115,
+      "same day": 2,
+      "short window": 104,
+      "stage absent": 8841
+    },
+    "116/s/committee": {
+      "advanced already": 3,
+      "eligible": 554,
+      "short window": 32,
+      "stage absent": 4497
+    },
+    "116/s/committee_next": {
+      "advanced already": 3,
+      "eligible": 554,
+      "short window": 32,
+      "stage absent": 4497
+    },
+    "116/s/day30": {
+      "date boundary": 1,
+      "early passage": 45,
+      "eligible": 4484,
+      "incomplete window": 556
+    },
+    "116/s/first": {
+      "eligible": 192,
+      "same day": 1,
+      "short window": 69,
+      "stage absent": 4824
+    },
+    "116/s/floor": {
+      "eligible": 12,
+      "same day": 258,
+      "stage absent": 4816
+    },
+    "116/s/intro": {
+      "eligible": 4766,
+      "same day": 34,
+      "short window": 286
+    },
+    "116/s/intro_next": {
+      "eligible": 4744,
+      "same day": 56,
+      "short window": 286
+    },
+    "116/s/resolve": {
+      "eligible": 6,
+      "short window": 14,
+      "stage absent": 5066
+    },
+    "116/s/second": {
+      "eligible": 77,
+      "short window": 45,
+      "stage absent": 4964
+    }
+  },
+  "diagnostics": {
+    "explicit_relationships": 5564,
+    "inventory": 25347,
+    "no_cosponsor_container": 4847,
+    "short_fingerprint": 20169,
+    "undated_or_pre_intro_actions": 177
+  },
+  "evidence": "Retrospective observed dates, no historical availability or negative certification.",
+  "features": "Only x. Policy for current-rendition sensitivity only. Families for blocking only.",
+  "fits": 0,
+  "hashes": {
+    "dispositions.jsonl": "73f0c5ab2324ef8206db29866d427c206c7343a138afdf4e63f097ae248253d5",
+    "families.jsonl": "241fb223d8ff4119230b241e1655600116b4d094bb82c5f0ac489dcdf500555d",
+    "rows.jsonl": "7bae6f2034049dcf918a217245a15cd8b5d77b23dcea0ccfcd3db9a02b330aeb"
+  },
+  "inputs": {
+    "data/stage-bulk/BILLSTATUS-115-hr.zip": "493b4a6974af962abde28ce49ce0a2f084e4cce8d63fac7acb241fe91c6a45f3",
+    "data/stage-bulk/BILLSTATUS-115-s.zip": "e7fc54a07ddf6d796ffba8f83a98e6c33fa0dfeea3c521c6721d5ed98dd27e9a",
+    "data/stage-bulk/BILLSTATUS-116-hr.zip": "b3775e79914a9db29b3a8d55ae13638020c44822dcecb9e4517371e093d01dde",
+    "data/stage-bulk/BILLSTATUS-116-s.zip": "e876253f4e3c8b58b28278c8e6e3b901eff0c336b74dfc6e90834d9d3af98132",
+    "data/stage-bulk/manifest.json": "8fb76412bbbd68f3f10f3d97a92d291a0b239ec98f3b4d86b5fa1f00895e00ce",
+    "data/stage-study/projection3/BILLSTATUS-114-hr.jsonl": "a8619a050b9dca90e3541a3ca96705987e2360f4f6d168df055cd0d21a1b855a",
+    "data/stage-study/projection3/BILLSTATUS-114-s.jsonl": "25be072e04d641ee7027f4fe8933a69570637a341d1e225b1de0fbc5f4fa3953",
+    "data/stage-study/projection3/BILLSTATUS-115-hr.jsonl": "c4c9e4d47fc6e39b6b8b7ba78d1a224e5c3c82574a58b79c895c249cc9384279",
+    "data/stage-study/projection3/BILLSTATUS-115-s.jsonl": "42bc6db01895fa4e58f6b5bb376ecfc85a0acee5f97aa6567c8e5865d14eb99a",
+    "data/stage-study/projection3/BILLSTATUS-116-hr.jsonl": "b4cd23d687a0e815202994598df2b9486994c48fecb9843663b00a5397ace878",
+    "data/stage-study/projection3/BILLSTATUS-116-s.jsonl": "3ed17db95f2d94614e0ff65eb77873355aacefd344c4bd4fa1d2f4498686e8ff",
+    "data/stage-study/projection3/index.json": "62e18e31972292dc53491e7993103a7c25db873eae0696e4fb610a2c65066dda",
+    "data/stage-study/voting2/member-periods.json": "47f83dba677834edc30d29fede52738196f3eb9e49723c7324f3722889f54f04",
+    "docs/operations/runs/2026-12-18-stage-chair-transitions.json": "e1dec8964576ee769bae4213624fde4eb0ba8ff678d46e043e04dca4228bd48d",
+    "docs/operations/runs/2026-12-18-stage-chairs-by-year.json": "258c17e823d7e901362aab95f81f3b293cdc565b3a50fdf4d04b26d75bbaac89",
+    "docs/operations/runs/2026-12-18-stage-parties.json": "943ef1bdc3578ef3bbcc7a3c9e53f784248ac6aa7642f7bacf1a4e1dfadf2d30"
+  },
+  "predictions": 0,
+  "release_eligible": false,
+  "stages": [
+    "intro",
+    "committee",
+    "floor",
+    "first",
+    "second",
+    "resolve",
+    "day30",
+    "intro_next",
+    "committee_next"
+  ],
+  "version": "stage-backtest-data-v1"
+}

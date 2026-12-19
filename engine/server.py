@@ -83,6 +83,20 @@ class Handler(BaseHTTPRequestHandler):
                 self.end_headers()
                 self.wfile.write(file.read_bytes())
                 return
+            if path == '/api/stage-backtest':
+                # This public research receipt is separate from local runs and forecasts.
+                summary = ROOT / 'docs/operations/runs/2026-12-18-stage-backtest/summary.json'
+                try:
+                    report = json.loads(summary.read_text(encoding='utf-8'))
+                    if (not isinstance(report, dict) or report.get('version') != 'stage-proxy-v1'
+                            or report.get('mode') != 'retrospective' or not isinstance(report.get('stages'), list)):
+                        raise ValueError
+                    self.respond(report)
+                except FileNotFoundError:
+                    self.respond({'error': 'The saved stage backtest is unavailable in this checkout.'}, 404)
+                except (ValueError, OSError):
+                    self.respond({'error': 'The saved stage backtest could not be read.'}, 503)
+                return
             store = Store()
             workspace.initialize(store)
             if path == '/api/intelligence/capabilities':
@@ -247,6 +261,9 @@ class Handler(BaseHTTPRequestHandler):
         store = None
         try:
             path, args, dataset, cutoff = self.context()
+            if path == '/api/stage-backtest':
+                self.respond({'error': 'This historical report is read-only.'}, 405)
+                return
             origin = self.headers.get('Origin')
             if origin and origin != 'http://' + self.headers.get('Host', ''):
                 self.respond({'error': 'Cross-origin writes are not allowed'}, 403)

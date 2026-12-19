@@ -1,0 +1,279 @@
+{
+  "code": {
+    "stage_backtest_data.py": "f6f997358103abd7a4abc14d983622d1b3a87bf6425fb4da667f71a8a9584cf2",
+    "stage_correlates.py": "3ddab8e58039b37c64f4194b7eb9996ec10fad845fbefc0646a616289fd31e9b",
+    "stage_trends.py": "d01a08241e3e5a713126746000839529a987a770cf3f2a3efcd012073a8dd439"
+  },
+  "congresses": [
+    117,
+    118
+  ],
+  "counts": {
+    "117/hr/committee": {
+      "advanced already": 10,
+      "eligible": 1072,
+      "reserved number": 11,
+      "same day": 1,
+      "short window": 17,
+      "stage absent": 8598
+    },
+    "117/hr/committee_next": {
+      "advanced already": 10,
+      "eligible": 1072,
+      "reserved number": 11,
+      "same day": 1,
+      "short window": 17,
+      "stage absent": 8598
+    },
+    "117/hr/day30": {
+      "date boundary": 5,
+      "early passage": 93,
+      "eligible": 8661,
+      "incomplete window": 939,
+      "reserved number": 11
+    },
+    "117/hr/first": {
+      "eligible": 649,
+      "reserved number": 11,
+      "same day": 5,
+      "short window": 65,
+      "stage absent": 8979
+    },
+    "117/hr/floor": {
+      "eligible": 277,
+      "reserved number": 11,
+      "same day": 416,
+      "short window": 29,
+      "stage absent": 8976
+    },
+    "117/hr/intro": {
+      "eligible": 9121,
+      "reserved number": 11,
+      "same day": 8,
+      "short window": 569
+    },
+    "117/hr/intro_next": {
+      "eligible": 9095,
+      "reserved number": 11,
+      "same day": 34,
+      "short window": 569
+    },
+    "117/hr/resolve": {
+      "eligible": 17,
+      "reserved number": 11,
+      "same day": 3,
+      "short window": 12,
+      "stage absent": 9666
+    },
+    "117/hr/second": {
+      "eligible": 115,
+      "reserved number": 11,
+      "same day": 4,
+      "short window": 83,
+      "stage absent": 9496
+    },
+    "117/s/committee": {
+      "advanced already": 1,
+      "eligible": 768,
+      "short window": 32,
+      "stage absent": 4556
+    },
+    "117/s/committee_next": {
+      "advanced already": 1,
+      "eligible": 768,
+      "short window": 32,
+      "stage absent": 4556
+    },
+    "117/s/day30": {
+      "date boundary": 5,
+      "early passage": 34,
+      "eligible": 4740,
+      "incomplete window": 578
+    },
+    "117/s/first": {
+      "eligible": 202,
+      "short window": 70,
+      "stage absent": 5085
+    },
+    "117/s/floor": {
+      "eligible": 11,
+      "same day": 269,
+      "short window": 1,
+      "stage absent": 5076
+    },
+    "117/s/intro": {
+      "eligible": 5034,
+      "same day": 31,
+      "short window": 292
+    },
+    "117/s/intro_next": {
+      "eligible": 5017,
+      "same day": 49,
+      "short window": 291
+    },
+    "117/s/resolve": {
+      "eligible": 10,
+      "short window": 6,
+      "stage absent": 5341
+    },
+    "117/s/second": {
+      "eligible": 95,
+      "short window": 65,
+      "stage absent": 5197
+    },
+    "118/hr/committee": {
+      "advanced already": 3,
+      "eligible": 1369,
+      "reserved number": 9,
+      "short window": 31,
+      "stage absent": 9152
+    },
+    "118/hr/committee_next": {
+      "advanced already": 3,
+      "eligible": 1369,
+      "reserved number": 9,
+      "short window": 31,
+      "stage absent": 9152
+    },
+    "118/hr/day30": {
+      "date boundary": 5,
+      "early passage": 75,
+      "eligible": 9366,
+      "incomplete window": 1109,
+      "reserved number": 9
+    },
+    "118/hr/first": {
+      "eligible": 546,
+      "reserved number": 9,
+      "same day": 3,
+      "short window": 111,
+      "stage absent": 9895
+    },
+    "118/hr/floor": {
+      "eligible": 133,
+      "reserved number": 9,
+      "same day": 534,
+      "short window": 9,
+      "stage absent": 9879
+    },
+    "118/hr/intro": {
+      "eligible": 9927,
+      "reserved number": 9,
+      "same day": 4,
+      "short window": 624
+    },
+    "118/hr/intro_next": {
+      "eligible": 9902,
+      "reserved number": 9,
+      "same day": 30,
+      "short window": 623
+    },
+    "118/hr/resolve": {
+      "eligible": 9,
+      "reserved number": 9,
+      "short window": 3,
+      "stage absent": 10543
+    },
+    "118/hr/second": {
+      "eligible": 53,
+      "reserved number": 9,
+      "same day": 2,
+      "short window": 123,
+      "stage absent": 10377
+    },
+    "118/s/committee": {
+      "eligible": 667,
+      "short window": 33,
+      "stage absent": 4949
+    },
+    "118/s/committee_next": {
+      "eligible": 667,
+      "short window": 33,
+      "stage absent": 4949
+    },
+    "118/s/day30": {
+      "date boundary": 2,
+      "early passage": 23,
+      "eligible": 4964,
+      "incomplete window": 660
+    },
+    "118/s/first": {
+      "eligible": 167,
+      "short window": 108,
+      "stage absent": 5374
+    },
+    "118/s/floor": {
+      "eligible": 9,
+      "same day": 272,
+      "stage absent": 5368
+    },
+    "118/s/intro": {
+      "eligible": 5274,
+      "same day": 22,
+      "short window": 353
+    },
+    "118/s/intro_next": {
+      "eligible": 5239,
+      "same day": 57,
+      "short window": 353
+    },
+    "118/s/resolve": {
+      "eligible": 4,
+      "short window": 4,
+      "stage absent": 5641
+    },
+    "118/s/second": {
+      "eligible": 54,
+      "short window": 41,
+      "stage absent": 5554
+    }
+  },
+  "diagnostics": {
+    "explicit_relationships": 7555,
+    "identity_only_family": 20,
+    "inventory": 31279,
+    "no_cosponsor_container": 5981,
+    "short_fingerprint": 25051,
+    "undated_or_pre_intro_actions": 116
+  },
+  "evidence": "Retrospective observed dates, no historical availability or negative certification.",
+  "features": "Only x. Policy for current-rendition sensitivity only. Families for blocking only.",
+  "fits": 0,
+  "hashes": {
+    "dispositions.jsonl": "5457cd48bba445f8ce6f109379b5ce64a9f2f1fc9dc0e337b3bd04d5c1568a68",
+    "families.jsonl": "d519ea012c1106bf99f3bd76fdd89fe1810928be11b0ca24262f9ca46e5efeae",
+    "rows.jsonl": "78a57aba45b9b11811acfe31b0458e365289e18f023d3cbc9bcf1ec6b3d95fb1"
+  },
+  "inputs": {
+    "data/stage-bulk/BILLSTATUS-117-hr.zip": "658b2d280e4e7972c86bfd810ebff0c9bb61c115b242de8c8774034dea08de03",
+    "data/stage-bulk/BILLSTATUS-117-s.zip": "69561f19333de31afd2e288700757f3794ecffa35287b9fb86bb2d5d313a1294",
+    "data/stage-bulk/BILLSTATUS-118-hr.zip": "8e7ca7dab50a7b9b977f021ec1b3231f8fedf82c33494553857b892fadfdba98",
+    "data/stage-bulk/BILLSTATUS-118-s.zip": "b883c7e54eb48cebacfb9e847293bd9e3a840e81bbff0575ac178840fd4d95d8",
+    "data/stage-bulk/manifest.json": "8fb76412bbbd68f3f10f3d97a92d291a0b239ec98f3b4d86b5fa1f00895e00ce",
+    "data/stage-study/projection3/BILLSTATUS-116-hr.jsonl": "b4cd23d687a0e815202994598df2b9486994c48fecb9843663b00a5397ace878",
+    "data/stage-study/projection3/BILLSTATUS-116-s.jsonl": "3ed17db95f2d94614e0ff65eb77873355aacefd344c4bd4fa1d2f4498686e8ff",
+    "data/stage-study/projection3/BILLSTATUS-117-hr.jsonl": "fd0d98ae8c24d3f7740beb844066ba8c25a9b98068ee958af476494c46a5badf",
+    "data/stage-study/projection3/BILLSTATUS-117-s.jsonl": "ba76b4018bbb1d9e03b9fa86c0b23f8feee4722d578327b481c892c2f2689945",
+    "data/stage-study/projection3/BILLSTATUS-118-hr.jsonl": "17ecf64689c6e1f9425be1796b11584afe49338ba35868d13b4748791580c095",
+    "data/stage-study/projection3/BILLSTATUS-118-s.jsonl": "18be17d1d8cb23c71756040e823faf9618e84ef030aa72b1aa078c223b63fac4",
+    "data/stage-study/projection3/index.json": "62e18e31972292dc53491e7993103a7c25db873eae0696e4fb610a2c65066dda",
+    "data/stage-study/voting2/member-periods.json": "47f83dba677834edc30d29fede52738196f3eb9e49723c7324f3722889f54f04",
+    "docs/operations/runs/2026-12-18-stage-chair-transitions.json": "e1dec8964576ee769bae4213624fde4eb0ba8ff678d46e043e04dca4228bd48d",
+    "docs/operations/runs/2026-12-18-stage-chairs-by-year.json": "258c17e823d7e901362aab95f81f3b293cdc565b3a50fdf4d04b26d75bbaac89",
+    "docs/operations/runs/2026-12-18-stage-parties.json": "943ef1bdc3578ef3bbcc7a3c9e53f784248ac6aa7642f7bacf1a4e1dfadf2d30"
+  },
+  "predictions": 0,
+  "release_eligible": false,
+  "stages": [
+    "intro",
+    "committee",
+    "floor",
+    "first",
+    "second",
+    "resolve",
+    "day30",
+    "intro_next",
+    "committee_next"
+  ],
+  "version": "stage-backtest-data-v1"
+}

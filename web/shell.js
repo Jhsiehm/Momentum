@@ -1,4 +1,5 @@
 import {createLearningFlow} from './learning-flow.js';
+import {createStageBacktest} from './stage-backtest.js';
 import {createFirmFlow} from './firm-flow.js';
 import {createIntelligenceFlow} from './intelligence-flow.js';
 import {createResearchLab} from './research-lab.js';
@@ -22,6 +23,7 @@ const explorer=createExplorer({api,$,esc,state,switchPage,navigate,error,toast,a
 const samplingFlow=createSampling({api,$,esc,state,switchPage,navigate,error,toast});
 const consumerFlow=createConsumerFlow({api,$,esc,state,switchPage,navigate,buttonPending,toast,error,structuredReport});
 const learningFlow=createLearningFlow({api,$,esc,state,switchPage,navigate});
+const stageBacktest=createStageBacktest({api,$,esc,state,switchPage});
 const autoResearch=createAutoResearch({api,$,esc,state,switchPage,buttonPending,error,toast,navigate,structuredReport});
 const flow=createResearchFlow({api,$,esc,stamp,pct,state,switchPage,buttonPending,error,toast,navigate,structuredReport,showExperiment,showSources});
 const researchLab=createResearchLab({api,$,esc,state,switchPage,navigate,buttonPending,toast,error,structuredReport});
@@ -102,6 +104,7 @@ async function navigate(page,options={},restoring=false){
   if(page==='session')return flow.session(options.id);
   if(['priorities','activity','coverage'].includes(page))return consumerFlow[page](options);
   if(page==='learning')return learningFlow.show(options);
+  if(page==='stage-backtest')return stageBacktest.show();
   if(page==='autoresearch')return autoResearch.show();
   if(page==='sessions')return flow.sessions(options);
   if(page==='bill')return showBill(options);
@@ -186,9 +189,13 @@ function syncSidebar(){const mobile=matchMedia('(max-width:700px)').matches;cons
 $('toggle-sidebar').onclick=()=>{if(matchMedia('(max-width:700px)').matches){document.body.classList.remove('sidebar-collapsed');document.body.classList.toggle('sidebar-open');}else{document.body.classList.toggle('sidebar-collapsed');}syncSidebar();};
 matchMedia('(max-width:700px)').addEventListener('change',syncSidebar);syncSidebar();
 document.addEventListener('keydown',event=>{if((event.metaKey||event.ctrlKey)&&event.key==='k'){event.preventDefault();createChat();}if(event.key==='Escape'){document.body.classList.remove('sidebar-open');syncSidebar();}});
-try{const values=await Promise.all([api('settings'),api('chats')]);connection=values[0];state.chats=values[1];syncConnection();renderSidebar();renderMessages();const route=location.hash==='#learning'?{page:'learning',options:{}}:history.state?.route||{page:'priorities',options:{}};await navigate(route.page,route.options,true);}catch(e){switchPage('priorities','Home');researchLoadError(e.message,()=>location.reload());}
+function savedRoute(entry){
+  if(location.hash==='#stage-backtest')return {page:'stage-backtest',options:{}};
+  return entry?.route||{page:'priorities',options:{}};
+}
+try{const values=await Promise.all([api('settings'),api('chats')]);connection=values[0];state.chats=values[1];syncConnection();renderSidebar();renderMessages();const route=location.hash==='#learning'?{page:'learning',options:{}}:savedRoute(history.state);await navigate(route.page,route.options,true);}catch(e){switchPage('priorities','Home');researchLoadError(e.message,()=>location.reload());}
 
-window.addEventListener('popstate',event=>{const r=event.state?.route||{page:'priorities',options:{}};navigate(r.page,r.options,true);});
+window.addEventListener('popstate',event=>{const r=savedRoute(event.state);navigate(r.page,r.options,true);});
 flow.startNotifications();
 
 function readable(key){return key.replace(/_/g,' ').replace(/^./,c=>c.toUpperCase());}

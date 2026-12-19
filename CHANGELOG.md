@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-18 — Stage prediction backtest
+
+- Added **More tools → Stage backtest** with per-Congress probability scores, threshold errors, feature comparisons, sample warnings and a JSON download.
+- Completed [108 Docker fits and reviewed 76,379 test observations](docs/operations/runs/2026-12-18-stage-backtest.md). Five early targets improved. All four later targets lost to the reference. No live model or certification change.
+
 ## 2026-12-18 — Bill advancement and congressional member histories
 
 - Added [30 examples, stage cohorts and a passage performance audit](docs/operations/runs/2026-12-18-stage-trends.md). The historical comparison covers 53,182 eligible introductions and separates passage, additional chamber action and enactment.

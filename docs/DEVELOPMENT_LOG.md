@@ -2,6 +2,12 @@
 
 Record each meaningful work batch with its date, changes, validation, and remaining work. Detailed research receipts remain in `docs/operations/`.
 
+## 2026-12-18 — Locked stage predictions, evaluation and Momentum integration
+
+- Completed the [Docker backtest](operations/runs/2026-12-18-stage-backtest.md) from registration commit 829302a. Fitted 108 fixed models, sealed predictions, then joined 76,379 later observations in a separate scoring container. Five targets cleared the exploratory benchmark. Four later targets lost, including second passage in both Congresses. Prior exposure and uncertain historical availability still block prospective claims.
+- Added the read-only stage view, all cases and exclusions, coefficients, per-period and aggregate scores, group omissions, and 17 diagnostic error inspections. Replayed source fields, split and score arithmetic, 1,069,306 probabilities and 216 interval endpoints. Reviews, hashes, exact commands and outstanding limitations are in the receipt. No live promotion, protocol change or override of protected evaluation gates.
+- The full suite ran 1,037 tests with one retained-pilot skip. The 31 focused tests passed in ordinary and optimized Docker. Temporary desktop and mobile Chromium checks covered all nine targets, scores, sparse flags, pooled confusion counts, downloads, navigation and synthetic failure states. The fixture used stubbed unrelated services.
+
 ## 2026-12-18 — Local registration for the Docker stage diagnostic
 
 - Recorded [the development protocol](research/STAGE_PROXY_BACKTEST_V1.md) and [finite fit manifest](operations/runs/2026-12-18-stage-backtest/registration.json) before running the models. Hashed the pinned image, code, inventory, memberships, selected matrices' inputs and isolated labels. Committed the registration before the fit. No independent time witness.

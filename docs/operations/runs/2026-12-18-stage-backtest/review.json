@@ -1,0 +1,133 @@
+{
+  "equal_period_ablations": 81,
+  "fitted_arms_checked": 108,
+  "independent_validation": false,
+  "input_manifests": {
+    "fit": "087deb10a68c4aed6206e55c1a44bb3b9d96d8def3e871f5380de034975f9af0",
+    "forecast_lock": "2b89b6981212f2ac5b5751dacbd9b6614d300c326ecf700b1b3a351b92d44ce4",
+    "partition": "6c812cb8f97a135f6b89df9851b454a272ff0690b1e2fe8e2b92032f7712d659",
+    "registration": "bb3a193da597aad0571cc4e786d1cad97c884074a82b5378cfe0faf8f604f75f",
+    "results": "1c6a6a477fc88af0be2b3e0724c3a7ccd8ee48a3d90310584a7ebb9c96fa9b71"
+  },
+  "limits": "Replays supplied projections, family links, and prior-ID list. No raw extraction audit, bootstrap replay, source certification or new forecasts.",
+  "model_fits_by_reviewer": 0,
+  "partition": {
+    "eligible": 176166,
+    "future_families": 18942,
+    "inventory": 56626,
+    "prior_families": 2990,
+    "roles": {
+      "duplicate_train": 13106,
+      "future_family": 30572,
+      "prior_exposure": 20830,
+      "test": 76379,
+      "train": 35279
+    },
+    "source": {
+      "components": 29546,
+      "derived_cases": 176166,
+      "dispositions": {
+        "advanced already": 144,
+        "date boundary": 28,
+        "early passage": 621,
+        "eligible": 176166,
+        "incomplete window": 5840,
+        "reserved number": 180,
+        "same day": 4187,
+        "short window": 8411,
+        "stage absent": 314057
+      }
+    }
+  },
+  "period_metrics": 252,
+  "pooled_metrics": 126,
+  "prior_ids_sha256": "cfb91af17645503ff395691a2c4c8c8bade75f73c9c1ae107f4ec01d6d616d54",
+  "probabilities": 1069306,
+  "release_eligible": false,
+  "reviewer_sha256": "f1b43170f07151062a30cfe642e219a22fba9530256925969516b39ee5d85df8",
+  "stages": [
+    {
+      "ablations": 9,
+      "arms": 14,
+      "max_gradient": 8.892335942025861e-09,
+      "probabilities": 324702,
+      "stage": "intro_next",
+      "test": 23193,
+      "train": 10013
+    },
+    {
+      "ablations": 9,
+      "arms": 14,
+      "max_gradient": 8.893973183453363e-08,
+      "probabilities": 43750,
+      "stage": "committee_next",
+      "test": 3125,
+      "train": 1975
+    },
+    {
+      "ablations": 9,
+      "arms": 14,
+      "max_gradient": 1.172057499611355e-08,
+      "probabilities": 4928,
+      "stage": "floor",
+      "test": 352,
+      "train": 77
+    },
+    {
+      "ablations": 9,
+      "arms": 14,
+      "max_gradient": 8.175481768814535e-08,
+      "probabilities": 17472,
+      "stage": "first",
+      "test": 1248,
+      "train": 1221
+    },
+    {
+      "ablations": 9,
+      "arms": 14,
+      "max_gradient": 8.303908111065327e-08,
+      "probabilities": 3430,
+      "stage": "second",
+      "test": 245,
+      "train": 348
+    },
+    {
+      "ablations": 9,
+      "arms": 14,
+      "max_gradient": 7.14249203705164e-09,
+      "probabilities": 490,
+      "stage": "resolve",
+      "test": 35,
+      "train": 62
+    },
+    {
+      "ablations": 9,
+      "arms": 14,
+      "max_gradient": 1.987074361092323e-09,
+      "probabilities": 325850,
+      "stage": "intro",
+      "test": 23275,
+      "train": 10032
+    },
+    {
+      "ablations": 9,
+      "arms": 14,
+      "max_gradient": 8.701942469290717e-08,
+      "probabilities": 43750,
+      "stage": "committee",
+      "test": 3125,
+      "train": 1975
+    },
+    {
+      "ablations": 9,
+      "arms": 14,
+      "max_gradient": 1.0806127975869896e-08,
+      "probabilities": 304934,
+      "stage": "day30",
+      "test": 21781,
+      "train": 9576
+    }
+  ],
+  "status": "reconciled",
+  "summary_sha256": "592bee5f28391826b7e92d33bb6588671edd1dbf6cd7d0aee52122fc4d3083a6"
+}

@@ -1,0 +1,119 @@
+{
+  "cases": 76379,
+  "contrasts": [
+    "raw",
+    "practical",
+    "policy",
+    "activity",
+    "chair",
+    "coalition",
+    "control",
+    "party",
+    "referrals",
+    "sponsorship",
+    "timing",
+    "voting"
+  ],
+  "draws_per_stage": 10000,
+  "endpoints": 216,
+  "fits": 0,
+  "forecast_lock_sha256": "2b89b6981212f2ac5b5751dacbd9b6614d300c326ecf700b1b3a351b92d44ce4",
+  "independent_validation": false,
+  "intervals": 108,
+  "limits": "Uses the same seed, family mapping and supplied labels. No independent source or family certification, new forecasts, fitting or multiplicity correction.",
+  "max_absolute_error": 2.723515857283587e-16,
+  "method": "Sample proxy families globally, assign draw counts to individual bills, average arm losses across the two periods, then contrast and interpolate the ordered values at 2.5% and 97.5%.",
+  "numpy": "2.2.6",
+  "python": "3.12.16",
+  "registration_sha256": "bb3a193da597aad0571cc4e786d1cad97c884074a82b5378cfe0faf8f604f75f",
+  "release_eligible": false,
+  "reviewer_sha256": "2856515f1cc576bc550006c8d9ce7a80d30a4ef48cf29f5431627439359a5f15",
+  "seed_per_stage": 20261218,
+  "source": "locked predictions and registered labels",
+  "stages": [
+    {
+      "cases": 23193,
+      "endpoints": 24,
+      "families": 15161,
+      "invalid": 0,
+      "max_absolute_error": 8.673617379884035e-17,
+      "stage": "intro_next",
+      "valid": 10000
+    },
+    {
+      "cases": 3125,
+      "endpoints": 24,
+      "families": 2559,
+      "invalid": 0,
+      "max_absolute_error": 1.5612511283791264e-16,
+      "stage": "committee_next",
+      "valid": 10000
+    },
+    {
+      "cases": 352,
+      "endpoints": 24,
+      "families": 339,
+      "invalid": 0,
+      "max_absolute_error": 3.903127820947816e-17,
+      "stage": "floor",
+      "valid": 10000
+    },
+    {
+      "cases": 1248,
+      "endpoints": 24,
+      "families": 1173,
+      "invalid": 0,
+      "max_absolute_error": 8.847089727481716e-17,
+      "stage": "first",
+      "valid": 10000
+    },
+    {
+      "cases": 245,
+      "endpoints": 24,
+      "families": 239,
+      "invalid": 0,
+      "max_absolute_error": 4.683753385137379e-17,
+      "stage": "second",
+      "valid": 10000
+    },
+    {
+      "cases": 35,
+      "endpoints": 24,
+      "families": 35,
+      "invalid": 0,
+      "max_absolute_error": 3.347474207548995e-17,
+      "stage": "resolve",
+      "valid": 10000
+    },
+    {
+      "cases": 23275,
+      "endpoints": 24,
+      "families": 15173,
+      "invalid": 0,
+      "max_absolute_error": 2.482822974991805e-17,
+      "stage": "intro",
+      "valid": 10000
+    },
+    {
+      "cases": 3125,
+      "endpoints": 24,
+      "families": 2559,
+      "invalid": 0,
+      "max_absolute_error": 2.723515857283587e-16,
+      "stage": "committee",
+      "valid": 10000
+    },
+    {
+      "cases": 21781,
+      "endpoints": 24,
+      "families": 14391,
+      "invalid": 0,
+      "max_absolute_error": 1.8648277366750676e-17,
+      "stage": "day30",
+      "valid": 10000
+    }
+  ],
+  "status": "reconciled",
+  "summary_sha256": "592bee5f28391826b7e92d33bb6588671edd1dbf6cd7d0aee52122fc4d3083a6",
+  "tolerance": 1e-12
+}
