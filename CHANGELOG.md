@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-19 — Committee calendars and longer training history
+
+- Added a [read-only stage comparison](docs/operations/runs/2026-12-19-expanded-agenda.md) with 11 targets, seven overlapping evaluation groups, calendar and family uncertainty, 57 parent bodies, and a separate [next-week committee test](docs/operations/runs/2026-12-19-expanded-agenda/weekly.md).
+- Published the registrations, fitted research coefficients, exposure and selection audits, case ledgers, [all reviewed stage mistakes](docs/operations/runs/2026-12-19-expanded-agenda/errors.md) and [offline replay instructions](docs/operations/runs/2026-12-19-expanded-agenda/replay.md). First-time 119th stage tests did not clear the practical improvement screen. Live forecasts and audit gates are unchanged.
+
 ## 2026-12-19 — Committee agendas and weekly forecasts
 
 - Added [committee agendas, party margins and election timing](docs/operations/runs/2026-12-19-stage-agenda.md) to the read-only Stage backtest view. Compare ten models, date and family intervals, and case-level evidence for 33 stage and time combinations.

@@ -19,13 +19,13 @@
 .stage-backtest th, .stage-backtest td {text-align:right; vertical-align:middle; white-space:nowrap; font-size:14px; padding:10px 12px}
 .stage-backtest th:first-child {text-align:left; padding-left:4px}
 .stage-backtest tbody th {color:var(--ink); font-weight:500}
-.stage-backtest :is([data-stage-index],[data-comparison-index],[data-priority-index],[data-agenda-index]) {display:flex; align-items:center; justify-content:space-between; gap:10px; width:100%; min-width:162px; max-width:310px; text-align:left; white-space:normal; font:inherit; color:var(--olive); padding:4px 8px; border-left:3px solid transparent}
-.stage-backtest :is([data-stage-index],[data-comparison-index],[data-priority-index],[data-agenda-index]):hover {text-decoration:underline}
-.stage-backtest :is([data-stage-index],[data-comparison-index],[data-priority-index],[data-agenda-index]) small {color:var(--muted); font-weight:400; font-size:13px; line-height:1.3; overflow-wrap:anywhere}
-.stage-backtest .stage-caution, .stage-backtest :is([data-stage-index],[data-comparison-index],[data-priority-index],[data-agenda-index]) .stage-caution {color:var(--clay)}
-.stage-backtest :is([data-stage-index],[data-comparison-index],[data-priority-index],[data-agenda-index])[aria-pressed=true] {background:var(--surface-inset); border-color:var(--clay)}
-.stage-backtest :is([data-stage-index],[data-comparison-index],[data-priority-index],[data-agenda-index]):focus-visible {outline-offset:-2px}
-.stage-backtest tr:has(:is([data-stage-index],[data-comparison-index],[data-priority-index],[data-agenda-index])) th {padding:3px 12px 3px 0}
+.stage-backtest :is([data-stage-index],[data-comparison-index],[data-priority-index],[data-agenda-index],[data-expanded-index]) {display:flex; align-items:center; justify-content:space-between; gap:10px; width:100%; min-width:162px; max-width:310px; text-align:left; white-space:normal; font:inherit; color:var(--olive); padding:4px 8px; border-left:3px solid transparent}
+.stage-backtest :is([data-stage-index],[data-comparison-index],[data-priority-index],[data-agenda-index],[data-expanded-index]):hover {text-decoration:underline}
+.stage-backtest :is([data-stage-index],[data-comparison-index],[data-priority-index],[data-agenda-index],[data-expanded-index]) small {color:var(--muted); font-weight:400; font-size:13px; line-height:1.3; overflow-wrap:anywhere}
+.stage-backtest .stage-caution, .stage-backtest :is([data-stage-index],[data-comparison-index],[data-priority-index],[data-agenda-index],[data-expanded-index]) .stage-caution {color:var(--clay)}
+.stage-backtest :is([data-stage-index],[data-comparison-index],[data-priority-index],[data-agenda-index],[data-expanded-index])[aria-pressed=true] {background:var(--surface-inset); border-color:var(--clay)}
+.stage-backtest :is([data-stage-index],[data-comparison-index],[data-priority-index],[data-agenda-index],[data-expanded-index]):focus-visible {outline-offset:-2px}
+.stage-backtest tr:has(:is([data-stage-index],[data-comparison-index],[data-priority-index],[data-agenda-index],[data-expanded-index])) th {padding:3px 12px 3px 0}
 .stage-backtest .research-tools {padding:0}
 .stage-backtest #stage-detail {border-top:1px solid var(--line); padding-top:24px; overflow-wrap:anywhere}
 .stage-backtest #stage-detail h3 {margin-top:28px}
@@ -36,7 +36,7 @@
   .stage-backtest .consumer-heading a {margin-top:14px}
   .stage-backtest .consumer-heading {padding-bottom:20px; margin-bottom:22px}
   .stage-backtest th, .stage-backtest td {padding-inline:8px}
-  .stage-backtest :is([data-stage-index],[data-comparison-index],[data-priority-index],[data-agenda-index]) {width:155px; min-width:0; gap:4px}
+  .stage-backtest :is([data-stage-index],[data-comparison-index],[data-priority-index],[data-agenda-index],[data-expanded-index]) {width:155px; min-width:0; gap:4px}
   .stage-backtest .stage-scroll-tip {display:inline}
 }
 
@@ -50,18 +50,18 @@
 #stage-categories tbody th small:not(.stage-caution) {color:var(--muted)}
 
 /* The historical comparison stays independent of the original benchmark. */
-:is(#stage-hierarchy,#stage-priority,#stage-agenda) .hierarchy-heading {display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; margin-bottom:14px}
-:is(#stage-hierarchy,#stage-priority,#stage-agenda) .hierarchy-heading h2 {margin:0}
-:is(#stage-hierarchy,#stage-priority,#stage-agenda) .hierarchy-heading a {min-height:44px; text-decoration:none}
+:is(#stage-hierarchy,#stage-priority,#stage-agenda,#stage-expanded) .hierarchy-heading {display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; margin-bottom:14px}
+:is(#stage-hierarchy,#stage-priority,#stage-agenda,#stage-expanded) .hierarchy-heading h2 {margin:0}
+:is(#stage-hierarchy,#stage-priority,#stage-agenda,#stage-expanded) .hierarchy-heading a {min-height:44px; text-decoration:none}
 .stage-backtest .hierarchy-filters {grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr)); gap:14px}
-:is(#stage-hierarchy,#stage-priority,#stage-agenda) select {font-size:16px; min-height:44px}
+:is(#stage-hierarchy,#stage-priority,#stage-agenda,#stage-expanded) select {font-size:16px; min-height:44px}
 #stage-hierarchy #hierarchy-status {font-size:14px; margin:14px 0 0}
 #hierarchy-detail {padding-top:20px; margin-top:6px; border-top:1px solid var(--line)}
 #hierarchy-detail table {min-width:0}
 #hierarchy-detail .table-wrap {max-width:700px}
 #hierarchy-detail h3:focus-visible, #stage-original:focus-visible {outline:2px solid var(--focus); outline-offset:4px}
 #stage-original {border-top:1px solid var(--line); padding-top:28px}
-:is(#stage-score-search,#stage-bodies,#stage-priority,#stage-agenda) {margin-bottom:14px; border-bottom:1px solid var(--line)}
+:is(#stage-score-search,#stage-bodies,#stage-priority,#stage-agenda,#stage-expanded) {margin-bottom:14px; border-bottom:1px solid var(--line)}
 #stage-score-search .hierarchy-filters {grid-template-columns:repeat(auto-fit,minmax(min(100%,335px),1fr)); margin-block:16px}
 :is(#stage-score-search,#stage-bodies) select, #stage-score-search input[type=search] {min-height:44px; font-size:16px}
 #scores-rows tbody th {min-width:182px; max-width:300px; white-space:normal; overflow-wrap:anywhere}
@@ -76,12 +76,18 @@
 #body-rows :is(td,th) {text-align:left; white-space:normal}
 #body-rows a {text-decoration:underline; color:var(--olive)}
 
-:is(#stage-priority,#stage-agenda) .hierarchy-heading {margin-top:16px}
-:is(#stage-priority,#stage-agenda) .hierarchy-filters {margin-top:16px}
+:is(#stage-priority,#stage-agenda,#stage-expanded) .hierarchy-heading {margin-top:16px}
+:is(#stage-priority,#stage-agenda,#stage-expanded) .hierarchy-filters {margin-top:16px}
 :is(#priority-overview,#agenda-overview) :is(th,td):last-child {white-space:normal; max-width:165px; min-width:130px; text-align:left}
-:is(#priority-detail,#agenda-detail) {border-top:1px solid var(--line); padding:20px 0; margin-top:18px}
-:is(#priority-detail,#agenda-detail) h3:focus-visible {outline:2px solid var(--focus); outline-offset:4px}
-:is(#priority-detail,#agenda-detail) h4 {margin-top:24px}
-:is(#priority-detail,#agenda-detail) table {min-width:0}
-:is(#priority-detail,#agenda-detail) th[scope=row] {white-space:normal; min-width:150px; max-width:244px}
-:is(#priority-detail,#agenda-detail) .research-tools {margin-top:16px}
+:is(#priority-detail,#agenda-detail,#expanded-detail) {border-top:1px solid var(--line); padding:20px 0; margin-top:18px}
+:is(#priority-detail,#agenda-detail,#expanded-detail) h3:focus-visible {outline:2px solid var(--focus); outline-offset:4px}
+:is(#priority-detail,#agenda-detail,#expanded-detail) h4 {margin-top:24px}
+:is(#priority-detail,#agenda-detail,#expanded-detail) table {min-width:0}
+:is(#priority-detail,#agenda-detail,#expanded-detail) th[scope=row] {white-space:normal; min-width:150px; max-width:244px}
+:is(#priority-detail,#agenda-detail,#expanded-detail) .research-tools {margin-top:16px}
+
+#stage-expanded .research-tools {margin-top:14px}
+#stage-expanded #expanded-committees th[scope=row] {white-space:normal; min-width:155px; max-width:260px}
+#stage-expanded #expanded-committees th small {color:var(--muted); display:block; font-weight:400}
+#stage-expanded #expanded-committees input {font-size:16px; min-height:44px}
+#stage-expanded #expanded-overview td:last-child {white-space:normal; min-width:116px; max-width:155px}

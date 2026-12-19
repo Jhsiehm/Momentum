@@ -1,0 +1,207 @@
+{
+  "candidates": 111953,
+  "changed_reps": 1154,
+  "distinct_training_bills": 44249,
+  "shared_reps": 8696,
+  "test": {
+    "117": {
+      "bills": 11017,
+      "named": 379,
+      "new_named": 148,
+      "no_week": 17,
+      "old_named": 231,
+      "selected": 11034,
+      "type_changed": 0,
+      "weeks": 694710
+    },
+    "118": {
+      "bills": 12086,
+      "named": 592,
+      "new_named": 298,
+      "no_week": 17,
+      "old_named": 294,
+      "selected": 12103,
+      "type_changed": 0,
+      "weeks": 749880
+    },
+    "119": {
+      "bills": 13079,
+      "named": 549,
+      "new_named": 368,
+      "no_week": 13,
+      "old_named": 181,
+      "selected": 13092,
+      "type_changed": 0,
+      "weeks": 771205
+    },
+    "119_unscored": {
+      "bills": 5861,
+      "named": 128,
+      "new_named": 61,
+      "no_week": 0,
+      "old_named": 67,
+      "selected": 5861,
+      "type_changed": 0,
+      "weeks": 416996
+    }
+  },
+  "train": {
+    "108": {
+      "source": 7713
+    },
+    "109": {
+      "source": 9865
+    },
+    "110": {
+      "source": 10308
+    },
+    "111": {
+      "source": 9623
+    },
+    "112": {
+      "source": 9278
+    },
+    "113": {
+      "source": 7278
+    },
+    "114": {
+      "source": 7699
+    },
+    "115": {
+      "source": 7271
+    },
+    "116": {
+      "source": 6689
+    },
+    "span108": {
+      "bills": 42920,
+      "named": 579,
+      "new_named": 521,
+      "no_week": 175,
+      "old_named": 58,
+      "selected": 43095,
+      "type_changed": 0,
+      "weeks": 2570147
+    },
+    "span108/108": {
+      "bills": 4738,
+      "named": 0,
+      "new_named": 0,
+      "no_week": 16,
+      "old_named": 0,
+      "selected": 4754,
+      "type_changed": 0,
+      "weeks": 310576
+    },
+    "span108/109": {
+      "bills": 5485,
+      "named": 0,
+      "new_named": 0,
+      "no_week": 38,
+      "old_named": 0,
+      "selected": 5523,
+      "type_changed": 0,
+      "weeks": 336988
+    },
+    "span108/110": {
+      "bills": 5719,
+      "named": 0,
+      "new_named": 0,
+      "no_week": 29,
+      "old_named": 0,
+      "selected": 5748,
+      "type_changed": 0,
+      "weeks": 334977
+    },
+    "span108/111": {
+      "bills": 5429,
+      "named": 17,
+      "new_named": 17,
+      "no_week": 31,
+      "old_named": 0,
+      "selected": 5460,
+      "type_changed": 0,
+      "weeks": 335427
+    },
+    "span108/112": {
+      "bills": 5199,
+      "named": 28,
+      "new_named": 28,
+      "no_week": 16,
+      "old_named": 0,
+      "selected": 5215,
+      "type_changed": 0,
+      "weeks": 287531
+    },
+    "span108/113": {
+      "bills": 3671,
+      "named": 113,
+      "new_named": 113,
+      "no_week": 18,
+      "old_named": 0,
+      "selected": 3689,
+      "type_changed": 0,
+      "weeks": 225198
+    },
+    "span108/114": {
+      "bills": 3994,
+      "named": 162,
+      "new_named": 162,
+      "no_week": 16,
+      "old_named": 0,
+      "selected": 4010,
+      "type_changed": 0,
+      "weeks": 246371
+    },
+    "span108/115": {
+      "bills": 4094,
+      "named": 149,
+      "new_named": 114,
+      "no_week": 7,
+      "old_named": 35,
+      "selected": 4101,
+      "type_changed": 0,
+      "weeks": 238432
+    },
+    "span108/116": {
+      "bills": 4591,
+      "named": 110,
+      "new_named": 87,
+      "no_week": 4,
+      "old_named": 23,
+      "selected": 4595,
+      "type_changed": 0,
+      "weeks": 254647
+    },
+    "span115": {
+      "bills": 9835,
+      "named": 299,
+      "new_named": 230,
+      "no_week": 15,
+      "old_named": 69,
+      "selected": 9850,
+      "type_changed": 0,
+      "weeks": 574118
+    },
+    "span115/115": {
+      "bills": 5030,
+      "named": 186,
+      "new_named": 141,
+      "no_week": 11,
+      "old_named": 45,
+      "selected": 5041,
+      "type_changed": 0,
+      "weeks": 304395
+    },
+    "span115/116": {
+      "bills": 4805,
+      "named": 113,
+      "new_named": 89,
+      "no_week": 4,
+      "old_named": 24,
+      "selected": 4809,
+      "type_changed": 0,
+      "weeks": 269723
+    }
+  }
+}

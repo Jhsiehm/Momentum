@@ -25,6 +25,83 @@ SCORE_FIELDS = ('cohort', 'stage', 'group', 'level', 'train_n', 'train_events', 
                 'specific_minus_current', 'specific_minus_hierarchy')
 
 
+EXPANDED_REPORTS = {
+    '/api/stage-expanded': 'summary.json',
+    '/api/stage-expanded/weekly': 'weekly-summary.json',
+    '/api/stage-expanded/committees': 'committee-coverage.json',
+}
+
+
+def expanded_report(route):
+    """Read only the three fixed public research results. Never open a workspace store."""
+    name = EXPANDED_REPORTS[route]
+    source = ROOT / 'docs/operations/runs/2026-12-19-expanded-agenda' / name
+    report = json.loads(source.read_text(encoding='utf-8'))
+    if not isinstance(report, dict):
+        raise ValueError
+
+    def valid_counts(row):
+        return (isinstance(row, dict) and type(row.get('n')) is int
+                and type(row.get('events')) is int and 0 <= row['events'] <= row['n'])
+
+    if name == 'weekly-summary.json':
+        groups = {'all', 'named', 'old_named', 'new_named', 'no_notice', *(str(i) for i in range(8))}
+        if set(report) != {'119_unscored', '119', '118', '117'}:
+            raise ValueError
+        for term in report.values():
+            if not isinstance(term, dict) or set(term) != groups:
+                raise ValueError
+            for row in term.values():
+                if not valid_counts(row) or (row['n'] and not isinstance(row.get('arms'), dict)):
+                    raise ValueError
+            if term['all']['n'] and not isinstance(term['all'].get('pairs'), dict):
+                raise ValueError
+        return report
+    if report.get('version') != 'expanded-agenda-v2':
+        raise ValueError
+    seen = set()
+    if name == 'committee-coverage.json':
+        if not isinstance(report.get('panels'), list):
+            raise ValueError
+        counts = ('introduced', 'work_bills', 'hearings', 'markups', 'meetings', 'named_bills', 'old_named_bills')
+        for row in report['panels']:
+            if (not isinstance(row, dict) or row.get('chamber') not in ('House', 'Senate', 'Joint')
+                    or not isinstance(row.get('name'), str) or not isinstance(row.get('panel'), str)
+                    or row['panel'] in seen or any(type(row.get(k)) is not int or row[k] < 0 for k in counts)):
+                raise ValueError
+            seen.add(row['panel'])
+        return report
+    if (report.get('mode') != 'retrospective' or report.get('release_eligible') is not False
+            or not isinstance(report.get('cohorts'), list)):
+        raise ValueError
+    allowed = ('119_unscored', '119_repeat', '119', '118', '117', '114')
+    strict = source.with_name('strict.json')
+    if strict.exists():
+        supplement = json.loads(strict.read_text(encoding='utf-8'))
+        if (not isinstance(supplement, dict) or supplement.get('id') != '119_strict'
+                or set(supplement) != {'id', 'bills', 'cases', 'stages'}
+                or any(type(supplement[k]) is not int or supplement[k] < 0 for k in ('bills', 'cases'))):
+            raise ValueError
+        report['cohorts'].append(supplement)
+        allowed += ('119_strict',)
+    for group in report['cohorts']:
+        if (not isinstance(group, dict) or group.get('id') not in allowed
+                or group['id'] in seen or not isinstance(group.get('stages'), list)):
+            raise ValueError
+        seen.add(group['id'])
+        used = set()
+        for row in group['stages']:
+            if not valid_counts(row):
+                raise ValueError
+            stage = row.get('id')
+            days = 90 if stage in STAGE_TARGETS else 14 if stage in ('short_intro', 'short_committee') else None
+            if (not days or row.get('days') != days or stage in used
+                    or not isinstance(row.get('arms'), dict) or not isinstance(row.get('contrasts'), dict)):
+                raise ValueError
+            used.add(stage)
+    return report
+
+
 def category_scores(path, cohort, stage, group):
     with path.open(newline='', encoding='utf-8') as stream:
         records = csv.reader(stream, delimiter='\t', strict=True)
@@ -209,6 +286,14 @@ class Handler(BaseHTTPRequestHandler):
                     self.respond({'error': 'The saved category scores are unavailable.'}, 404)
                 except (ValueError, OSError, csv.Error):
                     self.respond({'error': 'The saved category scores could not be read.'}, 503)
+                return
+            if path in EXPANDED_REPORTS:
+                try:
+                    self.respond(expanded_report(path))
+                except FileNotFoundError:
+                    self.respond({'error': 'The expanded agenda report is unavailable in this checkout.'}, 404)
+                except (ValueError, OSError):
+                    self.respond({'error': 'The saved expanded agenda report could not be read.'}, 503)
                 return
             if path == '/api/stage-agenda/weekly':
                 summary = ROOT / 'docs/operations/runs/2026-12-19-stage-agenda/weekly-summary.json'
@@ -469,7 +554,8 @@ class Handler(BaseHTTPRequestHandler):
         store = None
         try:
             path, args, dataset, cutoff = self.context()
-            if path in ('/api/stage-backtest', '/api/stage-categories', '/api/stage-hierarchy', '/api/stage-priority',
+            if path in EXPANDED_REPORTS or path in (
+                        '/api/stage-backtest', '/api/stage-categories', '/api/stage-hierarchy', '/api/stage-priority',
                         '/api/stage-agenda', '/api/stage-agenda/weekly',
                         '/api/stage-hierarchy/categories', '/api/stage-hierarchy/mentions'):
                 self.respond({'error': 'This historical report is read-only.'}, 405)

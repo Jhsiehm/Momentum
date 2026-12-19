@@ -1,0 +1,8 @@
+{
+  "forecast_lock": "26714a11c54c79c95e92576f0d59a8fe9180cdf5761d6ae432a4a1c42c1eea08",
+  "scores": {
+    "data/expanded-20261219/weekly/results/cases.tsv": "dea2091ae5c06419b98089ed0e108b74b4de540de204e6b6a09334f124a51de1",
+    "data/expanded-20261219/weekly/results/selected.json": "7c61ebcc5d1e3256a9fc4f37a7c03a1fa161e74579d7b3fb16e2275905b4d2bb",
+    "data/expanded-20261219/weekly/results/summary.json": "7322d22e5d030b31a1a42723661e0e826d4f7d6045490abb218c4077f6940061"
+  }
+}

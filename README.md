@@ -6,6 +6,8 @@ Momentum brings official-source imports, bill collections, research conversation
 
 ## Current research priority
 
+Open **More tools → Stage backtest → Expanded committee coverage and longer training history** to explore [12 Congresses and 57 committee bodies](docs/operations/runs/2026-12-19-expanded-agenda.md). Expanded schedules helped predict next-week committee work. Two 90-day passage comparisons met the improvement rule in the combined 119th sample. [First-time test bills had no observed passages in those windows](docs/operations/runs/2026-12-19-expanded-agenda/populations.md), so the study does not establish better passage forecasts on new bills. Live models are unchanged.
+
 Open **More tools → Stage backtest → Committee agendas, party margins and elections** for the [date-held Docker comparison](docs/operations/runs/2026-12-19-stage-agenda.md). No stage met the 2% improvement rule. In the [weekly test](docs/operations/runs/2026-12-19-stage-agenda/weekly.md), notices naming bills reduced error in forecasting next-week committee activity. They covered just 511 of 1,240,690 test weeks. Live forecasts remain unchanged.
 
 Open **More tools → Stage backtest → Priority, scheduling and coalition results** for the [priority comparison](docs/operations/runs/2026-12-19-stage-priority.md). Neither expanded model cleared the improvement threshold on new bill families. Most of the early scheduling gain came from a handful of bills handled together. The [study register](docs/research/STAGE_STUDIES.md) links the methods, paired results, error reviews, numerical exceptions and next hypotheses. Live forecasts are unchanged.

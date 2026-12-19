@@ -2,6 +2,12 @@
 
 Record each meaningful work batch with its date, changes, validation, and remaining work. Detailed research receipts remain in `docs/operations/`.
 
+## 2026-12-19 — Scored, replayed and surfaced expanded agendas
+
+- After registration 9f44d43 reached GitHub, ran 165 fits in chronological Docker phases. [Full results](operations/runs/2026-12-19-expanded-agenda.md) cover 150,565 windows on 46,971 bills. Two combined 119th passage screens passed. No first-time screen passed. The [post-score exclusion audit](operations/runs/2026-12-19-expanded-agenda/populations.md) found no first-time positives for those passage tests. Results remain retrospective and live predictions are unchanged.
+- The [weekly study](operations/runs/2026-12-19-expanded-agenda/weekly.md) reduced probability loss 10.37% versus frozen v1 on first-time bill IDs but missed 338 of 383 events. Wider scheduling coverage helped more than older training in this test. Consecutive future intake, calibration and publication history remain unresolved.
+- Independently checked 1,155,904 stage probabilities and 2,215,795 held bill-weeks. Reconstructed all 33 stage forecast streams using public files. Reviewed 88 of 132 stage error slots and all eight weekly slots. The [read-only view](operations/runs/2026-12-19-expanded-agenda/ui-qa.md) passed desktop and mobile checks. The host ran 1,252 tests with one missing-pilot skip and 21 synthetic matrix warnings. All 147 focused tests passed in ordinary and optimized Docker with runtime warnings fatal.
+
 ## 2026-12-19 — Expanded committee and control study design
 
 - Prepared [expanded-agenda-v2](research/EXPANDED_AGENDA_20261219.md) on 144,388 H.R. and S. records from 108–119. Extended committee histories, House and Senate scheduling, daily party-control measures and matched comparisons of historical span, calendar source and chamber margins. The [weekly test](operations/runs/2026-12-19-expanded-agenda/weekly-protocol.md) separately evaluates committee work in the following week.

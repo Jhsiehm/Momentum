@@ -19,7 +19,7 @@ class StageBacktestHTTPTests(unittest.TestCase):
         self.addCleanup(tmp.cleanup)
         root = Path(tmp.name).resolve()
         (root / 'web').mkdir()
-        for asset in ('index.html', 'stage-backtest.js', 'stage-priority.js', 'stage-agenda.js'):
+        for asset in ('index.html', 'stage-backtest.js', 'stage-priority.js', 'stage-agenda.js', 'stage-expanded.js'):
             (root / 'web' / asset).write_bytes((server.ROOT / 'web' / asset).read_bytes())
         self.path = root / 'docs/operations/runs/2026-12-18-stage-backtest/summary.json'
         self.path.parent.mkdir(parents=True)
@@ -117,10 +117,86 @@ class StageBacktestHTTPTests(unittest.TestCase):
             self.assertIn('createStageBacktest', content)
             self.assertIn('stage-priority.js', content)
             self.assertIn('stage-agenda.js', content)
+            self.assertIn('stage-expanded.js', content)
+        with urlopen(self.url + '/stage-expanded.js', timeout=5) as response:
+            self.assertIn('expandedComparison', response.read().decode())
         with urlopen(self.url + '/stage-agenda.js', timeout=5) as response:
             self.assertIn('agendaComparison', response.read().decode())
         with urlopen(self.url + '/stage-priority.js', timeout=5) as response:
             self.assertIn('priorityComparison', response.read().decode())
+
+    def test_expanded_fixed_routes_and_schema(self):
+        base = self.path.parent.parent / '2026-12-19-expanded-agenda'
+        base.mkdir()
+        (base / 'private.json').write_text('{"secret":true}')
+        stage = dict(id='intro_next', days=90, n=15, events=2, arms={}, contrasts={})
+        group = dict(id='119_unscored', stages=[stage, dict(stage, id='short_committee', days=14)])
+        stage_report = dict(version='expanded-agenda-v2', mode='retrospective', release_eligible=False,
+                            cohorts=[group, dict(group, id='114')])
+        groups = ('all', 'named', 'old_named', 'new_named', 'no_notice', *map(str, range(8)))
+        weekly = {k: {g: dict(n=7, events=4, arms={}, pairs={}) for g in groups}
+                  for k in ('117', '118', '119', '119_unscored')}
+        panel = dict(panel='hsif00', name='Energy and Commerce', chamber='House', introduced=5,
+                     work_bills=4, hearings=3, markups=2, meetings=3, named_bills=5, old_named_bills=2)
+        coverage = dict(version='expanded-agenda-v2', panels=[panel])
+        for suffix, filename, report, bad in [
+                ('', 'summary.json', stage_report, [
+                    dict(stage_report, mode='live'), dict(stage_report, release_eligible=True),
+                    dict(stage_report, version='new'), dict(stage_report, cohorts=[group, group]),
+                    dict(stage_report, cohorts=[dict(group, stages=[stage, stage])]),
+                    dict(stage_report, cohorts=[dict(group, stages=[dict(stage, days=14)])]),
+                    dict(stage_report, cohorts=[dict(group, id='new')]),
+                    dict(stage_report, cohorts=[dict(group, stages=[dict(stage, events=16)])])]),
+                ('/weekly', 'weekly-summary.json', weekly, [
+                    dict(weekly, extra={}), dict(weekly, **{'117': {}}),
+                    dict(weekly, **{'117': dict(weekly['117'], all=dict(n=1, events=2))})]),
+                ('/committees', 'committee-coverage.json', coverage, [
+                    dict(coverage, panels=[panel, panel]), dict(coverage, panels=[dict(panel, meetings=-1)]),
+                    dict(coverage, panels=[dict(panel, chamber='unknown')]), dict(coverage, version='other')])]:
+            url = self.url + '/api/stage-expanded' + suffix
+            path = base / filename
+            for request, status in [(url, 404), (Request(url, data=b'{}'), 405)]:
+                with self.subTest(suffix=suffix, status=status), self.assertRaises(HTTPError) as error:
+                    urlopen(request, timeout=5)
+                self.assertEqual(error.exception.code, status)
+            path.write_text(json.dumps(report))
+            with urlopen(url + '?file=private.json&dataset=official', timeout=5) as response:
+                self.assertEqual(response.headers['Cache-Control'], 'no-store')
+                self.assertEqual(json.load(response), report)
+            for wrong in [None, [], *bad]:
+                path.write_text(json.dumps(wrong))
+                with self.subTest(suffix=suffix, wrong=wrong), self.assertRaises(HTTPError) as error:
+                    urlopen(url, timeout=5)
+                self.assertEqual(error.exception.code, 503)
+                self.assertNotIn(str(path), error.exception.read().decode())
+
+    def test_expanded_strict_is_optional_and_guarded(self):
+        base = self.path.parent.parent / '2026-12-19-expanded-agenda'
+        base.mkdir()
+        url = self.url + '/api/stage-expanded'
+        stage = dict(id='intro', days=90, n=1, events=0, arms={}, contrasts={})
+        group = dict(id='119_unscored', bills=1, cases=1, stages=[stage])
+        strict = dict(group, id='119_strict')
+        summary = dict(version='expanded-agenda-v2', mode='retrospective', release_eligible=False,
+                       cohorts=[group])
+        source, extra = base / 'summary.json', base / 'strict.json'
+        source.write_text(json.dumps(summary))
+        with urlopen(url, timeout=5) as res:
+            self.assertEqual(json.load(res), summary)
+        extra.write_text(json.dumps(strict))
+        with urlopen(url + '?extra=other.json', timeout=5) as res:
+            self.assertEqual(json.load(res), dict(summary, cohorts=[group, strict]))
+        self.assertEqual(json.loads(source.read_text()), summary)
+        for wrong in [None, dict(strict, id='119'), dict(strict, private='unrelated'),
+                      dict(strict, cases=-1), dict(strict, stages=[stage, stage]), dict(strict, stages=None),
+                      dict(strict, stages=[dict(stage, days=14)])]:
+            extra.write_text(json.dumps(wrong))
+            with self.subTest(wrong=wrong), self.assertRaises(HTTPError) as error:
+                urlopen(url, timeout=5)
+            self.assertEqual(error.exception.code, 503)
+        extra.unlink()
+        with urlopen(url, timeout=5) as res:
+            self.assertEqual(json.load(res), summary)
 
     def test_priority_report_is_read_only_and_checks_cohort_windows(self):
         url = self.url + '/api/stage-priority'

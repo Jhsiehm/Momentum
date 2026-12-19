@@ -1,11 +1,12 @@
 # Legislative advancement studies
 
-Momentum studies two distinct questions. Does a bill reach its next milestone within a fixed time, and can a forecast made before that milestone improve on a baseline? Start with the [latest paired results](../operations/runs/2026-12-19-stage-agenda/comparisons.md). In Momentum, open **More tools → Stage backtest → Committee agendas, party margins and elections**. This research has no effect on live forecasts or release gates.
+Momentum studies two distinct questions. Does a bill reach its next milestone within a fixed time, and can a forecast made before that milestone improve on a baseline? Start with the [latest paired results](../operations/runs/2026-12-19-expanded-agenda/comparisons.md). In Momentum, open **More tools → Stage backtest → Expanded committee coverage and longer training history**. This research has no effect on live forecasts or release gates.
 
 ## Study register
 
 | Date | Study and method | Main evidence | Decision |
 |---|---|---|---|
+| 2026-12-19 | [Expanded committee reach and 108–119 history](EXPANDED_AGENDA_20261219.md) · 165 stage fits and six weekly estimates | [Run](../operations/runs/2026-12-19-expanded-agenda.md) · [150,565 windows](../operations/runs/2026-12-19-expanded-agenda/comparisons.md) · [Selection](../operations/runs/2026-12-19-expanded-agenda/populations.md) · [Weekly](../operations/runs/2026-12-19-expanded-agenda/weekly.md) | Keep research-only. Test on an outcome-independent future intake. |
 | 2026-12-19 | [Committee agendas and political context](STAGE_AGENDA_20261219.md) · whole meeting dates held together | [Run](../operations/runs/2026-12-19-stage-agenda.md) · [104,105 windows](../operations/runs/2026-12-19-stage-agenda/comparisons.md) · [Weekly study](../operations/runs/2026-12-19-stage-agenda/weekly.md) · [Replay](../operations/runs/2026-12-19-stage-agenda/replay.md) | No 2% stage screen passed. Collect more weekly notices and train on narrower party margins before retesting. |
 | 2026-12-19 | [Priority and timing](STAGE_PRIORITY_20261219.md) · ten arms, six groups, 90 and 14 days | [Run](../operations/runs/2026-12-19-stage-priority.md) · [104,129 paired windows](../operations/runs/2026-12-19-stage-priority/comparisons.md) · [Errors](../operations/runs/2026-12-19-stage-priority/errors.md) · [Audit exceptions](../operations/runs/2026-12-19-stage-priority/review-continuation.json) | No practical gain established on new families. Recheck scheduling by date and origin chamber. |
 | 2026-12-19 | [Policy hierarchy](STAGE_HIERARCHY_20261219.md) · partially pooled policy, bill mechanism and title detail | [Run](../operations/runs/2026-12-19-stage-hierarchy.md) · [Topic and text evidence](../operations/runs/2026-12-19-stage-hierarchy/topics.md) | No new-family target cleared the practical gain requirement. |
@@ -13,7 +14,13 @@ Momentum studies two distinct questions. Does a bill reach its next milestone wi
 | 2026-12-18 | [Stage baselines](STAGE_PROXY_BACKTEST_V1.md) · later-Congress replay and refitted omissions | [Run](../operations/runs/2026-12-18-stage-backtest.md) · [Comparisons](../operations/runs/2026-12-18-stage-backtest/comparisons.md) | The full stage model remains the main research comparator. |
 | 2026-12-18 | [Historical stages and member records](../operations/runs/2026-12-18-stage-trends.md) | [Case inventory](../operations/runs/2026-12-18-stage-cases/README.md) · [Passage audit](../operations/runs/2026-12-18-passage-performance-audit.md) | Descriptive estimates and eligibility checks. No prospective paired passage accuracy established. |
 
-## After the agenda study
+## After the expanded agenda study
+
+1. **Resolve selection first.** In the 119th, all 130 scored 90-day introduction-to-passage events were on previously tested IDs. Freeze consecutive future intake before outcomes, include unresolved bills through maturity, and report whole cohorts separately from new families.
+2. **Check calibration and recall.** The 119th first-time committee-week estimates expected about 888 events against 383 observed. Compare a predeclared prior for rare hearing and markup groups with the locked weekly model on new weeks. Evaluate recall at a fixed review capacity alongside probability error.
+3. **Close source gaps.** A deterministic audit of 80 excluded House meetings recovered four missed bill links in one hearing. Archive first postings, changes and cancellations across all meeting titles. Separate mixed Senate business sessions from individual hearings. Collect earlier narrow majorities with equivalent metadata before interpreting control effects.
+
+## Earlier recommendations after the first agenda study
 
 1. **Expand the weekly notice sample.** Capture first publications, cancellations and revisions with timestamps across additional House panels. Separate business session items from adjacent hearings. Evaluate calibration and event recall on later, wholly unseen weeks before proposing an alert.
 2. **Check the training range before fitting political variables.** Every [held House margin](../operations/runs/2026-12-19-stage-agenda/margin-support.tsv) fell outside its training range. Bring in narrow and tied historical Congresses and predefine a fallback for unsupported conditions. Include full Senate primary schedules and candidacy records before drawing individual conclusions.

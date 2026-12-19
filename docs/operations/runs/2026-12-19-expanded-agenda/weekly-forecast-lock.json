@@ -1,0 +1,13 @@
+{
+  "fitted": {
+    "data/expanded-20261219/weekly/model/model.tsv": "2c737b00d2255aaa5c1cdcfe8958fdde644008cc1506cca95fa73d58144d9821",
+    "docs/operations/runs/2026-12-19-stage-agenda/weekly-model.tsv": "21672a76307949eeebed60f6c2d0578127b7bf7dbcaeaedfffe8580844badbc8"
+  },
+  "forecasts": {
+    "data/expanded-20261219/weekly/predictions/forecasts.tsv": "7ff453176143ab574212a660f949af919bb27bb6ac6f96de3da823d4e6d75be2"
+  },
+  "main": "63f72e7e33408cbf980773b308408183e758547f3e528d2a5fdaf01a1cbe5b6d",
+  "pushed": "9f44d43c03fca5b3e912ee3cab01f8fc774fb0f8",
+  "utc": "2026-12-19T07:15:42.519606+00:00",
+  "weekly": "952e249f271b21457c97b4f49cc52194fe026dca02c852c212842ca877ae0e40"
+}

@@ -1,0 +1,509 @@
+{
+  "dates": {
+    "early": {
+      "first": "2003-01-07",
+      "last": "2014-12-16",
+      "n": 2926
+    },
+    "final": {
+      "first": "2025-01-03",
+      "last": "2026-12-14",
+      "n": 562
+    },
+    "past": {
+      "first": "2015-01-06",
+      "last": "2016-12-13",
+      "n": 485
+    },
+    "rolling": {
+      "first": "2003-01-07",
+      "last": "2024-12-19",
+      "n": 5656
+    },
+    "static": {
+      "first": "2003-01-07",
+      "last": "2020-12-18",
+      "n": 4535
+    },
+    "test": {
+      "first": "2021-01-04",
+      "last": "2026-12-14",
+      "n": 1699
+    }
+  },
+  "families": {
+    "early": 30100,
+    "final": 11300,
+    "past": 6373,
+    "rolling": 55287,
+    "static": 44375,
+    "test": 22668
+  },
+  "gaps": {
+    "outside_bill_life": 1
+  },
+  "rows": {
+    "early/committee": {
+      "n": 5127,
+      "named": 6,
+      "old_named": 0,
+      "old_panel": 0,
+      "panel": 405
+    },
+    "early/committee_next": {
+      "n": 5122,
+      "named": 6,
+      "old_named": 0,
+      "old_panel": 0,
+      "panel": 405
+    },
+    "early/day30": {
+      "n": 28030,
+      "named": 13,
+      "old_named": 0,
+      "old_panel": 0,
+      "panel": 970
+    },
+    "early/first": {
+      "n": 3430,
+      "named": 0,
+      "old_named": 0,
+      "old_panel": 0,
+      "panel": 119
+    },
+    "early/floor": {
+      "n": 601,
+      "named": 0,
+      "old_named": 0,
+      "old_panel": 0,
+      "panel": 6
+    },
+    "early/intro": {
+      "n": 29486,
+      "named": 0,
+      "old_named": 0,
+      "old_panel": 0,
+      "panel": 1101
+    },
+    "early/intro_next": {
+      "n": 29355,
+      "named": 0,
+      "old_named": 0,
+      "old_panel": 0,
+      "panel": 1096
+    },
+    "early/resolve": {
+      "n": 261,
+      "named": 0,
+      "old_named": 0,
+      "old_panel": 0,
+      "panel": 18
+    },
+    "early/second": {
+      "n": 1567,
+      "named": 0,
+      "old_named": 0,
+      "old_panel": 0,
+      "panel": 96
+    },
+    "early/short_committee": {
+      "n": 5151,
+      "named": 6,
+      "old_named": 0,
+      "old_panel": 0,
+      "panel": 405
+    },
+    "early/short_intro": {
+      "n": 29861,
+      "named": 0,
+      "old_named": 0,
+      "old_panel": 0,
+      "panel": 1100
+    },
+    "final/committee": {
+      "n": 1299,
+      "named": 6,
+      "old_named": 0,
+      "old_panel": 128,
+      "panel": 244
+    },
+    "final/committee_next": {
+      "n": 1299,
+      "named": 6,
+      "old_named": 0,
+      "old_panel": 128,
+      "panel": 244
+    },
+    "final/day30": {
+      "n": 12826,
+      "named": 19,
+      "old_named": 4,
+      "old_panel": 851,
+      "panel": 1423
+    },
+    "final/first": {
+      "n": 326,
+      "named": 0,
+      "old_named": 0,
+      "old_panel": 24,
+      "panel": 65
+    },
+    "final/floor": {
+      "n": 40,
+      "named": 0,
+      "old_named": 0,
+      "old_panel": 4,
+      "panel": 7
+    },
+    "final/intro": {
+      "n": 13115,
+      "named": 0,
+      "old_named": 0,
+      "old_panel": 986,
+      "panel": 1628
+    },
+    "final/intro_next": {
+      "n": 13092,
+      "named": 0,
+      "old_named": 0,
+      "old_panel": 985,
+      "panel": 1626
+    },
+    "final/resolve": {
+      "n": 5,
+      "named": 0,
+      "old_named": 0,
+      "old_panel": 0,
+      "panel": 0
+    },
+    "final/second": {
+      "n": 33,
+      "named": 0,
+      "old_named": 0,
+      "old_panel": 2,
+      "panel": 3
+    },
+    "final/short_committee": {
+      "n": 82,
+      "named": 0,
+      "old_named": 0,
+      "old_panel": 1,
+      "panel": 2
+    },
+    "final/short_intro": {
+      "n": 1019,
+      "named": 0,
+      "old_named": 0,
+      "old_panel": 37,
+      "panel": 74
+    },
+    "past/committee": {
+      "n": 1478,
+      "named": 2,
+      "old_named": 0,
+      "old_panel": 0,
+      "panel": 235
+    },
+    "past/committee_next": {
+      "n": 1478,
+      "named": 2,
+      "old_named": 0,
+      "old_panel": 0,
+      "panel": 235
+    },
+    "past/day30": {
+      "n": 7153,
+      "named": 21,
+      "old_named": 0,
+      "old_panel": 0,
+      "panel": 1062
+    },
+    "past/first": {
+      "n": 750,
+      "named": 0,
+      "old_named": 0,
+      "old_panel": 0,
+      "panel": 109
+    },
+    "past/floor": {
+      "n": 67,
+      "named": 0,
+      "old_named": 0,
+      "old_panel": 0,
+      "panel": 20
+    },
+    "past/intro": {
+      "n": 7742,
+      "named": 0,
+      "old_named": 0,
+      "old_panel": 0,
+      "panel": 1054
+    },
+    "past/intro_next": {
+      "n": 7699,
+      "named": 0,
+      "old_named": 0,
+      "old_panel": 0,
+      "panel": 1052
+    },
+    "past/resolve": {
+      "n": 43,
+      "named": 0,
+      "old_named": 0,
+      "old_panel": 0,
+      "panel": 7
+    },
+    "past/second": {
+      "n": 222,
+      "named": 0,
+      "old_named": 0,
+      "old_panel": 0,
+      "panel": 33
+    },
+    "past/short_committee": {
+      "n": 114,
+      "named": 0,
+      "old_named": 0,
+      "old_panel": 0,
+      "panel": 7
+    },
+    "past/short_intro": {
+      "n": 713,
+      "named": 0,
+      "old_named": 0,
+      "old_panel": 0,
+      "panel": 33
+    },
+    "rolling/committee": {
+      "n": 10306,
+      "named": 18,
+      "old_named": 1,
+      "old_panel": 350,
+      "panel": 1215
+    },
+    "rolling/committee_next": {
+      "n": 10301,
+      "named": 18,
+      "old_named": 1,
+      "old_panel": 350,
+      "panel": 1215
+    },
+    "rolling/day30": {
+      "n": 51240,
+      "named": 50,
+      "old_named": 7,
+      "old_panel": 1206,
+      "panel": 3956
+    },
+    "rolling/first": {
+      "n": 6312,
+      "named": 0,
+      "old_named": 0,
+      "old_panel": 153,
+      "panel": 667
+    },
+    "rolling/floor": {
+      "n": 1075,
+      "named": 0,
+      "old_named": 0,
+      "old_panel": 19,
+      "panel": 116
+    },
+    "rolling/intro": {
+      "n": 53769,
+      "named": 0,
+      "old_named": 0,
+      "old_panel": 1256,
+      "panel": 4258
+    },
+    "rolling/intro_next": {
+      "n": 53587,
+      "named": 0,
+      "old_named": 0,
+      "old_panel": 1251,
+      "panel": 4245
+    },
+    "rolling/resolve": {
+      "n": 411,
+      "named": 0,
+      "old_named": 0,
+      "old_panel": 9,
+      "panel": 48
+    },
+    "rolling/second": {
+      "n": 2391,
+      "named": 0,
+      "old_named": 0,
+      "old_panel": 51,
+      "panel": 230
+    },
+    "rolling/short_committee": {
+      "n": 9198,
+      "named": 17,
+      "old_named": 1,
+      "old_panel": 271,
+      "panel": 1076
+    },
+    "rolling/short_intro": {
+      "n": 48157,
+      "named": 0,
+      "old_named": 0,
+      "old_panel": 822,
+      "panel": 3366
+    },
+    "static/committee": {
+      "n": 8362,
+      "named": 17,
+      "old_named": 1,
+      "old_panel": 210,
+      "panel": 966
+    },
+    "static/committee_next": {
+      "n": 8357,
+      "named": 17,
+      "old_named": 1,
+      "old_panel": 210,
+      "panel": 966
+    },
+    "static/day30": {
+      "n": 41203,
+      "named": 38,
+      "old_named": 5,
+      "old_panel": 623,
+      "panel": 2799
+    },
+    "static/first": {
+      "n": 5339,
+      "named": 0,
+      "old_named": 0,
+      "old_panel": 95,
+      "panel": 486
+    },
+    "static/floor": {
+      "n": 799,
+      "named": 0,
+      "old_named": 0,
+      "old_panel": 3,
+      "panel": 41
+    },
+    "static/intro": {
+      "n": 43267,
+      "named": 0,
+      "old_named": 0,
+      "old_panel": 660,
+      "panel": 3000
+    },
+    "static/intro_next": {
+      "n": 43095,
+      "named": 0,
+      "old_named": 0,
+      "old_panel": 658,
+      "panel": 2990
+    },
+    "static/resolve": {
+      "n": 374,
+      "named": 0,
+      "old_named": 0,
+      "old_panel": 6,
+      "panel": 42
+    },
+    "static/second": {
+      "n": 2144,
+      "named": 0,
+      "old_named": 0,
+      "old_panel": 33,
+      "panel": 197
+    },
+    "static/short_committee": {
+      "n": 8429,
+      "named": 16,
+      "old_named": 1,
+      "old_panel": 210,
+      "panel": 967
+    },
+    "static/short_intro": {
+      "n": 44076,
+      "named": 0,
+      "old_named": 0,
+      "old_panel": 664,
+      "panel": 2998
+    },
+    "test/committee": {
+      "n": 4422,
+      "named": 7,
+      "old_named": 0,
+      "old_panel": 350,
+      "panel": 657
+    },
+    "test/committee_next": {
+      "n": 4422,
+      "named": 7,
+      "old_named": 0,
+      "old_panel": 350,
+      "panel": 657
+    },
+    "test/day30": {
+      "n": 34553,
+      "named": 43,
+      "old_named": 10,
+      "old_panel": 2230,
+      "panel": 4003
+    },
+    "test/first": {
+      "n": 1573,
+      "named": 0,
+      "old_named": 0,
+      "old_panel": 112,
+      "panel": 305
+    },
+    "test/floor": {
+      "n": 392,
+      "named": 0,
+      "old_named": 0,
+      "old_panel": 30,
+      "panel": 102
+    },
+    "test/intro": {
+      "n": 36334,
+      "named": 0,
+      "old_named": 0,
+      "old_panel": 2343,
+      "panel": 4365
+    },
+    "test/intro_next": {
+      "n": 36229,
+      "named": 0,
+      "old_named": 0,
+      "old_panel": 2338,
+      "panel": 4350
+    },
+    "test/resolve": {
+      "n": 39,
+      "named": 0,
+      "old_named": 0,
+      "old_panel": 3,
+      "panel": 5
+    },
+    "test/second": {
+      "n": 277,
+      "named": 0,
+      "old_named": 0,
+      "old_panel": 18,
+      "panel": 33
+    },
+    "test/short_committee": {
+      "n": 481,
+      "named": 0,
+      "old_named": 0,
+      "old_panel": 33,
+      "panel": 53
+    },
+    "test/short_intro": {
+      "n": 4384,
+      "named": 0,
+      "old_named": 0,
+      "old_panel": 118,
+      "panel": 299
+    }
+  }
+}

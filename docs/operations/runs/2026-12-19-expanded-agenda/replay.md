@@ -79,3 +79,24 @@ done
 ### Structural checks on source exports
 
 A standard Git whitespace check flags the last tab of 11,333 unselected [catalog](house/catalog.tsv) records and 25 [event](house/events.tsv) records without XML. Those tabs encode empty final fields in the captured TSV format. The files were preserved as hashed. Direct TSV parsing verified exactly five columns on each of 15,318 catalog lines and twelve on each of 3,985 event lines, including the headers. Validation of the remaining staged diff used the standard whitespace check.
+## Recorded execution
+
+All times are UTC on December 19, 2026. The [early fit](early-start.json) started at 07:15:39 and locked at 07:16:33. The [static fit](static-start.json) started at 07:16:36 and locked at 07:18:15. The [rolling fit](rolling-start.json) started at 07:18:18 and locked at 07:19:23. [Scores](score-lock.json) locked at 07:19:48. The [separate reviewer](independent-replay.json) completed at 07:24:34. The three [published forecast streams per target](stream-replay.json) reconstruct the original order and exact prediction bytes.
+
+The [public stage replay](public-replay.json) ran with repository scripts and documentation mounted read-only. The [weekly public replay](weekly-public-replay.json) also ran without private sources. Both checks succeeded. See [weekly reproduction](weekly.md) for command details and the [post-score selection diagnosis](populations.md) for its separate command.
+
+## Regression commands
+
+The full suite ran on the host and the focused suite in Docker in both modes. The project virtual environment emitted 21 runtime warnings during synthetic matrix tests. It skipped one test with an unavailable local pilot. Both focused Docker runs treated runtime warnings as errors. The host-side logging wrapper initially attempted to assign zsh's read-only status variable after a passing synthetic run. The command was repeated with ordinary exit-status handling. No real fit or score was repeated.
+
+```sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 .venv/bin/python -B -m unittest discover -s tests -v
+node --input-type=module --check < web/stage-expanded.js
+node --input-type=module --check < web/stage-backtest.js
+set -e
+for opt in '' '-O'; do
+docker run --rm --network none --read-only --tmpfs /tmp:rw,noexec,size=128m -v "$PWD/engine:/study/engine:ro" -v "$PWD/tests:/study/tests:ro" -v "$PWD/scripts:/study/scripts:ro" -v "$PWD/web:/study/web:ro" -v "$PWD/docs:/study/docs:ro" sha256:aa4a57ef3b8da39798138f4140e95cd2058cb1e0b02f0f6482c17b1a33dbd515 ${opt:+$opt} -W error::RuntimeWarning -m unittest $(find tests -name "test_*expanded*.py" | sort | sed -e "s|/|.|g" -e "s|.py$||") tests.test_diagnose_agenda_margins tests.test_report_stage_agenda tests.test_agenda_actions tests.test_agenda_context tests.test_agenda_house tests.test_agenda_weekly tests.test_stage_agenda tests.test_review_stage_agenda tests.test_stage_priority tests.test_stage_backtest_http tests.test_review_stage_priority tests.test_stage_priority_errors tests.test_review_priority_boundaries tests.test_stage_hierarchy -q
+done
+```
+
+The [Momentum UI checks](ui-qa.md) used loopback fixtures with the actual published research files and checked the prior study for regressions.
