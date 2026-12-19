@@ -2,6 +2,12 @@
 
 Record each meaningful work batch with its date, changes, validation, and remaining work. Detailed research receipts remain in `docs/operations/`.
 
+## 2026-12-19 — Registered the committee agenda comparison
+
+- Added the [agenda protocol](research/STAGE_AGENDA_20261219.md), [weekly supplement](operations/runs/2026-12-19-stage-agenda/weekly-protocol.md), source capture, date and family guards, isolated fit and score commands, independent checker and post-lock reporting. The main experiment tests three committee groups and two political groups. The supplement tests named notices against next-week committee action. Both preserve prior evidence and live release gates.
+- Synthetic checks passed in standard and optimized network-disabled Docker with runtime warnings fatal (45 tests each). Before fitting, review found and corrected Senate heading boundaries and indentation. Some mixed agendas name bills in business items before unrelated hearings. The event labels describe the agenda. House coverage is limited to Energy and Commerce and archived publication dates are imperfect.
+- This batch contains no real fitting or predictive result. The registrations bind the planned inputs, code and split. The pushed registration must precede the training, forecast locks, evaluation and no-fit audits.
+
 ## 2026-12-19 — Executed and audited the stage priority experiment
 
 - Ran [the registered comparison](operations/runs/2026-12-19-stage-priority.md) after pushing 8a1cc5b. All 92 fits finished once in Docker. The prediction lock preceded scoring. Evaluated 104,129 observations on 32,588 bills with no promotion or protected-evaluation change. Neither candidate cleared a new-family practical screen. A post-result review traced 98.36% of the new first-activity procedure gain to 13 records, including eleven House bills in two same-day referral groups.

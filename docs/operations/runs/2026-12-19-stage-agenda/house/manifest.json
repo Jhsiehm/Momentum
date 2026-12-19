@@ -1,0 +1,124 @@
+{
+  "bill_events": 1242,
+  "by_congress": {
+    "115": {
+      "bill_kinds": {
+        "hearing": 39,
+        "markup": 173
+      },
+      "bills": 122,
+      "events": 77,
+      "notices": 212,
+      "panel_kinds": {
+        "hearing": 40,
+        "markup": 31,
+        "other": 1
+      },
+      "panels": 72
+    },
+    "116": {
+      "bill_kinds": {
+        "hearing": 44,
+        "markup": 54
+      },
+      "bills": 95,
+      "events": 62,
+      "notices": 98,
+      "panel_kinds": {
+        "hearing": 28,
+        "markup": 10
+      },
+      "panels": 38
+    },
+    "117": {
+      "bill_kinds": {
+        "hearing": 173,
+        "markup": 115
+      },
+      "bills": 207,
+      "events": 36,
+      "notices": 288,
+      "panel_kinds": {
+        "hearing": 20,
+        "markup": 15
+      },
+      "panels": 35
+    },
+    "118": {
+      "bill_kinds": {
+        "hearing": 88,
+        "markup": 144,
+        "other": 25
+      },
+      "bills": 178,
+      "events": 96,
+      "notices": 257,
+      "panel_kinds": {
+        "hearing": 39,
+        "markup": 19,
+        "other": 12
+      },
+      "panels": 70
+    },
+    "119": {
+      "bill_kinds": {
+        "hearing": 93,
+        "markup": 284,
+        "other": 10
+      },
+      "bills": 259,
+      "events": 72,
+      "notices": 387,
+      "panel_kinds": {
+        "hearing": 26,
+        "markup": 33,
+        "other": 5
+      },
+      "panels": 64
+    }
+  },
+  "dates_without_event": [
+    "2024-06-27",
+    "2025-07-02",
+    "2026-07-21"
+  ],
+  "discovered": 343,
+  "distinct_bills": 861,
+  "document_count": 2332,
+  "document_reasons": {
+    "description_conflict": 2,
+    "eligible": 1242,
+    "no_advance_meeting": 472,
+    "no_direct_number": 438,
+    "outside_advance_window": 100,
+    "undated": 78
+  },
+  "entries": 806,
+  "event_reasons": {
+    "date_mismatch": 3,
+    "eligible": 275,
+    "outside_advance_window": 64,
+    "type_conflict": 1
+  },
+  "files": {
+    "documents.tsv": "7a550d4316b1b1455be2365de03f557c18b6a76dd3a18d633c8523e6de6bc9f3",
+    "events.tsv": "6421d7d543ae39ed56ed03ce10c14dd95b1337d660f9a9b76f8eace55bac05ce",
+    "notices.tsv": "060a7212e893a6849a29a10da04cc500fea451931826fa8e7f861b694b6122a8",
+    "panels.tsv": "690bc41188ccdd40e7781c6641909c075b46eb2be45e3546fc29d57bd43f582f",
+    "sources.json": "edad8fb9f7872ec48ea21b4a58d4bf66a72dae649bbf307ba5579d1b89f554e5"
+  },
+  "hashes": {
+    "documents.tsv": "7a550d4316b1b1455be2365de03f557c18b6a76dd3a18d633c8523e6de6bc9f3",
+    "events.tsv": "6421d7d543ae39ed56ed03ce10c14dd95b1337d660f9a9b76f8eace55bac05ce",
+    "notices.tsv": "060a7212e893a6849a29a10da04cc500fea451931826fa8e7f861b694b6122a8",
+    "panels.tsv": "690bc41188ccdd40e7781c6641909c075b46eb2be45e3546fc29d57bd43f582f",
+    "sources.json": "edad8fb9f7872ec48ea21b4a58d4bf66a72dae649bbf307ba5579d1b89f554e5"
+  },
+  "http_status": {
+    "200": 998
+  },
+  "published_panel_events": 279,
+  "selected_days": 230,
+  "source_count": 998,
+  "version": "ec-advance-v1"
+}
