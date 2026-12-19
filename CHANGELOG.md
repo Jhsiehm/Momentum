@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-19 — New-bill forecasts and weekly committee alerts
+
+- Added an [opt-in, append-only research ledger](docs/operations/runs/2026-12-19-committee-recall/freeze.md) for both chambers with full census scans, retries, frozen probabilities, local verification and an optional macOS login worker.
+- Added [weekly recall comparisons](docs/operations/runs/2026-12-19-committee-recall.md) to Stage backtest. The pooled candidate recovered two events and lost one in the primary 20-review queue. Higher recall at the 50% threshold required substantially more alerts. The baseline remains in place.
+
 ## 2026-12-19 — Committee calendars and longer training history
 
 - Added a [read-only stage comparison](docs/operations/runs/2026-12-19-expanded-agenda.md) with 11 targets, seven overlapping evaluation groups, calendar and family uncertainty, 57 parent bodies, and a separate [next-week committee test](docs/operations/runs/2026-12-19-expanded-agenda/weekly.md).

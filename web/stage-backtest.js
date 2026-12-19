@@ -2,6 +2,7 @@ import {icon} from './icons.js';
 import {priorityComparison} from './stage-priority.js';
 import {agendaComparison} from './stage-agenda.js';
 import {expandedComparison} from './stage-expanded.js';
+import {committeeRecall} from './committee-recall.js';
 
 const count = n => Number.isInteger(n) ? n.toLocaleString('en-US') : 'Unavailable';
 const decimal = (n, digits = 5) => Number.isFinite(n) ? n.toFixed(digits) : 'Unavailable';
@@ -550,11 +551,26 @@ export function createStageBacktest({api, $, esc, state, switchPage}) {
     root.innerHTML = `<div class="consumer-page research-page stage-backtest">
       <header class="consumer-heading"><div>
         <h1 tabindex="-1">Stage backtest</h1>
-        <p>Compare predictions over 90 or 14 days on reconstructed records. These retrospective tests leave live forecasts unchanged.</p>
+        <p>Compare committee activity and passage estimates over 7, 14 or 90 days. Retrospective tests leave live forecasts unchanged.</p>
       </div><div class="consumer-actions">
         <button type="button" class="secondary" id="show-original">Original study</button>
         <button type="button" class="secondary" id="show-categories">Policy and topics</button>
       </div></header>
+      <details class="research-tools" id="committee-recall">
+        <summary>Weekly committee alerts · recall, precision and review budgets</summary>
+        <div id="recall-results"></div>
+      </details>
+      <details class="research-tools" id="bill-freeze">
+        <summary>New bill estimates · local freeze ledger</summary>
+        <div class="hierarchy-heading"><h2>New bills from GovInfo</h2>
+          <button type="button" class="secondary" id="freeze-refresh">Refresh status</button></div>
+        <p>When enabled, the local service checks all newly seen H.R. and S. bills, including those
+        outside your watchlist. A separate research model uses the first usable XML, chamber, bill
+        age and time remaining in Congress. These estimates have no release approval.
+        Scheduled scans require a running service. Refreshing reads the ledger without starting a scan.</p>
+        <p id="freeze-status" role="status"></p>
+        <div id="freeze-records"></div>
+      </details>
       <details class="research-tools" id="stage-expanded">
         <summary>Expanded committee coverage and longer training history</summary><div></div>
       </details>
@@ -588,6 +604,7 @@ export function createStageBacktest({api, $, esc, state, switchPage}) {
       panel.scrollIntoView({block:'start'});
     };
     const studyTools = {api, $, esc, current, count, decimal, change, interval, table};
+    committeeRecall(studyTools);
     expandedComparison(studyTools);
     agendaComparison(studyTools);
     priorityComparison(studyTools);

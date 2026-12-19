@@ -91,3 +91,22 @@
 #stage-expanded #expanded-committees th small {color:var(--muted); display:block; font-weight:400}
 #stage-expanded #expanded-committees input {font-size:16px; min-height:44px}
 #stage-expanded #expanded-overview td:last-child {white-space:normal; min-width:116px; max-width:155px}
+
+/* Separate the historical alert study from the current official ledger. */
+:is(#committee-recall,#bill-freeze) {margin-bottom:14px; border-bottom:1px solid var(--line)}
+:is(#committee-recall,#bill-freeze) .hierarchy-heading {display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; margin-block:16px}
+:is(#committee-recall,#bill-freeze) .hierarchy-heading h2 {margin:0}
+:is(#committee-recall,#bill-freeze) .hierarchy-heading a {min-height:44px; text-decoration:none}
+#committee-recall .hierarchy-filters {margin-block:16px}
+#committee-recall select {font-size:16px; min-height:44px}
+#committee-recall .research-tools {margin-top:14px}
+#recall-main .table-wrap {max-width:620px}
+#recall-main table {min-width:0; width:100%}
+#recall-main tbody tr:nth-child(-n+2) td {color:var(--olive); font-weight:600}
+#recall-main th[scope=row] {white-space:normal; overflow-wrap:anywhere}
+#bill-freeze .freeze-totals {display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr)); margin-block:18px; gap:18px}
+#bill-freeze .freeze-totals div {border-top:1px solid var(--line); padding-top:8px}
+#bill-freeze .freeze-totals dt {font-size:14px; color:var(--muted)}
+#bill-freeze .freeze-totals dd {margin:4px 0 0; font-size:24px; font-variant-numeric:tabular-nums}
+#bill-freeze .freeze-reason {white-space:normal; min-width:155px; max-width:270px; text-align:left; overflow-wrap:anywhere}
+#bill-freeze th a {text-decoration:underline; color:var(--olive)}

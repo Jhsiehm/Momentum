@@ -1,4 +1,5 @@
 """Exercise the read-only report on a temporary loopback server without opening any store."""
+from contextlib import ExitStack
 from http.server import ThreadingHTTPServer
 import csv
 import json
@@ -6,10 +7,11 @@ from pathlib import Path
 import tempfile
 import threading
 import unittest
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
+import engine
 from engine import server
 
 
@@ -19,7 +21,8 @@ class StageBacktestHTTPTests(unittest.TestCase):
         self.addCleanup(tmp.cleanup)
         root = Path(tmp.name).resolve()
         (root / 'web').mkdir()
-        for asset in ('index.html', 'stage-backtest.js', 'stage-priority.js', 'stage-agenda.js', 'stage-expanded.js'):
+        for asset in ('index.html', 'stage-backtest.js', 'stage-priority.js', 'stage-agenda.js',
+                      'stage-expanded.js', 'committee-recall.js'):
             (root / 'web' / asset).write_bytes((server.ROOT / 'web' / asset).read_bytes())
         self.path = root / 'docs/operations/runs/2026-12-18-stage-backtest/summary.json'
         self.path.parent.mkdir(parents=True)
@@ -118,12 +121,124 @@ class StageBacktestHTTPTests(unittest.TestCase):
             self.assertIn('stage-priority.js', content)
             self.assertIn('stage-agenda.js', content)
             self.assertIn('stage-expanded.js', content)
+            self.assertIn('committee-recall.js', content)
+        with urlopen(self.url + '/committee-recall.js', timeout=5) as response:
+            self.assertIn('committeeRecall', response.read().decode())
         with urlopen(self.url + '/stage-expanded.js', timeout=5) as response:
             self.assertIn('expandedComparison', response.read().decode())
         with urlopen(self.url + '/stage-agenda.js', timeout=5) as response:
             self.assertIn('agendaComparison', response.read().decode())
         with urlopen(self.url + '/stage-priority.js', timeout=5) as response:
             self.assertIn('priorityComparison', response.read().decode())
+
+    def test_committee_recall_is_an_isolated_public_study(self):
+        path = self.path.parent.parent / '2026-12-19-committee-recall/summary.json'
+        path.parent.mkdir()
+        url = self.url + '/api/committee-recall'
+        with self.assertRaises(HTTPError) as error:
+            urlopen(url, timeout=5)
+        self.assertEqual(error.exception.code, 404)
+        decision = dict(alerts=0, tp=0, fp=0, fn=2, tn=8, precision=None, recall=0)
+        rule = dict(expanded108=decision, pooled=decision, delta={})
+        sample = dict(n=10, events=2, weeks=3, families=5, arms=dict(expanded108={}, pooled={}),
+                      rules={k: rule for k in ('top20', 'top5', 'top10', 'top50', 'p50', 'p25', 'p10')})
+        primary = dict(group='119_unscored', rule='top20', metric='recall')
+        groups = {key: sample for key in ('119_unscored', '119', '118', '117')}
+        report = dict(version='committee-recall-v1', primary=primary, groups=groups)
+        path.write_text(json.dumps(report))
+        path.with_name('private.json').write_text('{"secret":true}')
+        with urlopen(url + '?dataset=demo&file=private.json', timeout=5) as response:
+            self.assertEqual(response.headers['Cache-Control'], 'no-store')
+            self.assertEqual(json.load(response), report)
+        with self.assertRaises(HTTPError) as error:
+            urlopen(Request(url, data=b'{}'), timeout=5)
+        self.assertEqual(error.exception.code, 405)
+        self.assertEqual(json.loads(path.read_text()), report)
+        invalid = dict(rule, pooled=dict(decision, alerts=2))
+        bad_sample = dict(sample, rules=dict(sample['rules'], top20=invalid))
+        for change in (dict(version='other'), dict(mode='live'), dict(release_eligible=True),
+                       dict(primary=dict(primary, rule='top5')), dict(groups={}),
+                       dict(groups=dict(groups, other=sample)), dict(groups=dict(groups, **{'117': None})),
+                       dict(groups=dict(groups, **{'118': dict(sample, rules={})})),
+                       dict(groups=dict(groups, **{'119': bad_sample}))):
+            path.write_text(json.dumps(dict(report, **change)))
+            with self.subTest(change=change), self.assertRaises(HTTPError) as error:
+                urlopen(url, timeout=5)
+            self.assertEqual(error.exception.code, 503)
+            self.assertNotIn(str(path), error.exception.read().decode())
+
+    def test_official_freeze_reads_current_status_without_store_or_write(self):
+        url = self.url + '/api/bill-freeze'
+        row = dict(id='hr7-119', issued_at='2026-12-19T01:00:00Z', intro='2026-12-18',
+                   classification='prospective', reason=None, private='omit',
+                   probabilities=dict(committee_7=0, advance_90=.3, passage_90=None, private='omit'))
+        state = dict(version='bill-freeze-v1', release_eligible=False, enabled=True,
+                     activated_at='2026-12-17T01:00:00Z', interval_hours=4, last_scan='2026-12-19T01:00:00Z',
+                     last_error=None, integrity='verified', baseline=100, discovered=1, frozen=1, prospective=1,
+                     pending=0, blocked=0, catchup=0, recent=[row], private='omit')
+        service = Mock()
+        service.status.return_value = state
+        with patch.object(engine, 'bill_freeze', service, create=True):
+            for request, code in [(url + '?dataset=demo', 400), (url + '?cutoff=2020-01-01', 400),
+                                  (Request(url, data=b'{}'), 405)]:
+                with self.subTest(status=code), self.assertRaises(HTTPError) as error:
+                    urlopen(request, timeout=5)
+                self.assertEqual(error.exception.code, code)
+            service.status.assert_not_called()
+            with urlopen(url + '?dataset=official&file=private.json', timeout=5) as response:
+                self.assertEqual(response.headers['Cache-Control'], 'no-store')
+                data = json.load(response)
+                self.assertEqual(data['recent'][0]['probabilities'],
+                                 dict(committee_7=0, advance_90=.3, passage_90=None))
+                self.assertNotIn('private', json.dumps(data))
+            service.status.assert_called_once_with()
+            blocked = dict(row, classification='blocked', reason='No open targets')
+            service.status.return_value = dict(state, discovered=25, blocked=24, recent=[blocked]*25)
+            with urlopen(url, timeout=5) as response:
+                data = json.load(response)
+                self.assertEqual((len(data['recent']), data['discovered']), (20, 25))
+                self.assertEqual(set(data['recent'][0]['probabilities'].values()), {None})
+            for integrity in ('failed', 'uninitialized'):
+                service.status.return_value = dict(state, integrity=integrity)
+                with urlopen(url, timeout=5) as response:
+                    self.assertEqual(json.load(response)['recent'], [])
+            for change in (dict(version='bad'), dict(release_eligible=True), dict(pending=-1),
+                           dict(discovered=3), dict(catchup=1),
+                           dict(integrity='bad'), dict(recent=[dict(row, id='bad')]),
+                           dict(recent=[dict(row, probabilities=dict(passage_90=2))])):
+                service.status.return_value = dict(state, **change)
+                with self.subTest(change=change), self.assertRaises(HTTPError) as error:
+                    urlopen(url, timeout=5)
+                self.assertEqual(error.exception.code, 503)
+            self.assertTrue(all(c[0] == 'status' for c in service.mock_calls))
+
+    def test_opening_status_cannot_activate_an_uninitialized_ledger(self):
+        from engine import bill_freeze
+        db = server.ROOT / 'unused/ledger.sqlite'
+        with patch.object(bill_freeze, 'DB', db), patch.object(bill_freeze, 'operate') as operate:
+            with urlopen(self.url + '/api/bill-freeze?dataset=official', timeout=5) as response:
+                self.assertEqual(json.load(response), bill_freeze.blank())
+            operate.assert_not_called()
+            self.assertFalse(db.parent.exists())
+
+    def test_scheduler_is_tied_to_the_server_lifecycle(self):
+        with ExitStack() as patches:
+            freeze = Mock()
+            patches.enter_context(patch.object(engine, 'bill_freeze', freeze, create=True))
+            for name in ('load_env', 'Store', 'seed', 'workspace.recover_interrupted',
+                         'collections.recover_import_jobs', 'sampling.recover_bulk_jobs', 'sessions.initialize',
+                         'monitoring.initialize', 'monitoring.recover_monitoring', 'autoresearch.recover',
+                         'monitoring.start_scheduler', 'autoresearch.start_scheduler'):
+                patches.enter_context(patch('engine.server.' + name))
+            patches.enter_context(patch('builtins.print'))
+            http = patches.enter_context(patch.object(server, 'ThreadingHTTPServer')).return_value
+            http.serve_forever.side_effect = KeyboardInterrupt
+            with self.assertRaises(KeyboardInterrupt):
+                server.serve()
+            freeze.start_scheduler.assert_called_once_with()
+            freeze.start_scheduler.return_value.set.assert_called_once_with()
+            freeze.status.assert_not_called()
+            http.server_close.assert_called_once_with()
 
     def test_expanded_fixed_routes_and_schema(self):
         base = self.path.parent.parent / '2026-12-19-expanded-agenda'

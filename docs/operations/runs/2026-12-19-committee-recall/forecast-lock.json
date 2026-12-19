@@ -1,0 +1,13 @@
+{
+  "fitted": {
+    "data/committee-recall-20261219/model/model.tsv": "341e8874013d3e6fdd756914434558d8f0c31f6130f5f1d2e7a93bfbeba6b9e4"
+  },
+  "forecasts": {
+    "data/committee-recall-20261219/predictions/cutoffs.tsv": "cbf80bcc8c7f7bc05547883882e31aaa99167e1e04a20507fe757ded3bc0f7f8",
+    "data/committee-recall-20261219/predictions/forecasts.tsv": "70c0f929b980dd1418bbe9e2e87e45535177c2bd5e99cc0b74b9927848264d4d",
+    "data/committee-recall-20261219/predictions/rankings.tsv": "4c862341c9b11979f9fd55fe98132277ba28bd2a84b59015fe1514b4471474f9"
+  },
+  "pushed": "f22a34ddecd4376fb6a5259a04976c4eb7dcf807",
+  "registration": "e577547b22e11b4b08528b09d529ee2ba85881dba3a4470fa9207ebbdf0165f1",
+  "utc": "2026-12-19T08:12:05.046325+00:00"
+}

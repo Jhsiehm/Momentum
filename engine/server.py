@@ -102,6 +102,80 @@ def expanded_report(route):
     return report
 
 
+RECALL_RULES = ('top20', 'top5', 'top10', 'top50', 'p50', 'p25', 'p10')
+RECALL_ARMS = ('expanded108', 'pooled')
+FREEZE_TARGETS = ('committee_7', 'advance_90', 'passage_90')
+
+
+def committee_recall_report():
+    """Serve a fixed aggregate study independently of personal workspace data."""
+    path = ROOT / 'docs/operations/runs/2026-12-19-committee-recall/summary.json'
+    report = json.loads(path.read_text(encoding='utf-8'))
+    primary = {'group': '119_unscored', 'rule': 'top20', 'metric': 'recall'}
+    if (not isinstance(report, dict) or report.get('version') != 'committee-recall-v1'
+            or report.get('primary') != primary or report.get('release_eligible', False) is not False
+            or report.get('mode', 'retrospective') != 'retrospective'
+            or not isinstance(report.get('groups'), dict)
+            or set(report['groups']) != {'117', '118', '119', '119_unscored'}):
+        raise ValueError
+    for group in report['groups'].values():
+        if (not isinstance(group, dict) or any(type(group.get(k)) is not int or group[k] < 0
+                                               for k in ('n', 'events', 'weeks', 'families'))
+                or group['events'] > group['n'] or not isinstance(group.get('rules'), dict)
+                or set(group['rules']) != set(RECALL_RULES) or not isinstance(group.get('arms'), dict)
+                or (group['n'] and any(not isinstance(group['arms'].get(k), dict) for k in RECALL_ARMS))):
+            raise ValueError
+        for rule in group['rules'].values():
+            if not isinstance(rule, dict) or not isinstance(rule.get('delta'), dict):
+                raise ValueError
+            for key in RECALL_ARMS:
+                row = rule.get(key)
+                if (not isinstance(row, dict) or any(type(row.get(k)) is not int or row[k] < 0
+                                                     for k in ('alerts', 'tp', 'fp', 'tn', 'fn'))
+                        or row['alerts'] != row['tp']+row['fp']
+                        or row['tp']+row['fn'] != group['events']
+                        or row['fp']+row['tn'] != group['n']-group['events']):
+                    raise ValueError
+    return report
+
+
+def official_freeze_status():
+    """Only disclose the live official research totals and bounded public bill fields."""
+    from . import bill_freeze
+    report = bill_freeze.status()
+    counts = ('baseline', 'discovered', 'frozen', 'prospective', 'catchup', 'pending', 'blocked')
+    if (not isinstance(report, dict) or report.get('version') != 'bill-freeze-v1'
+            or report.get('release_eligible') is not False or type(report.get('enabled')) is not bool
+            or report.get('integrity') not in ('verified', 'uninitialized', 'failed')
+            or any(type(report.get(k)) is not int or report[k] < 0 for k in counts)
+            or not isinstance(report.get('recent'), list)):
+        raise ValueError
+    fields = ('version', 'enabled', 'activated_at', 'last_scan', 'interval_hours', 'integrity',
+              'last_error', 'release_eligible', *counts)
+    public = {k: report.get(k) for k in fields}
+    public['recent'] = []
+    if report['integrity'] != 'verified':
+        return public
+    if (report['prospective'] + report['catchup'] != report['frozen']
+            or report['frozen'] + report['pending'] + report['blocked'] != report['discovered']):
+        raise ValueError
+    for r in report['recent'][:20]:
+        if (not isinstance(r, dict) or r.get('classification') not in ('prospective', 'catchup', 'blocked')
+                or not isinstance(r.get('id'), str) or not re.fullmatch(r'(hr|s)[1-9]\d*-\d{3}', r['id'])):
+            raise ValueError
+        values = r.get('probabilities') or {}
+        if not isinstance(values, dict):
+            raise ValueError
+        row = {k: r.get(k) for k in ('id', 'issued_at', 'classification', 'intro', 'reason')}
+        row['probabilities'] = {k: values.get(k) if r['classification'] != 'blocked' else None
+                                for k in FREEZE_TARGETS}
+        if any(v is not None and (type(v) not in (int, float) or not 0 <= v <= 1)
+               for v in row['probabilities'].values()):
+            raise ValueError
+        public['recent'].append(row)
+    return public
+
+
 def category_scores(path, cohort, stage, group):
     with path.open(newline='', encoding='utf-8') as stream:
         records = csv.reader(stream, delimiter='\t', strict=True)
@@ -286,6 +360,23 @@ class Handler(BaseHTTPRequestHandler):
                     self.respond({'error': 'The saved category scores are unavailable.'}, 404)
                 except (ValueError, OSError, csv.Error):
                     self.respond({'error': 'The saved category scores could not be read.'}, 503)
+                return
+            if path == '/api/committee-recall':
+                try:
+                    self.respond(committee_recall_report())
+                except FileNotFoundError:
+                    self.respond({'error': 'The weekly recall study is unavailable in this checkout.'}, 404)
+                except (ValueError, OSError):
+                    self.respond({'error': 'The saved weekly recall results could not be read.'}, 503)
+                return
+            if path == '/api/bill-freeze':
+                if args.get('dataset', 'official') != 'official' or 'cutoff' in args:
+                    self.respond({'error': 'New bill status requires current official records.'}, 400)
+                    return
+                try:
+                    self.respond(official_freeze_status())
+                except (ValueError, OSError):
+                    self.respond({'error': 'The official freeze ledger is unavailable.'}, 503)
                 return
             if path in EXPANDED_REPORTS:
                 try:
@@ -554,6 +645,9 @@ class Handler(BaseHTTPRequestHandler):
         store = None
         try:
             path, args, dataset, cutoff = self.context()
+            if path in ('/api/committee-recall', '/api/bill-freeze'):
+                self.respond({'error': 'This report is read-only.'}, 405)
+                return
             if path in EXPANDED_REPORTS or path in (
                         '/api/stage-backtest', '/api/stage-categories', '/api/stage-hierarchy', '/api/stage-priority',
                         '/api/stage-agenda', '/api/stage-agenda/weekly',
@@ -684,6 +778,7 @@ class Handler(BaseHTTPRequestHandler):
 
 
 def serve(port=8765):
+    from . import bill_freeze
     load_env()
     store = Store()
     seed(store)
@@ -699,9 +794,13 @@ def serve(port=8765):
     httpd = ThreadingHTTPServer(('127.0.0.1', port), Handler)
     stop = monitoring.start_scheduler()
     research_stop = autoresearch.start_scheduler()
+    freeze_stop = None
     try:
+        freeze_stop = bill_freeze.start_scheduler()
         httpd.serve_forever()
     finally:
         stop.set()
         research_stop.set()
+        if freeze_stop is not None:
+            freeze_stop.set()
         httpd.server_close()

@@ -1,0 +1,369 @@
+{
+  "certified": false,
+  "chain_sha256": {
+    "fit-start": "52ac8675e7a558faa7a439c37a1062a1448da9bbb9d85be99e5d53ca01b3261f",
+    "forecast-lock": "d66e70ec9763a8420fff5ef3cea254dca92e465a652ddd29218cb5b6a4f7a067",
+    "registration": "e577547b22e11b4b08528b09d529ee2ba85881dba3a4470fa9207ebbdf0165f1",
+    "score-hashes": "4fcd46f86b3600ebb2011fe76bd1e522ab413e92c84052ef65313f6b11684e43",
+    "trace-hashes": "2ffeb27a2bc8346775cf107a26fab165fdc8b1823571cedbb7d17a610e4b7aba"
+  },
+  "coverage": {
+    "eligible_roster": 111953,
+    "evaluation_bills": 36182,
+    "evaluation_events": 5328,
+    "evaluation_weeks": 2215795,
+    "forecast_runs": 204898,
+    "forecast_sha256": "70c0f929b980dd1418bbe9e2e87e45535177c2bd5e99cc0b74b9927848264d4d",
+    "maximum_model_difference": 1.1102230246251565e-16,
+    "model_cells": 288,
+    "shared_training_families": 0,
+    "training_bills": 42920,
+    "training_representatives": 43095,
+    "training_weeks": 2570147
+  },
+  "discrepancies": 0,
+  "fits": 0,
+  "groups": {
+    "117": {
+      "bills": 11017,
+      "brier_gain": {
+        "estimate": -1.6349061875654044e-05,
+        "family_ci95": [
+          -3.193289859006118e-05,
+          -7.652251612469101e-07
+        ],
+        "week_ci95": [
+          -5.408028250447369e-05,
+          2.13821587531656e-05
+        ]
+      },
+      "cutoff_rows": 824,
+      "events": 1706,
+      "families": 8699,
+      "filled_error_slots": 6,
+      "n": 694710,
+      "ranked_rows": 10300,
+      "top20": {
+        "delta": {
+          "alert_rate": {
+            "estimate": 0.0,
+            "family_ci95": [
+              -2.4271317119252182e-05,
+              2.4271317119252182e-05
+            ],
+            "week_ci95": [
+              -1.8652193312175777e-21,
+              1.8652193312175777e-21
+            ]
+          },
+          "precision": {
+            "estimate": 0.0024271844660194164,
+            "family_ci95": [
+              -0.001399716035048681,
+              0.006254084967087514
+            ],
+            "week_ci95": [
+              -0.0012457278380440051,
+              0.006100096770082838
+            ]
+          },
+          "recall": {
+            "estimate": 0.002930832356389218,
+            "family_ci95": [
+              -0.0020783181736082684,
+              0.007939982886386705
+            ],
+            "week_ci95": [
+              -0.0014992677931102323,
+              0.007360932505888668
+            ]
+          }
+        },
+        "expanded108": {
+          "accuracy": 0.9951145082120597,
+          "alert_rate": 0.0029652660822501475,
+          "alerts": 2060,
+          "fn": 1520,
+          "fp": 1874,
+          "per_week": 20.0,
+          "precision": 0.09029126213592233,
+          "recall": 0.10902696365767878,
+          "tied_weeks": 101,
+          "tn": 691130,
+          "tp": 186
+        },
+        "pooled": {
+          "accuracy": 0.9951289027076046,
+          "alert_rate": 0.0029652660822501475,
+          "alerts": 2060,
+          "fn": 1515,
+          "fp": 1869,
+          "per_week": 20.0,
+          "precision": 0.09271844660194174,
+          "recall": 0.111957796014068,
+          "tied_weeks": 98,
+          "tn": 691135,
+          "tp": 191
+        }
+      },
+      "weeks": 103
+    },
+    "118": {
+      "bills": 12086,
+      "brier_gain": {
+        "estimate": 0.0001449060676479005,
+        "family_ci95": [
+          0.00011892534588566019,
+          0.0001708867894101408
+        ],
+        "week_ci95": [
+          1.462197333012286e-05,
+          0.00027519016196567815
+        ]
+      },
+      "cutoff_rows": 816,
+      "events": 2002,
+      "families": 9567,
+      "filled_error_slots": 6,
+      "n": 749880,
+      "ranked_rows": 10200,
+      "top20": {
+        "delta": {
+          "alert_rate": {
+            "estimate": 0.0,
+            "family_ci95": [
+              -3.4677144906933404e-05,
+              3.4677144906933404e-05
+            ],
+            "week_ci95": [
+              -2.0433436070691377e-21,
+              2.0433436070691377e-21
+            ]
+          },
+          "precision": {
+            "estimate": -0.0014705882352941124,
+            "family_ci95": [
+              -0.009179129422801476,
+              0.0062379529522132516
+            ],
+            "week_ci95": [
+              -0.006289706114138481,
+              0.003348529643550256
+            ]
+          },
+          "recall": {
+            "estimate": -0.0014985014985015033,
+            "family_ci95": [
+              -0.010836829228207558,
+              0.007839826231204551
+            ],
+            "week_ci95": [
+              -0.006379997799037058,
+              0.0033829948020340514
+            ]
+          }
+        },
+        "expanded108": {
+          "accuracy": 0.9955432869259081,
+          "alert_rate": 0.002720435269643143,
+          "alerts": 2040,
+          "fn": 1652,
+          "fp": 1690,
+          "per_week": 20.0,
+          "precision": 0.1715686274509804,
+          "recall": 0.17482517482517482,
+          "tied_weeks": 93,
+          "tn": 746188,
+          "tp": 350
+        },
+        "pooled": {
+          "accuracy": 0.9955352856457033,
+          "alert_rate": 0.002720435269643143,
+          "alerts": 2040,
+          "fn": 1655,
+          "fp": 1693,
+          "per_week": 20.0,
+          "precision": 0.17009803921568628,
+          "recall": 0.17332667332667331,
+          "tied_weeks": 93,
+          "tn": 746185,
+          "tp": 347
+        }
+      },
+      "weeks": 102
+    },
+    "119": {
+      "bills": 13079,
+      "brier_gain": {
+        "estimate": 0.00011182608471476795,
+        "family_ci95": [
+          9.12041612379805e-05,
+          0.00013244800819155542
+        ],
+        "week_ci95": [
+          4.717604112083502e-05,
+          0.00017647612830870089
+        ]
+      },
+      "cutoff_rows": 800,
+      "events": 1620,
+      "families": 10458,
+      "filled_error_slots": 6,
+      "n": 771205,
+      "ranked_rows": 10000,
+      "top20": {
+        "delta": {
+          "alert_rate": {
+            "estimate": 0.0,
+            "family_ci95": [
+              -2.5668889793443067e-05,
+              2.5668889793443067e-05
+            ],
+            "week_ci95": [
+              -4.001038219244903e-21,
+              4.001038219244903e-21
+            ]
+          },
+          "precision": {
+            "estimate": 0.005500000000000005,
+            "family_ci95": [
+              -0.0004692876910935371,
+              0.011469287691093547
+            ],
+            "week_ci95": [
+              -0.005892533262686305,
+              0.016892533262686315
+            ]
+          },
+          "recall": {
+            "estimate": 0.006790123456790115,
+            "family_ci95": [
+              -0.0020129831117034185,
+              0.015593230025283648
+            ],
+            "week_ci95": [
+              -0.007133053740164491,
+              0.020713300653744722
+            ]
+          }
+        },
+        "expanded108": {
+          "accuracy": 0.9963018911962448,
+          "alert_rate": 0.002593344182156495,
+          "alerts": 2000,
+          "fn": 1236,
+          "fp": 1616,
+          "per_week": 20.0,
+          "precision": 0.192,
+          "recall": 0.23703703703703705,
+          "tied_weeks": 92,
+          "tn": 767969,
+          "tp": 384
+        },
+        "pooled": {
+          "accuracy": 0.9963304179822485,
+          "alert_rate": 0.002593344182156495,
+          "alerts": 2000,
+          "fn": 1225,
+          "fp": 1605,
+          "per_week": 20.0,
+          "precision": 0.1975,
+          "recall": 0.24382716049382716,
+          "tied_weeks": 94,
+          "tn": 767980,
+          "tp": 395
+        }
+      },
+      "weeks": 100
+    },
+    "119_unscored": {
+      "bills": 5861,
+      "brier_gain": {
+        "estimate": 2.3340888650390202e-06,
+        "family_ci95": [
+          -1.893034599437965e-05,
+          2.3598523724457692e-05
+        ],
+        "week_ci95": [
+          -6.406543540539767e-05,
+          6.873361313547571e-05
+        ]
+      },
+      "cutoff_rows": 800,
+      "events": 383,
+      "families": 4428,
+      "filled_error_slots": 6,
+      "n": 416996,
+      "ranked_rows": 10000,
+      "top20": {
+        "delta": {
+          "alert_rate": {
+            "estimate": 0.0,
+            "family_ci95": [
+              -1.994387208104867e-05,
+              1.994387208104867e-05
+            ],
+            "week_ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "precision": {
+            "estimate": 0.0005000000000000004,
+            "family_ci95": [
+              -0.00159768690203574,
+              0.002597686902035741
+            ],
+            "week_ci95": [
+              -0.0012031153866376818,
+              0.0022031153866376827
+            ]
+          },
+          "recall": {
+            "estimate": 0.0026109660574412663,
+            "family_ci95": [
+              -0.008808107272358097,
+              0.01403003938724063
+            ],
+            "week_ci95": [
+              -0.006339342850924601,
+              0.011561274965807134
+            ]
+          }
+        },
+        "expanded108": {
+          "accuracy": 0.9947217719114811,
+          "alert_rate": 0.004796209076346056,
+          "alerts": 2000,
+          "fn": 292,
+          "fp": 1909,
+          "per_week": 20.0,
+          "precision": 0.0455,
+          "recall": 0.23759791122715404,
+          "tied_weeks": 95,
+          "tn": 414704,
+          "tp": 91
+        },
+        "pooled": {
+          "accuracy": 0.9947265681205575,
+          "alert_rate": 0.004796209076346056,
+          "alerts": 2000,
+          "fn": 291,
+          "fp": 1908,
+          "per_week": 20.0,
+          "precision": 0.046,
+          "recall": 0.2402088772845953,
+          "tied_weeks": 95,
+          "tn": 414705,
+          "tp": 92
+        }
+      },
+      "weeks": 100
+    }
+  },
+  "image": "sha256:aa4a57ef3b8da39798138f4140e95cd2058cb1e0b02f0f6482c17b1a33dbd515",
+  "prospective": false,
+  "release_eligible": false,
+  "scope": "post-score retrospective arithmetic replay",
+  "version": "committee-recall-v1"
+}

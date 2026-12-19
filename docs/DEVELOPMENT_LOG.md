@@ -2,6 +2,12 @@
 
 Record each meaningful work batch with its date, changes, validation, and remaining work. Detailed research receipts remain in `docs/operations/`.
 
+## 2026-12-19 — Scored and reviewed committee recall, activated new-bill capture
+
+- Published [paired results and evidence](operations/runs/2026-12-19-committee-recall.md) for 2,215,795 evaluation weeks. With 20 reviews each Sunday in the primary queue, hits went from 91 to 92 of 383. The confidence intervals included zero. At 50%, 29 more hits required 52 more alerts. Retained the weekly comparator. No prospective or certified claim.
+- Added two Stage backtest views. [Verified both chambers](operations/runs/2026-12-19-committee-recall/activation.json) against the 17,628-ID baseline. No new issue was available. Two launches from Documents failed. Staged the minimal pinned runtime in macOS Application Support, retained one ledger and verified both launch checks. Future network cycles remain unobserved.
+- [Independent replay](operations/runs/2026-12-19-committee-recall/review.md) reconciled 136 contrasts and every ranking and review selection. [Manual review](operations/runs/2026-12-19-committee-recall/trace.md) covered all 24 slots, 15 unique bill-weeks. Both 184-test Docker runs passed. The host suite ran 1,285 tests with one missing-pilot skip and 21 earlier numerical warnings. Node checks and [two-width browser checks](operations/runs/2026-12-19-committee-recall/ui-qa.md) passed. See [verified commands and caveats](operations/runs/2026-12-19-committee-recall/replay.md).
+
 ## 2026-12-19 — Built the opt-in new-bill ledger
 
 - Added the [first usable observation ledger](operations/runs/2026-12-19-committee-recall/freeze.md), the registered arrival table and a per-login macOS worker. Its 126,367 retained historical records generated separate three-target estimates. No validation of those estimates or certified forecast occurred.

@@ -6,6 +6,10 @@ Momentum brings official-source imports, bill collections, research conversation
 
 ## Current research priority
 
+Open **More tools → Stage backtest → Weekly committee alerts** to compare recall, precision and workload for the [current model and a partially pooled alternative](docs/operations/runs/2026-12-19-committee-recall.md). In the primary historical comparison, the alternative found one additional event in 2,000 reviews. The gain was inconclusive.
+
+**New bill estimates** shows a separate [opt-in research ledger](docs/operations/runs/2026-12-19-committee-recall/freeze.md) for newly published House and Senate bills. It records first-observation probabilities, errors and shortened follow-up windows. It has no prospective accuracy result or certified release approval.
+
 Open **More tools → Stage backtest → Expanded committee coverage and longer training history** to explore [12 Congresses and 57 committee bodies](docs/operations/runs/2026-12-19-expanded-agenda.md). Expanded schedules helped predict next-week committee work. Two 90-day passage comparisons met the improvement rule in the combined 119th sample. [First-time test bills had no observed passages in those windows](docs/operations/runs/2026-12-19-expanded-agenda/populations.md), so the study does not establish better passage forecasts on new bills. Live models are unchanged.
 
 Open **More tools → Stage backtest → Committee agendas, party margins and elections** for the [date-held Docker comparison](docs/operations/runs/2026-12-19-stage-agenda.md). No stage met the 2% improvement rule. In the [weekly test](docs/operations/runs/2026-12-19-stage-agenda/weekly.md), notices naming bills reduced error in forecasting next-week committee activity. They covered just 511 of 1,240,690 test weeks. Live forecasts remain unchanged.

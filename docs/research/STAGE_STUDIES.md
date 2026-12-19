@@ -2,10 +2,14 @@
 
 Momentum studies two distinct questions. Does a bill reach its next milestone within a fixed time, and can a forecast made before that milestone improve on a baseline? Start with the [latest paired results](../operations/runs/2026-12-19-expanded-agenda/comparisons.md). In Momentum, open **More tools → Stage backtest → Expanded committee coverage and longer training history**. This research has no effect on live forecasts or release gates.
 
+See the [weekly committee recall comparison](../operations/runs/2026-12-19-committee-recall.md) for fixed review budgets and the [new-bill ledger](../operations/runs/2026-12-19-committee-recall/freeze.md) for first-observation research. The two tasks have different endpoints and evaluation status.
+
 ## Study register
 
 | Date | Study and method | Main evidence | Decision |
 |---|---|---|---|
+| 2026-12-19 | [New-bill freeze](BILL_FREEZE_20261219.md) · first-observation research | [Fit and operation](../operations/runs/2026-12-19-committee-recall/freeze.md) · [First scan](../operations/runs/2026-12-19-committee-recall/activation.json) | Enabled locally. No new bills at activation and no prospective score. |
+| 2026-12-19 | [Committee recall](COMMITTEE_RECALL_20261219.md) · one pooled weekly estimator | [Run](../operations/runs/2026-12-19-committee-recall.md) · [All rules](../operations/runs/2026-12-19-committee-recall/results.md) · [Replay](../operations/runs/2026-12-19-committee-recall/review.md) | At fixed capacity 91 → 92 of 383 events. Inconclusive. No model promotion. |
 | 2026-12-19 | [Expanded committee reach and 108–119 history](EXPANDED_AGENDA_20261219.md) · 165 stage fits and six weekly estimates | [Run](../operations/runs/2026-12-19-expanded-agenda.md) · [150,565 windows](../operations/runs/2026-12-19-expanded-agenda/comparisons.md) · [Selection](../operations/runs/2026-12-19-expanded-agenda/populations.md) · [Weekly](../operations/runs/2026-12-19-expanded-agenda/weekly.md) | Keep research-only. Test on an outcome-independent future intake. |
 | 2026-12-19 | [Committee agendas and political context](STAGE_AGENDA_20261219.md) · whole meeting dates held together | [Run](../operations/runs/2026-12-19-stage-agenda.md) · [104,105 windows](../operations/runs/2026-12-19-stage-agenda/comparisons.md) · [Weekly study](../operations/runs/2026-12-19-stage-agenda/weekly.md) · [Replay](../operations/runs/2026-12-19-stage-agenda/replay.md) | No 2% stage screen passed. Collect more weekly notices and train on narrower party margins before retesting. |
 | 2026-12-19 | [Priority and timing](STAGE_PRIORITY_20261219.md) · ten arms, six groups, 90 and 14 days | [Run](../operations/runs/2026-12-19-stage-priority.md) · [104,129 paired windows](../operations/runs/2026-12-19-stage-priority/comparisons.md) · [Errors](../operations/runs/2026-12-19-stage-priority/errors.md) · [Audit exceptions](../operations/runs/2026-12-19-stage-priority/review-continuation.json) | No practical gain established on new families. Recheck scheduling by date and origin chamber. |
@@ -14,7 +18,13 @@ Momentum studies two distinct questions. Does a bill reach its next milestone wi
 | 2026-12-18 | [Stage baselines](STAGE_PROXY_BACKTEST_V1.md) · later-Congress replay and refitted omissions | [Run](../operations/runs/2026-12-18-stage-backtest.md) · [Comparisons](../operations/runs/2026-12-18-stage-backtest/comparisons.md) | The full stage model remains the main research comparator. |
 | 2026-12-18 | [Historical stages and member records](../operations/runs/2026-12-18-stage-trends.md) | [Case inventory](../operations/runs/2026-12-18-stage-cases/README.md) · [Passage audit](../operations/runs/2026-12-18-passage-performance-audit.md) | Descriptive estimates and eligibility checks. No prospective paired passage accuracy established. |
 
-## After the expanded agenda study
+## After the first recall comparison
+
+1. Keep the first-observation ledger separate from certified day-30 work. Verify missed scans, available observation dates and retroactive action changes before adjudicating any live cohort.
+2. Test notice coverage on future weeks. Of 383 events in the earlier exclusion subset, 300 had no qualifying notice. Archive first appearances and revisions, then evaluate indirect references under frozen timing rules.
+3. Evaluate markup calibration and a fixed tie rule on fresh evidence. Both models encountered ties on 95 of 100 primary top-20 boundaries. Retain the reference and report equal-workload comparisons.
+
+## Earlier recommendations after the expanded agenda study
 
 1. **Resolve selection first.** In the 119th, all 130 scored 90-day introduction-to-passage events were on previously tested IDs. Freeze consecutive future intake before outcomes, include unresolved bills through maturity, and report whole cohorts separately from new families.
 2. **Check calibration and recall.** The 119th first-time committee-week estimates expected about 888 events against 383 observed. Compare a predeclared prior for rare hearing and markup groups with the locked weekly model on new weeks. Evaluate recall at a fixed review capacity alongside probability error.
