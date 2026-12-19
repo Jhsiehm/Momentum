@@ -2,6 +2,11 @@
 
 Record each meaningful work batch with its date, changes, validation, and remaining work. Detailed research receipts remain in `docs/operations/`.
 
+## 2026-12-19 — Built the opt-in new-bill ledger
+
+- Added the [first usable observation ledger](operations/runs/2026-12-19-committee-recall/freeze.md), the registered arrival table and a per-login macOS worker. Its 126,367 retained historical records generated separate three-target estimates. No validation of those estimates or certified forecast occurred.
+- Nine focused tests passed in pinned offline Docker. The arithmetic review independently reproduced 270 probabilities. Direct XML checks on H.R. 11578 and S. 6062 verified parsing only. Tightened checks for passage order, conflicting history, replacement, and changed code. Live activation, server integration and the full paired report follow separately.
+
 ## 2026-12-19 — Registered the committee recall comparison
 
 - Froze the [paired protocol](research/COMMITTEE_RECALL_20261219.md), the [registration](operations/runs/2026-12-19-committee-recall/registration.json), lookup, Docker runner and [independent review plan](operations/runs/2026-12-19-committee-recall/review-preflight.md). Reuse the 36,182 previously evaluated bills and disclose earlier exposure. The primary test holds the weekly budget fixed within the earlier exclusion subset.
