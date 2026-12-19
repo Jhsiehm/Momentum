@@ -1,0 +1,224 @@
+{
+  "cohorts": {
+    "fresh": {
+      "bills": 6402,
+      "cases": 20615,
+      "endpoints": 126,
+      "maximum_interval_error": 1.700029006457271e-16,
+      "nonempty": 9
+    },
+    "historical": {
+      "bills": 23312,
+      "cases": 76379,
+      "endpoints": 126,
+      "maximum_interval_error": 7.757805357312686e-17,
+      "nonempty": 9
+    },
+    "unlisted": {
+      "bills": 5349,
+      "cases": 16058,
+      "endpoints": 70,
+      "maximum_interval_error": 2.194425197110661e-16,
+      "nonempty": 5
+    }
+  },
+  "comparator_replayed": 76379,
+  "fitted_arms_checked": 27,
+  "helper_sha256": "f1b43170f07151062a30cfe642e219a22fba9530256925969516b39ee5d85df8",
+  "independent_validation": false,
+  "interval_endpoints": 322,
+  "limitations": "Replays supplied metadata, offsets, predictions and scores. Does not certify source completeness, ancestry, term interpretation, historical availability, novelty to designers or generalization.",
+  "probabilities": 387976,
+  "release_eligible": false,
+  "resamples": 230000,
+  "reviewer_fits": 0,
+  "reviewer_sha256": "899e1c4842cee1b988a90c1636fc31b48301dd36c8fc7710a05390195128bc59",
+  "split": {
+    "extended_graph_old_split_bridges": 5,
+    "fresh_inventory_without_prior_families": 8610
+  },
+  "stages": {
+    "committee": {
+      "arms": {
+        "hierarchy": {
+          "gradient": 1.8066184349029273e-10,
+          "levels": 330
+        },
+        "specific": {
+          "gradient": 1.876093718583289e-10,
+          "levels": 390
+        },
+        "type_only": {
+          "gradient": 9.491247626161256e-11,
+          "levels": 28
+        }
+      },
+      "maximum_probability_error": 1.1102230246251565e-16,
+      "probabilities": 15828,
+      "testing": 3957,
+      "training": 1975
+    },
+    "committee_next": {
+      "arms": {
+        "hierarchy": {
+          "gradient": 1.830630991169228e-10,
+          "levels": 330
+        },
+        "specific": {
+          "gradient": 1.9088368585155457e-10,
+          "levels": 390
+        },
+        "type_only": {
+          "gradient": 9.655368801849643e-11,
+          "levels": 28
+        }
+      },
+      "maximum_probability_error": 1.1102230246251565e-16,
+      "probabilities": 15828,
+      "testing": 3957,
+      "training": 1975
+    },
+    "day30": {
+      "arms": {
+        "hierarchy": {
+          "gradient": 1.4737997332519431e-08,
+          "levels": 581
+        },
+        "specific": {
+          "gradient": 1.530682596818933e-08,
+          "levels": 713
+        },
+        "type_only": {
+          "gradient": 1.102953320088727e-08,
+          "levels": 29
+        }
+      },
+      "maximum_probability_error": 1.1102230246251565e-16,
+      "probabilities": 110432,
+      "testing": 27608,
+      "training": 9576
+    },
+    "first": {
+      "arms": {
+        "hierarchy": {
+          "gradient": 5.811746830314268e-11,
+          "levels": 295
+        },
+        "specific": {
+          "gradient": 6.918349378624844e-11,
+          "levels": 337
+        },
+        "type_only": {
+          "gradient": 4.401998297126619e-11,
+          "levels": 29
+        }
+      },
+      "maximum_probability_error": 1.1102230246251565e-16,
+      "probabilities": 6124,
+      "testing": 1531,
+      "training": 1221
+    },
+    "floor": {
+      "arms": {
+        "hierarchy": {
+          "gradient": 4.4473107391466713e-10,
+          "levels": 77
+        },
+        "specific": {
+          "gradient": 4.444927335426975e-10,
+          "levels": 82
+        },
+        "type_only": {
+          "gradient": 4.4329204748238084e-10,
+          "levels": 18
+        }
+      },
+      "maximum_probability_error": 1.1102230246251565e-16,
+      "probabilities": 1536,
+      "testing": 384,
+      "training": 77
+    },
+    "intro": {
+      "arms": {
+        "hierarchy": {
+          "gradient": 2.0113698922282885e-09,
+          "levels": 586
+        },
+        "specific": {
+          "gradient": 2.1899058687177e-09,
+          "levels": 721
+        },
+        "type_only": {
+          "gradient": 1.7984466473019468e-09,
+          "levels": 29
+        }
+      },
+      "maximum_probability_error": 1.1102230246251565e-16,
+      "probabilities": 118668,
+      "testing": 29667,
+      "training": 10032
+    },
+    "intro_next": {
+      "arms": {
+        "hierarchy": {
+          "gradient": 1.0351166589888175e-08,
+          "levels": 585
+        },
+        "specific": {
+          "gradient": 1.024306028993456e-08,
+          "levels": 719
+        },
+        "type_only": {
+          "gradient": 5.302286866081668e-09,
+          "levels": 29
+        }
+      },
+      "maximum_probability_error": 1.1102230246251565e-16,
+      "probabilities": 118300,
+      "testing": 29575,
+      "training": 10013
+    },
+    "resolve": {
+      "arms": {
+        "hierarchy": {
+          "gradient": 4.777951229666436e-09,
+          "levels": 73
+        },
+        "specific": {
+          "gradient": 4.777951229666436e-09,
+          "levels": 73
+        },
+        "type_only": {
+          "gradient": 4.87585879685672e-09,
+          "levels": 15
+        }
+      },
+      "maximum_probability_error": 1.1102230246251565e-16,
+      "probabilities": 156,
+      "testing": 39,
+      "training": 62
+    },
+    "second": {
+      "arms": {
+        "hierarchy": {
+          "gradient": 1.21004934917283e-09,
+          "levels": 176
+        },
+        "specific": {
+          "gradient": 1.2109325219124148e-09,
+          "levels": 191
+        },
+        "type_only": {
+          "gradient": 1.281121483217803e-09,
+          "levels": 26
+        }
+      },
+      "maximum_probability_error": 1.1102230246251565e-16,
+      "probabilities": 1104,
+      "testing": 276,
+      "training": 348
+    }
+  },
+  "status": "reconciled",
+  "summary_sha256": "f84697782da739ecb494f730060c5dc8fe9fd82ec1a47c42553d0752e53f3e81"
+}

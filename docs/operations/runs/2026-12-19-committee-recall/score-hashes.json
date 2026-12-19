@@ -1,0 +1,9 @@
+{
+  "forecast_lock": "d66e70ec9763a8420fff5ef3cea254dca92e465a652ddd29218cb5b6a4f7a067",
+  "scores": {
+    "data/committee-recall-20261219/results/cases.tsv": "929f640697ca44c07e22a09e5ed2d770895f814d0fc92dfb4c1571a7b8dfd733",
+    "data/committee-recall-20261219/results/selected.json": "48728157a4c906dd84ed057fe6d89d09535217d087ec7a7294fbf07f9d99a35c",
+    "data/committee-recall-20261219/results/summary.json": "68fe4e42a639c1650facfc1fb79364ef67104534c41ed34b5c08b22561d83a67"
+  },
+  "utc": "2026-12-19T08:12:11.636077+00:00"
+}

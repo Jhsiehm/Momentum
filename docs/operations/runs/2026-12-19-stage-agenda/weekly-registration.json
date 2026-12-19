@@ -1,0 +1,51 @@
+{
+  "code": {
+    "docs/operations/runs/2026-12-19-stage-agenda/weekly-protocol.md": "c2aacda39c2bc501aa87146f9cb9e56af856207d714865e41e00e4834b0dda83",
+    "scripts/agenda_weekly.py": "12dab02c2fa1fd5e9a024b3b081b01cb8a10c47445028530dbc284ce1f34b5ee",
+    "tests/test_agenda_weekly.py": "0c244a13b18533c39dc7e03831d1bda4a10a762b513499a6f3ebe248f545d642"
+  },
+  "externally_timestamped": false,
+  "image": "sha256:aa4a57ef3b8da39798138f4140e95cd2058cb1e0b02f0f6482c17b1a33dbd515",
+  "inputs": {
+    "data/agenda-20261219/actions/events.tsv": "3f2561cbddb46ae05cefc01700648e568ecee9aef9a273c18530533cf872b800",
+    "data/agenda-20261219/house/manifest.json": "6f45514b014220cfb48b6a1a820becfe8526d1a22ac0639b93504f084e2e2499",
+    "data/agenda-20261219/house/notices.tsv": "060a7212e893a6849a29a10da04cc500fea451931826fa8e7f861b694b6122a8",
+    "data/agenda-20261219/senate/manifest.json": "c285d5bf6a2a35cda79ed85ccf512fdc5124a901e82a342650691c7675a2c8f7",
+    "data/agenda-20261219/senate/notices.tsv": "3e7a114e943d8cc4bc891050a0c38b8a719e7e99caffa86bf0554314324bd0ea",
+    "data/backtest-20261218/run1/prior-ids.txt": "cfb91af17645503ff395691a2c4c8c8bade75f73c9c1ae107f4ec01d6d616d54",
+    "data/priority-20261219/run1/partition/test.jsonl": "b794b9e29fe8b3c9bba9ebc466195f874492841c24872966033f0fd12ee0dd77",
+    "data/priority-20261219/run1/partition/train.jsonl": "64249a35e6eafd855d69a6a1c2f4074ae975f0315ec03cfc747df70ab8832e0b",
+    "data/priority-20261219/source/inventory.tsv": "9041361c9773bbf6b854d4ae9de8bd0d78d54e976953ab5bbb2ec2c8615053dd",
+    "data/stage-study/projection3/BILLSTATUS-115-hr.jsonl": "c4c9e4d47fc6e39b6b8b7ba78d1a224e5c3c82574a58b79c895c249cc9384279",
+    "data/stage-study/projection3/BILLSTATUS-115-s.jsonl": "42bc6db01895fa4e58f6b5bb376ecfc85a0acee5f97aa6567c8e5865d14eb99a",
+    "data/stage-study/projection3/BILLSTATUS-116-hr.jsonl": "b4cd23d687a0e815202994598df2b9486994c48fecb9843663b00a5397ace878",
+    "data/stage-study/projection3/BILLSTATUS-116-s.jsonl": "3ed17db95f2d94614e0ff65eb77873355aacefd344c4bd4fa1d2f4498686e8ff",
+    "data/stage-study/projection3/BILLSTATUS-117-hr.jsonl": "fd0d98ae8c24d3f7740beb844066ba8c25a9b98068ee958af476494c46a5badf",
+    "data/stage-study/projection3/BILLSTATUS-117-s.jsonl": "ba76b4018bbb1d9e03b9fa86c0b23f8feee4722d578327b481c892c2f2689945",
+    "data/stage-study/projection3/BILLSTATUS-118-hr.jsonl": "17ecf64689c6e1f9425be1796b11584afe49338ba35868d13b4748791580c095",
+    "data/stage-study/projection3/BILLSTATUS-118-s.jsonl": "18be17d1d8cb23c71756040e823faf9618e84ef030aa72b1aa078c223b63fac4",
+    "data/stage-study/projection3/BILLSTATUS-119-hr.jsonl": "3fbe5ca96418fb13294574f513b47f299c3165a6f7a7402e4dc8cf8a2562d135",
+    "data/stage-study/projection3/BILLSTATUS-119-s.jsonl": "14b492723609cebcbe823f88d076e0fd2d093d3dc4166504a5cbac2a51e763c9",
+    "data/stage-study/projection3/index.json": "62e18e31972292dc53491e7993103a7c25db873eae0696e4fb610a2c65066dda"
+  },
+  "last_date": "2026-12-10",
+  "prepared": {
+    "data/agenda-20261219/weekly/source/cases.tsv": "b72f1c96394667d9f96f9563ea3205cb2bd151f97f7c819ba2d493f4c5b1c29c",
+    "data/agenda-20261219/weekly/source/coverage.json": "23e53910ea45d6b7fb08bda70f6cc0fc17d7cda7c8b069f52ee3c97b25416913",
+    "data/agenda-20261219/weekly/source/labels.tsv": "1a37f70a4645aded3cd14682dbdde3062e8ab9fa696d48ca5658cf8a21d55acc",
+    "data/agenda-20261219/weekly/source/train.tsv": "c0f02c93224f004e089ed7a31bc32aaaa8ccdd6403a3a00d3e2e65375144179a"
+  },
+  "release_eligible": false,
+  "retrospective": true,
+  "test": [
+    117,
+    118,
+    119
+  ],
+  "train": [
+    115,
+    116
+  ],
+  "utc": "2026-12-19T06:31:29.786372+00:00",
+  "version": "agenda-weekly-v1"
+}

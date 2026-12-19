@@ -1,5 +1,59 @@
 # Changelog
 
+## 2026-12-19 — New-bill forecasts and weekly committee alerts
+
+- Added an [opt-in, append-only research ledger](docs/operations/runs/2026-12-19-committee-recall/freeze.md) for both chambers with full census scans, retries, frozen probabilities, local verification and an optional macOS login worker.
+- Added [weekly recall comparisons](docs/operations/runs/2026-12-19-committee-recall.md) to Stage backtest. The pooled candidate recovered two events and lost one in the primary 20-review queue. Higher recall at the 50% threshold required substantially more alerts. The baseline remains in place.
+
+## 2026-12-19 — Committee calendars and longer training history
+
+- Added a [read-only stage comparison](docs/operations/runs/2026-12-19-expanded-agenda.md) with 11 targets, seven overlapping evaluation groups, calendar and family uncertainty, 57 parent bodies, and a separate [next-week committee test](docs/operations/runs/2026-12-19-expanded-agenda/weekly.md).
+- Published the registrations, fitted research coefficients, exposure and selection audits, case ledgers, [all reviewed stage mistakes](docs/operations/runs/2026-12-19-expanded-agenda/errors.md) and [offline replay instructions](docs/operations/runs/2026-12-19-expanded-agenda/replay.md). First-time 119th stage tests did not clear the practical improvement screen. Live forecasts and audit gates are unchanged.
+
+## 2026-12-19 — Committee agendas and weekly forecasts
+
+- Added [committee agendas, party margins and election timing](docs/operations/runs/2026-12-19-stage-agenda.md) to the read-only Stage backtest view. Compare ten models, date and family intervals, and case-level evidence for 33 stage and time combinations.
+- [Named meeting notices](docs/operations/runs/2026-12-19-stage-agenda/weekly.md) helped forecast next-week committee work, with sparse coverage. No stage met the registered improvement rule. No live model changed.
+
+## 2026-12-19 — Priority, scheduling and coalition results
+
+- Added a read-only [stage comparison](docs/operations/runs/2026-12-19-stage-priority.md) for ten model variants across nine 90-day and two 14-day questions. It includes dated hearings, House floor postings, sponsor and backer history, election timing and reciprocal support.
+- Published [all paired results](docs/operations/runs/2026-12-19-stage-priority/comparisons.md) and the [research register](docs/research/STAGE_STUDIES.md). Neither expanded model qualified on new families. The audit retained two spurious notice flags and the UI identifies the lack of variation. No live model changed.
+
+## 2026-12-19 — Stage-specific hierarchical forecasts and bill text search
+
+- Added a read-only [four-model comparison](docs/operations/runs/2026-12-19-stage-hierarchy.md) with 20,615 new-family evaluations and a separate replay of 76,379 earlier test observations. No candidate cleared the practical benchmark. Live forecasts are unchanged.
+- Added [searchable policy, mechanism, geographic and action groups](docs/operations/runs/2026-12-19-stage-hierarchy/topics.md) and a separate text lookup across 91,262 XML documents with version, session, introduced-only filters and Congress.gov links.
+
+## 2026-12-19 — Legislative category comparisons
+
+- Added a searchable historical comparison to the Stage backtest view with eight grouping options, four outcomes, uncertainty, ranking filters and timing-adjusted comparisons.
+- Published the [policy analysis and reproducible case tables](docs/operations/runs/2026-12-18-policy-atlas.md), including dated adverse actions, evidence gaps, independent label review and a separate check of whether policy improved the frozen predictions.
+
+## 2026-12-18 — Stage prediction backtest
+
+- Added **More tools → Stage backtest** with per-Congress probability scores, threshold errors, feature comparisons, sample warnings and a JSON download.
+- Completed [108 Docker fits and reviewed 76,379 test observations](docs/operations/runs/2026-12-18-stage-backtest.md). Five early targets improved. All four later targets lost to the reference. No live model or certification change.
+
+## 2026-12-18 — Bill advancement and congressional member histories
+
+- Added [30 examples, stage cohorts and a passage performance audit](docs/operations/runs/2026-12-18-stage-trends.md). The historical comparison covers 53,182 eligible introductions and separates passage, additional chamber action and enactment.
+- Added reproducible case tables and spreadsheet builders, committee and topic breakdowns, a review of 696 second-chamber stalls and a local lookup for bill sponsors, cosponsors and individual House and Senate roll calls.
+- Compared previous-Congress sponsor and voting histories among similar bills. Prior sponsor passage showed a more consistent association than party agreement. No passage model was fitted or validated, and prospective gates remain unchanged.
+
+## 2026-11-12 — Forecasting-first passage study and independently checked source ledger
+
+- Added a comprehensive execution plan and separate day-30 / next-90-day passage protocol, with a strong stage/chamber/time-remaining reference and matched probability, calibration and prioritization diagnostics.
+- Added exact source capture, immutable local paired-forecast receipts and independent replay. The 20-bill live source pilot completed 22 requests; all cases and hashes replayed independently. Missing passage evidence remains unresolved. No passage model was fitted or forecast accuracy established.
+- Independent agents found and repaired timestamp-equivalent duplicate issuance, ambiguous XML identities and evidence-mode/chronology gaps. Added adverse-input, concurrency, interruption, CLI and deliberately disabled-guard checks. Made the legacy inventory transport test self-contained with a synthetic ZIP and valid control.
+- Final suite: 978 tests run, no failures, one existing retained-data integration skip; 88 focused tests also pass under optimized Python. Prospective launch remains blocked on reviewed evidence, model artifacts and independent timestamps.
+
+## 2026-11-12 — Failure-path audit hardening
+
+- Passage identity and frozen-output checks remain active under optimized Python.
+- Evaluation rejects duplicate or malformed outcomes/predictions and compares normalized timestamps.
+- Prospective capture rejects clock rollback during issuance; independent attestation remains unavailable.
+
 ## 2026-11-11 — Context comparison completed after source-contract corrections
 
 - Removed the publication-completeness exclusion from the separate action-based design and corrected exact signing-annotation handling while requiring independent law-number/date evidence. Preserved previous failures and every label change.

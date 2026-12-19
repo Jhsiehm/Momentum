@@ -1,0 +1,14 @@
+id	family	checkpoint	horizon	type	action	next_event	observed	schedule_gain	source
+hr10152-119	hr10152-119	2026-08-27	2026-11-25	Committee	Referred to the Subcommittee on Commerce, Manufacturing, and Trade.	2026-09-01	1	0.08347738690991202	BILLSTATUS-119hr10152.xml
+hr10158-119	hr10158-119	2026-08-27	2026-11-25	Committee	Referred to the Subcommittee on Commerce, Manufacturing, and Trade.	2026-09-01	1	0.08954118865901062	BILLSTATUS-119hr10158.xml
+hr10163-119	hr10163-119	2026-08-27	2026-11-25	Committee	Referred to the Subcommittee on Commerce, Manufacturing, and Trade.	2026-09-01	1	0.07561276111358184	BILLSTATUS-119hr10163.xml
+hr10170-119	hr10170-119	2026-08-27	2026-11-25	Committee	Referred to the Subcommittee on Commerce, Manufacturing, and Trade.	2026-09-01	1	0.12931642798611287	BILLSTATUS-119hr10170.xml
+hr9612-119	hr9612-119	2026-07-09	2026-10-07	Committee	Referred to the Subcommittee on Energy.	2026-07-14	1	0.12809041369898921	BILLSTATUS-119hr9612.xml
+hr9613-119	hr9613-119	2026-07-09	2026-10-07	Committee	Referred to the Subcommittee on Energy.	2026-07-14	1	0.0648592677135652	BILLSTATUS-119hr9613.xml
+hr9614-119	hr9614-119	2026-07-09	2026-10-07	Committee	Referred to the Subcommittee on Energy.	2026-07-14	1	0.026502875880358046	BILLSTATUS-119hr9614.xml
+hr9615-119	hr9615-119	2026-07-09	2026-10-07	Committee	Referred to the Subcommittee on Environment.	2026-07-14	1	0.07788321185610536	BILLSTATUS-119hr9615.xml
+hr9616-119	hr9616-119	2026-07-09	2026-10-07	Committee	Referred to the Subcommittee on Environment.	2026-07-14	1	0.13395312823835698	BILLSTATUS-119hr9616.xml
+hr9617-119	hr9617-119	2026-07-09	2026-10-07	Committee	Referred to the Subcommittee on Environment.	2026-07-14	1	0.11774681487761818	BILLSTATUS-119hr9617.xml
+hr9618-119	hr9618-119	2026-07-09	2026-10-07	Committee	Referred to the Subcommittee on Environment.	2026-07-14	1	0.12861476345513884	BILLSTATUS-119hr9618.xml
+s5221-119	hr10066-119	2026-08-03	2026-11-01	Calendars	Introduced in the Senate. Read the first time. Placed on Senate Legislative Calendar under Read the First Time.	NA	0	-0.006912681355158009	BILLSTATUS-119s5221.xml
+s5271-119	key:a8bc73e05f35c70e8603c554082fef7a3be11c68f3ae91e19e8feebaa5c98a9e	2026-08-05	2026-11-03	Calendars	Introduced in the Senate. Read the first time. Placed on Senate Legislative Calendar under Read the First Time.	2026-08-08	1	0.11048415852217341	BILLSTATUS-119s5271.xml

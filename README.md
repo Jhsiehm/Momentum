@@ -6,7 +6,27 @@ Momentum brings official-source imports, bill collections, research conversation
 
 ## Current research priority
 
-The current research focus is rigorous evaluation of own-bill enactment forecasts at day 180. The [paper protocol](docs/research/PAPER_PROTOCOL_V1.md), [validation-readiness audit](docs/research/VALIDATION_READINESS.md) and [working paper draft](docs/research/PAPER_DRAFT_V1.md) distinguish exposed historical development from proposed prospective evaluation. No independent historical validation cohort is currently established; real scoring remains blocked pending evidence review and prospective controls. The [cross-Congress campaign receipt](docs/operations/runs/20261105-cross-congress-campaign.md) records the data, methods, limitations, and results. The separate [day-30 originating-chamber passage benchmark](docs/SEQUENTIAL_BENCHMARK.md) still requires additional evidence. Reliable forecasting improvement remains unestablished; research results do not automatically promote models.
+Open **More tools → Stage backtest → Weekly committee alerts** to compare recall, precision and workload for the [current model and a partially pooled alternative](docs/operations/runs/2026-12-19-committee-recall.md). In the primary historical comparison, the alternative found one additional event in 2,000 reviews. The gain was inconclusive.
+
+**New bill estimates** shows a separate [opt-in research ledger](docs/operations/runs/2026-12-19-committee-recall/freeze.md) for newly published House and Senate bills. It records first-observation probabilities, errors and shortened follow-up windows. It has no prospective accuracy result or certified release approval.
+
+Open **More tools → Stage backtest → Expanded committee coverage and longer training history** to explore [12 Congresses and 57 committee bodies](docs/operations/runs/2026-12-19-expanded-agenda.md). Expanded schedules helped predict next-week committee work. Two 90-day passage comparisons met the improvement rule in the combined 119th sample. [First-time test bills had no observed passages in those windows](docs/operations/runs/2026-12-19-expanded-agenda/populations.md), so the study does not establish better passage forecasts on new bills. Live models are unchanged.
+
+Open **More tools → Stage backtest → Committee agendas, party margins and elections** for the [date-held Docker comparison](docs/operations/runs/2026-12-19-stage-agenda.md). No stage met the 2% improvement rule. In the [weekly test](docs/operations/runs/2026-12-19-stage-agenda/weekly.md), notices naming bills reduced error in forecasting next-week committee activity. They covered just 511 of 1,240,690 test weeks. Live forecasts remain unchanged.
+
+Open **More tools → Stage backtest → Priority, scheduling and coalition results** for the [priority comparison](docs/operations/runs/2026-12-19-stage-priority.md). Neither expanded model cleared the improvement threshold on new bill families. Most of the early scheduling gain came from a handful of bills handled together. The [study register](docs/research/STAGE_STUDIES.md) links the methods, paired results, error reviews, numerical exceptions and next hypotheses. Live forecasts are unchanged.
+
+Open **More tools → Stage backtest** to [compare four models on 6,402 new-family bills](docs/operations/runs/2026-12-19-stage-hierarchy.md). Neither hierarchy met the improvement benchmark. Search scores by stage, policy, bill type, geography or action. The [bill text search](docs/operations/runs/2026-12-19-stage-hierarchy/topics.md) finds country and action mentions in the same legislative version, with an introduced-text filter and links to Congress.gov. These mentions do not establish the bill’s position or target.
+
+Explore **Policy and topic comparisons** in the Stage backtest view. The [policy analysis](docs/operations/runs/2026-12-18-policy-atlas.md) covers 56,606 introductions and separates initial movement, first passage, both chambers and enactment. Search and filter by policy, type, industry or public domain, sector, topic and committee. The [review](docs/operations/runs/2026-12-18-policy-atlas/label-review.md) documents classification mistakes and incomplete subject indexing.
+
+Open **More tools → Stage backtest** for the [Docker study of 90-day advancement](docs/operations/runs/2026-12-18-stage-backtest.md). It compares nine targets on 23,312 later-Congress bills held out of fitting. The full model improved probability error on five early targets and lost on four later targets. The app shows error, uncertainty, missed events and which inputs helped at each stage. These reconstructed historical outcomes were already studied during development. The experimental models do not issue live forecasts.
+
+The [December 2026 bill advancement study](docs/operations/runs/2026-12-18-stage-trends.md) follows bills through six legislative stages and compares 53,182 historical introductions by committee, policy, timing, party control and sponsor history. The [case tables](docs/operations/runs/2026-12-18-stage-cases/README.md) include bill-level outcomes and exclusions. The [performance audit](docs/operations/runs/2026-12-18-passage-performance-audit.md) found no eligible paired passage forecasts to score. Historical differences are exploratory.
+
+Momentum now follows a [forecasting-first execution plan](docs/research/FORECASTING_FIRST_PLAN_V1.md). A separate [day-30 / next-90-day originating-chamber passage study](docs/research/PASSAGE90_PROTOCOL_V1.md) adds explicit target and population contracts, a strong stage/chamber/time-remaining reference, paired metrics, and an immutable source/forecast ledger. The [first source pilot](docs/operations/runs/20261112-passage90-foundation.md) collected 20 bills and was independently replayed; it produced no certified labels, fitted passage model or validated forecasts. Prospective launch remains blocked on reviewed evidence, model artifacts and independent timestamps.
+
+The existing enactment programme evaluates own-bill forecasts at day 180. The [paper protocol](docs/research/PAPER_PROTOCOL_V1.md), [validation-readiness audit](docs/research/VALIDATION_READINESS.md) and [working paper draft](docs/research/PAPER_DRAFT_V1.md) distinguish exposed historical development from proposed prospective evaluation. No independent historical validation cohort is currently established; real scoring remains blocked pending evidence review and prospective controls. The [cross-Congress campaign receipt](docs/operations/runs/20261105-cross-congress-campaign.md) records the data, methods, limitations, and results. The separate [day-30 originating-chamber passage benchmark](docs/SEQUENTIAL_BENCHMARK.md) still requires additional evidence. Reliable forecasting improvement remains unestablished; research results do not automatically promote models.
 
 The [experiment validity recovery plan](docs/research/EXPERIMENT_VALIDITY_RECOVERY_PLAN.md) separates source-integrity fixes, provisional bill annotation, protected quality evaluation and predictive testing. Candidate quotation coverage is not semantic accuracy.
 
@@ -49,8 +69,12 @@ Never commit `.env` or API keys. You can use direct research and organization sc
 
 ## Development
 
+The application itself needs no third-party packages. The complete research test suite also needs the pinned numerical packages in an isolated environment:
+
 ```sh
-python3 -m unittest discover -s tests -v
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements-research-text-v1.txt
+.venv/bin/python -m unittest discover -s tests -v
 node --check web/app.js
 ```
 

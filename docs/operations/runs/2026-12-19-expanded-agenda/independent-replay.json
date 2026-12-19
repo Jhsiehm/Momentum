@@ -1,0 +1,2091 @@
+{
+  "cohorts": {
+    "114": 27459,
+    "117": 38138,
+    "118": 41832,
+    "119": 43136,
+    "119_repeat": 24658,
+    "119_strict": 104,
+    "119_unscored": 18478
+  },
+  "comparisons": 781,
+  "components": 70750,
+  "draws_per_resample": 10000,
+  "fits_checked": 165,
+  "hashes": {
+    "early": "765d926cda216683bf6d1177c42467f6f87801b6acd152496d0dffefd9c97364",
+    "early_lock": "34677ce2da9dbdef820b4dbb0e4c064b7c690a34166959f3e24632f06f274828",
+    "partition": "6593a9f8c7d80a8a49b5bec23f23380c1fe73dc15ec7419fbad829dbd9d13ec1",
+    "registration": "63f72e7e33408cbf980773b308408183e758547f3e528d2a5fdaf01a1cbe5b6d",
+    "results": "dd75eda0fca13bcb4e417ba2f4559ce4d37992a2c2a343de1b9d133778e6143c",
+    "rolling": "225324795513439b0f889c78fbb067d16402ab55fb6e4535191f527223635731",
+    "rolling_lock": "68a1da5e473b392336d3a30525e997570bac0fbdcc20d1de32c3dcdf3b2c8cd8",
+    "score_lock": "b135f180e8e97fd77c685b7131b87529f8219e327d3b4ac53543a740144bb306",
+    "static": "35dd8116011b14b6174b92b9a4c6836b5f5d438e3280d771176ef212b41e3471",
+    "static_lock": "3b4aa3d42650b0536f60af57f7e2235641845b42253ec0f54a4b4d1b184cc2bb"
+  },
+  "interval_endpoints": 3124,
+  "inventory": 144388,
+  "limits": "Starts at normalized title hashes, links, actions, sponsor records, policy labels, priority and coalition blocks, notices and seat histories. Checks derived windows and outcomes, joins, temporal separation and arithmetic. No reclassification, external timestamping, prospective test or causal identification.",
+  "maximum_gradient": 9.553928957102629e-08,
+  "maximum_interval_error": 2.498001805406602e-16,
+  "maximum_prediction_error": 1.1102230246251565e-16,
+  "mode": "retrospective",
+  "nonempty": 66,
+  "normalized_windows": 496541,
+  "probabilities": 1155904,
+  "release_eligible": false,
+  "replayed_legacy_cases": 103949,
+  "reviewer_fits": 0,
+  "stages": {
+    "committee": {
+      "cohorts": {
+        "114": {
+          "comparisons": 8,
+          "max_interval_error": 1.1796119636642288e-16,
+          "n": 1478,
+          "prior_evaluation_family_cases": 0,
+          "prior_training_family_cases": 500
+        },
+        "117": {
+          "comparisons": 9,
+          "max_interval_error": 1.457167719820518e-16,
+          "n": 1463,
+          "prior_evaluation_family_cases": 1463,
+          "prior_training_family_cases": 0
+        },
+        "118": {
+          "comparisons": 9,
+          "max_interval_error": 9.71445146547012e-17,
+          "n": 1660,
+          "prior_evaluation_family_cases": 1660,
+          "prior_training_family_cases": 0
+        },
+        "119": {
+          "comparisons": 15,
+          "max_interval_error": 1.3183898417423734e-16,
+          "n": 1299,
+          "prior_evaluation_family_cases": 1299,
+          "prior_training_family_cases": 0
+        },
+        "119_repeat": {
+          "comparisons": 15,
+          "max_interval_error": 1.700029006457271e-16,
+          "n": 970,
+          "prior_evaluation_family_cases": 970,
+          "prior_training_family_cases": 0
+        },
+        "119_strict": {
+          "comparisons": 0,
+          "max_interval_error": 0.0,
+          "n": 0,
+          "prior_evaluation_family_cases": 0,
+          "prior_training_family_cases": 0
+        },
+        "119_unscored": {
+          "comparisons": 15,
+          "max_interval_error": 1.6306400674181987e-16,
+          "n": 329,
+          "prior_evaluation_family_cases": 329,
+          "prior_training_family_cases": 0
+        }
+      },
+      "phases": {
+        "early": {
+          "fits": {
+            "both": {
+              "gradient": 7.413054523529305e-11,
+              "levels": 480,
+              "margin_cells_clipped": 0,
+              "slopes": 142,
+              "training": 5127
+            },
+            "broad_control": {
+              "gradient": 7.673764618534862e-11,
+              "levels": 480,
+              "margin_cells_clipped": 0,
+              "slopes": 149,
+              "training": 5127
+            },
+            "coverage": {
+              "gradient": 2.325647298654851e-09,
+              "levels": 293,
+              "margin_cells_clipped": 0,
+              "slopes": 135,
+              "training": 1462
+            },
+            "history": {
+              "gradient": 6.594533838270855e-11,
+              "levels": 480,
+              "margin_cells_clipped": 0,
+              "slopes": 132,
+              "training": 5127
+            },
+            "narrow": {
+              "gradient": 2.1834660130296e-09,
+              "levels": 293,
+              "margin_cells_clipped": 0,
+              "slopes": 126,
+              "training": 1462
+            },
+            "short_control": {
+              "gradient": 1.9733593390001275e-09,
+              "levels": 293,
+              "margin_cells_clipped": 2949,
+              "slopes": 141,
+              "training": 1462
+            }
+          },
+          "held": 1478,
+          "max_error": 1.1102230246251565e-16,
+          "probabilities": 8868,
+          "training": 5127
+        },
+        "rolling": {
+          "fits": {
+            "candidate": {
+              "gradient": 9.351126032633873e-11,
+              "levels": 564,
+              "margin_cells_clipped": 100,
+              "slopes": 160,
+              "training": 10306
+            },
+            "limited": {
+              "gradient": 8.912106542655583e-11,
+              "levels": 564,
+              "margin_cells_clipped": 100,
+              "slopes": 158,
+              "training": 10306
+            },
+            "rolling": {
+              "gradient": 9.461103463712962e-11,
+              "levels": 564,
+              "margin_cells_clipped": 0,
+              "slopes": 151,
+              "training": 10306
+            }
+          },
+          "held": 1299,
+          "max_error": 1.1102230246251565e-16,
+          "probabilities": 3897,
+          "training": 10306
+        },
+        "static": {
+          "fits": {
+            "both": {
+              "gradient": 3.392620497142014e-11,
+              "levels": 540,
+              "margin_cells_clipped": 0,
+              "slopes": 151,
+              "training": 8362
+            },
+            "broad_control": {
+              "gradient": 3.453127971823726e-11,
+              "levels": 540,
+              "margin_cells_clipped": 5896,
+              "slopes": 159,
+              "training": 8362
+            },
+            "coverage": {
+              "gradient": 8.230486890441722e-10,
+              "levels": 328,
+              "margin_cells_clipped": 0,
+              "slopes": 142,
+              "training": 1947
+            },
+            "history": {
+              "gradient": 3.224085058715735e-11,
+              "levels": 540,
+              "margin_cells_clipped": 0,
+              "slopes": 149,
+              "training": 8362
+            },
+            "narrow": {
+              "gradient": 7.95081683217097e-10,
+              "levels": 328,
+              "margin_cells_clipped": 0,
+              "slopes": 141,
+              "training": 1947
+            },
+            "short_control": {
+              "gradient": 8.641417550533308e-10,
+              "levels": 328,
+              "margin_cells_clipped": 5896,
+              "slopes": 150,
+              "training": 1947
+            }
+          },
+          "held": 4422,
+          "max_error": 1.1102230246251565e-16,
+          "maximum_legacy_error": 0.0,
+          "probabilities": 30954,
+          "replayed_legacy_cases": 4093,
+          "training": 8362
+        }
+      }
+    },
+    "committee_next": {
+      "cohorts": {
+        "114": {
+          "comparisons": 8,
+          "max_interval_error": 9.86623976961809e-17,
+          "n": 1478,
+          "prior_evaluation_family_cases": 0,
+          "prior_training_family_cases": 500
+        },
+        "117": {
+          "comparisons": 9,
+          "max_interval_error": 1.5699247457590104e-16,
+          "n": 1463,
+          "prior_evaluation_family_cases": 1463,
+          "prior_training_family_cases": 0
+        },
+        "118": {
+          "comparisons": 9,
+          "max_interval_error": 8.023096076392733e-17,
+          "n": 1660,
+          "prior_evaluation_family_cases": 1660,
+          "prior_training_family_cases": 0
+        },
+        "119": {
+          "comparisons": 15,
+          "max_interval_error": 2.42861286636753e-16,
+          "n": 1299,
+          "prior_evaluation_family_cases": 1299,
+          "prior_training_family_cases": 0
+        },
+        "119_repeat": {
+          "comparisons": 15,
+          "max_interval_error": 1.457167719820518e-16,
+          "n": 970,
+          "prior_evaluation_family_cases": 970,
+          "prior_training_family_cases": 0
+        },
+        "119_strict": {
+          "comparisons": 0,
+          "max_interval_error": 0.0,
+          "n": 0,
+          "prior_evaluation_family_cases": 0,
+          "prior_training_family_cases": 0
+        },
+        "119_unscored": {
+          "comparisons": 15,
+          "max_interval_error": 1.8735013540549517e-16,
+          "n": 329,
+          "prior_evaluation_family_cases": 329,
+          "prior_training_family_cases": 0
+        }
+      },
+      "phases": {
+        "early": {
+          "fits": {
+            "both": {
+              "gradient": 6.933266287478812e-11,
+              "levels": 480,
+              "margin_cells_clipped": 0,
+              "slopes": 140,
+              "training": 5122
+            },
+            "broad_control": {
+              "gradient": 7.142264167245282e-11,
+              "levels": 480,
+              "margin_cells_clipped": 0,
+              "slopes": 147,
+              "training": 5122
+            },
+            "coverage": {
+              "gradient": 3.3397906359965493e-09,
+              "levels": 293,
+              "margin_cells_clipped": 0,
+              "slopes": 133,
+              "training": 1461
+            },
+            "history": {
+              "gradient": 6.06726988528622e-11,
+              "levels": 480,
+              "margin_cells_clipped": 0,
+              "slopes": 130,
+              "training": 5122
+            },
+            "narrow": {
+              "gradient": 3.0641599684010437e-09,
+              "levels": 293,
+              "margin_cells_clipped": 0,
+              "slopes": 124,
+              "training": 1461
+            },
+            "short_control": {
+              "gradient": 2.893907845942425e-09,
+              "levels": 293,
+              "margin_cells_clipped": 2949,
+              "slopes": 139,
+              "training": 1461
+            }
+          },
+          "held": 1478,
+          "max_error": 1.1102230246251565e-16,
+          "probabilities": 8868,
+          "training": 5122
+        },
+        "rolling": {
+          "fits": {
+            "candidate": {
+              "gradient": 1.0654551943674057e-10,
+              "levels": 564,
+              "margin_cells_clipped": 100,
+              "slopes": 158,
+              "training": 10301
+            },
+            "limited": {
+              "gradient": 1.0166011055971064e-10,
+              "levels": 564,
+              "margin_cells_clipped": 100,
+              "slopes": 156,
+              "training": 10301
+            },
+            "rolling": {
+              "gradient": 1.0720954930976611e-10,
+              "levels": 564,
+              "margin_cells_clipped": 0,
+              "slopes": 149,
+              "training": 10301
+            }
+          },
+          "held": 1299,
+          "max_error": 1.1102230246251565e-16,
+          "probabilities": 3897,
+          "training": 10301
+        },
+        "static": {
+          "fits": {
+            "both": {
+              "gradient": 3.757908714703594e-11,
+              "levels": 540,
+              "margin_cells_clipped": 0,
+              "slopes": 149,
+              "training": 8357
+            },
+            "broad_control": {
+              "gradient": 3.8173666335708685e-11,
+              "levels": 540,
+              "margin_cells_clipped": 5896,
+              "slopes": 157,
+              "training": 8357
+            },
+            "coverage": {
+              "gradient": 8.698324772455799e-10,
+              "levels": 328,
+              "margin_cells_clipped": 0,
+              "slopes": 142,
+              "training": 1947
+            },
+            "history": {
+              "gradient": 3.5762848432164315e-11,
+              "levels": 540,
+              "margin_cells_clipped": 0,
+              "slopes": 147,
+              "training": 8357
+            },
+            "narrow": {
+              "gradient": 8.388891323200917e-10,
+              "levels": 328,
+              "margin_cells_clipped": 0,
+              "slopes": 141,
+              "training": 1947
+            },
+            "short_control": {
+              "gradient": 9.088851716802424e-10,
+              "levels": 328,
+              "margin_cells_clipped": 5896,
+              "slopes": 150,
+              "training": 1947
+            }
+          },
+          "held": 4422,
+          "max_error": 1.1102230246251565e-16,
+          "maximum_legacy_error": 0.0,
+          "probabilities": 30954,
+          "replayed_legacy_cases": 4093,
+          "training": 8357
+        }
+      }
+    },
+    "day30": {
+      "cohorts": {
+        "114": {
+          "comparisons": 8,
+          "max_interval_error": 2.4774019641293776e-17,
+          "n": 7153,
+          "prior_evaluation_family_cases": 0,
+          "prior_training_family_cases": 2541
+        },
+        "117": {
+          "comparisons": 9,
+          "max_interval_error": 1.6263032587282567e-17,
+          "n": 10397,
+          "prior_evaluation_family_cases": 10397,
+          "prior_training_family_cases": 0
+        },
+        "118": {
+          "comparisons": 9,
+          "max_interval_error": 1.5612511283791264e-17,
+          "n": 11330,
+          "prior_evaluation_family_cases": 11330,
+          "prior_training_family_cases": 0
+        },
+        "119": {
+          "comparisons": 15,
+          "max_interval_error": 1.2793585635328952e-17,
+          "n": 12826,
+          "prior_evaluation_family_cases": 12793,
+          "prior_training_family_cases": 0
+        },
+        "119_repeat": {
+          "comparisons": 15,
+          "max_interval_error": 2.6020852139652106e-17,
+          "n": 6998,
+          "prior_evaluation_family_cases": 6998,
+          "prior_training_family_cases": 0
+        },
+        "119_strict": {
+          "comparisons": 15,
+          "max_interval_error": 1.3552527156068805e-19,
+          "n": 33,
+          "prior_evaluation_family_cases": 0,
+          "prior_training_family_cases": 0
+        },
+        "119_unscored": {
+          "comparisons": 15,
+          "max_interval_error": 2.8189256484623115e-18,
+          "n": 5828,
+          "prior_evaluation_family_cases": 5795,
+          "prior_training_family_cases": 0
+        }
+      },
+      "phases": {
+        "early": {
+          "fits": {
+            "both": {
+              "gradient": 1.722202144349011e-11,
+              "levels": 683,
+              "margin_cells_clipped": 0,
+              "slopes": 148,
+              "training": 28030
+            },
+            "broad_control": {
+              "gradient": 1.8549581087736605e-11,
+              "levels": 683,
+              "margin_cells_clipped": 0,
+              "slopes": 155,
+              "training": 28030
+            },
+            "coverage": {
+              "gradient": 2.1706525908672376e-08,
+              "levels": 551,
+              "margin_cells_clipped": 0,
+              "slopes": 145,
+              "training": 8746
+            },
+            "history": {
+              "gradient": 1.7062184564514693e-11,
+              "levels": 683,
+              "margin_cells_clipped": 0,
+              "slopes": 139,
+              "training": 28030
+            },
+            "narrow": {
+              "gradient": 2.153063577222552e-08,
+              "levels": 551,
+              "margin_cells_clipped": 0,
+              "slopes": 136,
+              "training": 8746
+            },
+            "short_control": {
+              "gradient": 2.6417783893951054e-08,
+              "levels": 551,
+              "margin_cells_clipped": 14274,
+              "slopes": 151,
+              "training": 8746
+            }
+          },
+          "held": 7153,
+          "max_error": 1.1102230246251565e-16,
+          "probabilities": 42918,
+          "training": 28030
+        },
+        "rolling": {
+          "fits": {
+            "candidate": {
+              "gradient": 6.88786728067557e-08,
+              "levels": 747,
+              "margin_cells_clipped": 1373,
+              "slopes": 168,
+              "training": 51240
+            },
+            "limited": {
+              "gradient": 6.828045549491435e-08,
+              "levels": 747,
+              "margin_cells_clipped": 1373,
+              "slopes": 167,
+              "training": 51240
+            },
+            "rolling": {
+              "gradient": 7.126308695985751e-08,
+              "levels": 747,
+              "margin_cells_clipped": 0,
+              "slopes": 159,
+              "training": 51240
+            }
+          },
+          "held": 12826,
+          "max_error": 1.1102230246251565e-16,
+          "probabilities": 38478,
+          "training": 51240
+        },
+        "static": {
+          "fits": {
+            "both": {
+              "gradient": 7.866199423832518e-08,
+              "levels": 729,
+              "margin_cells_clipped": 0,
+              "slopes": 159,
+              "training": 41203
+            },
+            "broad_control": {
+              "gradient": 7.923272555675903e-08,
+              "levels": 729,
+              "margin_cells_clipped": 44950,
+              "slopes": 167,
+              "training": 41203
+            },
+            "coverage": {
+              "gradient": 1.7177840800111552e-08,
+              "levels": 581,
+              "margin_cells_clipped": 0,
+              "slopes": 156,
+              "training": 9421
+            },
+            "history": {
+              "gradient": 7.858009147158418e-08,
+              "levels": 729,
+              "margin_cells_clipped": 0,
+              "slopes": 158,
+              "training": 41203
+            },
+            "narrow": {
+              "gradient": 1.647127163968247e-08,
+              "levels": 581,
+              "margin_cells_clipped": 0,
+              "slopes": 155,
+              "training": 9421
+            },
+            "short_control": {
+              "gradient": 2.55334305118478e-08,
+              "levels": 581,
+              "margin_cells_clipped": 44950,
+              "slopes": 164,
+              "training": 9421
+            }
+          },
+          "held": 34553,
+          "max_error": 1.1102230246251565e-16,
+          "maximum_legacy_error": 0.0,
+          "probabilities": 241871,
+          "replayed_legacy_cases": 28725,
+          "training": 41203
+        }
+      }
+    },
+    "first": {
+      "cohorts": {
+        "114": {
+          "comparisons": 8,
+          "max_interval_error": 1.209969624493823e-16,
+          "n": 750,
+          "prior_evaluation_family_cases": 0,
+          "prior_training_family_cases": 215
+        },
+        "117": {
+          "comparisons": 9,
+          "max_interval_error": 8.326672684688674e-17,
+          "n": 686,
+          "prior_evaluation_family_cases": 686,
+          "prior_training_family_cases": 0
+        },
+        "118": {
+          "comparisons": 9,
+          "max_interval_error": 9.584347204771859e-17,
+          "n": 561,
+          "prior_evaluation_family_cases": 561,
+          "prior_training_family_cases": 0
+        },
+        "119": {
+          "comparisons": 15,
+          "max_interval_error": 6.722053469410127e-17,
+          "n": 326,
+          "prior_evaluation_family_cases": 326,
+          "prior_training_family_cases": 0
+        },
+        "119_repeat": {
+          "comparisons": 15,
+          "max_interval_error": 6.722053469410127e-17,
+          "n": 326,
+          "prior_evaluation_family_cases": 326,
+          "prior_training_family_cases": 0
+        },
+        "119_strict": {
+          "comparisons": 0,
+          "max_interval_error": 0.0,
+          "n": 0,
+          "prior_evaluation_family_cases": 0,
+          "prior_training_family_cases": 0
+        },
+        "119_unscored": {
+          "comparisons": 0,
+          "max_interval_error": 0.0,
+          "n": 0,
+          "prior_evaluation_family_cases": 0,
+          "prior_training_family_cases": 0
+        }
+      },
+      "phases": {
+        "early": {
+          "fits": {
+            "both": {
+              "gradient": 1.2003906874578918e-11,
+              "levels": 452,
+              "margin_cells_clipped": 0,
+              "slopes": 143,
+              "training": 3430
+            },
+            "broad_control": {
+              "gradient": 1.2397727267542125e-11,
+              "levels": 452,
+              "margin_cells_clipped": 0,
+              "slopes": 150,
+              "training": 3430
+            },
+            "coverage": {
+              "gradient": 8.643313095628435e-09,
+              "levels": 249,
+              "margin_cells_clipped": 0,
+              "slopes": 135,
+              "training": 735
+            },
+            "history": {
+              "gradient": 1.151511004604533e-11,
+              "levels": 452,
+              "margin_cells_clipped": 0,
+              "slopes": 138,
+              "training": 3430
+            },
+            "narrow": {
+              "gradient": 8.365678174065277e-09,
+              "levels": 249,
+              "margin_cells_clipped": 0,
+              "slopes": 130,
+              "training": 735
+            },
+            "short_control": {
+              "gradient": 1.522140274869306e-08,
+              "levels": 249,
+              "margin_cells_clipped": 1500,
+              "slopes": 141,
+              "training": 735
+            }
+          },
+          "held": 750,
+          "max_error": 1.1102230246251565e-16,
+          "probabilities": 4500,
+          "training": 3430
+        },
+        "rolling": {
+          "fits": {
+            "candidate": {
+              "gradient": 4.25403341762845e-09,
+              "levels": 535,
+              "margin_cells_clipped": 20,
+              "slopes": 161,
+              "training": 6312
+            },
+            "limited": {
+              "gradient": 1.1192101173791713e-11,
+              "levels": 535,
+              "margin_cells_clipped": 20,
+              "slopes": 161,
+              "training": 6312
+            },
+            "rolling": {
+              "gradient": 4.239244589697086e-09,
+              "levels": 535,
+              "margin_cells_clipped": 0,
+              "slopes": 152,
+              "training": 6312
+            }
+          },
+          "held": 326,
+          "max_error": 1.1102230246251565e-16,
+          "probabilities": 978,
+          "training": 6312
+        },
+        "static": {
+          "fits": {
+            "both": {
+              "gradient": 2.453224022687904e-09,
+              "levels": 518,
+              "margin_cells_clipped": 0,
+              "slopes": 152,
+              "training": 5339
+            },
+            "broad_control": {
+              "gradient": 2.3987046977608922e-09,
+              "levels": 518,
+              "margin_cells_clipped": 2254,
+              "slopes": 160,
+              "training": 5339
+            },
+            "coverage": {
+              "gradient": 2.6995576108725106e-10,
+              "levels": 294,
+              "margin_cells_clipped": 0,
+              "slopes": 139,
+              "training": 1203
+            },
+            "history": {
+              "gradient": 3.2342825812296458e-09,
+              "levels": 518,
+              "margin_cells_clipped": 0,
+              "slopes": 152,
+              "training": 5339
+            },
+            "narrow": {
+              "gradient": 2.246917062131981e-12,
+              "levels": 294,
+              "margin_cells_clipped": 0,
+              "slopes": 139,
+              "training": 1203
+            },
+            "short_control": {
+              "gradient": 3.0783415400081893e-10,
+              "levels": 294,
+              "margin_cells_clipped": 2254,
+              "slopes": 147,
+              "training": 1203
+            }
+          },
+          "held": 1573,
+          "max_error": 1.1102230246251565e-16,
+          "maximum_legacy_error": 0.0,
+          "probabilities": 11011,
+          "replayed_legacy_cases": 1573,
+          "training": 5339
+        }
+      }
+    },
+    "floor": {
+      "cohorts": {
+        "114": {
+          "comparisons": 8,
+          "max_interval_error": 1.0408340855860843e-16,
+          "n": 67,
+          "prior_evaluation_family_cases": 0,
+          "prior_training_family_cases": 21
+        },
+        "117": {
+          "comparisons": 9,
+          "max_interval_error": 2.7755575615628914e-17,
+          "n": 234,
+          "prior_evaluation_family_cases": 234,
+          "prior_training_family_cases": 0
+        },
+        "118": {
+          "comparisons": 9,
+          "max_interval_error": 1.2576745200831851e-16,
+          "n": 118,
+          "prior_evaluation_family_cases": 118,
+          "prior_training_family_cases": 0
+        },
+        "119": {
+          "comparisons": 15,
+          "max_interval_error": 1.1102230246251565e-16,
+          "n": 40,
+          "prior_evaluation_family_cases": 40,
+          "prior_training_family_cases": 0
+        },
+        "119_repeat": {
+          "comparisons": 15,
+          "max_interval_error": 1.1796119636642288e-16,
+          "n": 38,
+          "prior_evaluation_family_cases": 38,
+          "prior_training_family_cases": 0
+        },
+        "119_strict": {
+          "comparisons": 0,
+          "max_interval_error": 0.0,
+          "n": 0,
+          "prior_evaluation_family_cases": 0,
+          "prior_training_family_cases": 0
+        },
+        "119_unscored": {
+          "comparisons": 15,
+          "max_interval_error": 0.0,
+          "n": 2,
+          "prior_evaluation_family_cases": 2,
+          "prior_training_family_cases": 0
+        }
+      },
+      "phases": {
+        "early": {
+          "fits": {
+            "both": {
+              "gradient": 1.503185631957643e-09,
+              "levels": 227,
+              "margin_cells_clipped": 0,
+              "slopes": 137,
+              "training": 601
+            },
+            "broad_control": {
+              "gradient": 2.6044762093530016e-09,
+              "levels": 227,
+              "margin_cells_clipped": 0,
+              "slopes": 144,
+              "training": 601
+            },
+            "coverage": {
+              "gradient": 1.3963170437600314e-09,
+              "levels": 119,
+              "margin_cells_clipped": 0,
+              "slopes": 123,
+              "training": 169
+            },
+            "history": {
+              "gradient": 1.743343707241718e-11,
+              "levels": 227,
+              "margin_cells_clipped": 0,
+              "slopes": 133,
+              "training": 601
+            },
+            "narrow": {
+              "gradient": 1.3463561971023552e-09,
+              "levels": 119,
+              "margin_cells_clipped": 0,
+              "slopes": 119,
+              "training": 169
+            },
+            "short_control": {
+              "gradient": 1.023951703808812e-09,
+              "levels": 119,
+              "margin_cells_clipped": 134,
+              "slopes": 129,
+              "training": 169
+            }
+          },
+          "held": 67,
+          "max_error": 1.1102230246251565e-16,
+          "probabilities": 402,
+          "training": 601
+        },
+        "rolling": {
+          "fits": {
+            "candidate": {
+              "gradient": 1.0664513674495807e-08,
+              "levels": 303,
+              "margin_cells_clipped": 2,
+              "slopes": 159,
+              "training": 1075
+            },
+            "limited": {
+              "gradient": 1.2515937782486483e-08,
+              "levels": 303,
+              "margin_cells_clipped": 2,
+              "slopes": 158,
+              "training": 1075
+            },
+            "rolling": {
+              "gradient": 2.679776847040044e-09,
+              "levels": 303,
+              "margin_cells_clipped": 0,
+              "slopes": 150,
+              "training": 1075
+            }
+          },
+          "held": 40,
+          "max_error": 1.1102230246251565e-16,
+          "probabilities": 120,
+          "training": 1075
+        },
+        "static": {
+          "fits": {
+            "both": {
+              "gradient": 5.750766117647299e-11,
+              "levels": 264,
+              "margin_cells_clipped": 0,
+              "slopes": 150,
+              "training": 799
+            },
+            "broad_control": {
+              "gradient": 1.2482835576831108e-10,
+              "levels": 264,
+              "margin_cells_clipped": 626,
+              "slopes": 158,
+              "training": 799
+            },
+            "coverage": {
+              "gradient": 5.6600282744454195e-08,
+              "levels": 77,
+              "margin_cells_clipped": 0,
+              "slopes": 123,
+              "training": 77
+            },
+            "history": {
+              "gradient": 9.223783195566604e-12,
+              "levels": 264,
+              "margin_cells_clipped": 0,
+              "slopes": 148,
+              "training": 799
+            },
+            "narrow": {
+              "gradient": 8.031074890080447e-08,
+              "levels": 77,
+              "margin_cells_clipped": 0,
+              "slopes": 122,
+              "training": 77
+            },
+            "short_control": {
+              "gradient": 7.36393393503658e-12,
+              "levels": 77,
+              "margin_cells_clipped": 627,
+              "slopes": 131,
+              "training": 77
+            }
+          },
+          "held": 392,
+          "max_error": 1.1102230246251565e-16,
+          "maximum_legacy_error": 0.0,
+          "probabilities": 2744,
+          "replayed_legacy_cases": 390,
+          "training": 799
+        }
+      }
+    },
+    "intro": {
+      "cohorts": {
+        "114": {
+          "comparisons": 8,
+          "max_interval_error": 4.206704429243757e-17,
+          "n": 7742,
+          "prior_evaluation_family_cases": 0,
+          "prior_training_family_cases": 2789
+        },
+        "117": {
+          "comparisons": 9,
+          "max_interval_error": 1.9705374484924043e-17,
+          "n": 11069,
+          "prior_evaluation_family_cases": 11069,
+          "prior_training_family_cases": 0
+        },
+        "118": {
+          "comparisons": 9,
+          "max_interval_error": 1.474514954580286e-17,
+          "n": 12150,
+          "prior_evaluation_family_cases": 12150,
+          "prior_training_family_cases": 0
+        },
+        "119": {
+          "comparisons": 15,
+          "max_interval_error": 8.202667061210644e-18,
+          "n": 13115,
+          "prior_evaluation_family_cases": 13081,
+          "prior_training_family_cases": 0
+        },
+        "119_repeat": {
+          "comparisons": 15,
+          "max_interval_error": 1.588356182691264e-17,
+          "n": 7241,
+          "prior_evaluation_family_cases": 7241,
+          "prior_training_family_cases": 0
+        },
+        "119_strict": {
+          "comparisons": 15,
+          "max_interval_error": 4.607859233063394e-19,
+          "n": 34,
+          "prior_evaluation_family_cases": 0,
+          "prior_training_family_cases": 0
+        },
+        "119_unscored": {
+          "comparisons": 15,
+          "max_interval_error": 1.734723475976807e-18,
+          "n": 5874,
+          "prior_evaluation_family_cases": 5840,
+          "prior_training_family_cases": 0
+        }
+      },
+      "phases": {
+        "early": {
+          "fits": {
+            "both": {
+              "gradient": 1.3983664277190076e-08,
+              "levels": 693,
+              "margin_cells_clipped": 0,
+              "slopes": 133,
+              "training": 29486
+            },
+            "broad_control": {
+              "gradient": 1.5374045661542546e-08,
+              "levels": 693,
+              "margin_cells_clipped": 0,
+              "slopes": 140,
+              "training": 29486
+            },
+            "coverage": {
+              "gradient": 6.321175009208618e-10,
+              "levels": 554,
+              "margin_cells_clipped": 0,
+              "slopes": 130,
+              "training": 9076
+            },
+            "history": {
+              "gradient": 1.4041506765801424e-08,
+              "levels": 693,
+              "margin_cells_clipped": 0,
+              "slopes": 128,
+              "training": 29486
+            },
+            "narrow": {
+              "gradient": 6.402764813565748e-10,
+              "levels": 554,
+              "margin_cells_clipped": 0,
+              "slopes": 125,
+              "training": 9076
+            },
+            "short_control": {
+              "gradient": 7.385150848065319e-10,
+              "levels": 554,
+              "margin_cells_clipped": 15452,
+              "slopes": 136,
+              "training": 9076
+            }
+          },
+          "held": 7742,
+          "max_error": 1.1102230246251565e-16,
+          "probabilities": 46452,
+          "training": 29486
+        },
+        "rolling": {
+          "fits": {
+            "candidate": {
+              "gradient": 1.7579402517009513e-09,
+              "levels": 756,
+              "margin_cells_clipped": 1829,
+              "slopes": 148,
+              "training": 53769
+            },
+            "limited": {
+              "gradient": 1.7733747163881791e-09,
+              "levels": 756,
+              "margin_cells_clipped": 1829,
+              "slopes": 148,
+              "training": 53769
+            },
+            "rolling": {
+              "gradient": 1.7831752046086266e-09,
+              "levels": 756,
+              "margin_cells_clipped": 0,
+              "slopes": 139,
+              "training": 53769
+            }
+          },
+          "held": 13115,
+          "max_error": 1.1102230246251565e-16,
+          "probabilities": 39345,
+          "training": 53769
+        },
+        "static": {
+          "fits": {
+            "both": {
+              "gradient": 8.216878267532611e-09,
+              "levels": 738,
+              "margin_cells_clipped": 0,
+              "slopes": 139,
+              "training": 43267
+            },
+            "broad_control": {
+              "gradient": 8.296337655820489e-09,
+              "levels": 738,
+              "margin_cells_clipped": 47135,
+              "slopes": 147,
+              "training": 43267
+            },
+            "coverage": {
+              "gradient": 2.30618280100067e-09,
+              "levels": 586,
+              "margin_cells_clipped": 0,
+              "slopes": 135,
+              "training": 9868
+            },
+            "history": {
+              "gradient": 8.282964479339357e-09,
+              "levels": 738,
+              "margin_cells_clipped": 0,
+              "slopes": 139,
+              "training": 43267
+            },
+            "narrow": {
+              "gradient": 2.2596382753613904e-09,
+              "levels": 586,
+              "margin_cells_clipped": 0,
+              "slopes": 135,
+              "training": 9868
+            },
+            "short_control": {
+              "gradient": 2.6291109235569926e-09,
+              "levels": 586,
+              "margin_cells_clipped": 47216,
+              "slopes": 143,
+              "training": 9868
+            }
+          },
+          "held": 36334,
+          "max_error": 1.1102230246251565e-16,
+          "maximum_legacy_error": 0.0,
+          "probabilities": 254338,
+          "replayed_legacy_cases": 30460,
+          "training": 43267
+        }
+      }
+    },
+    "intro_next": {
+      "cohorts": {
+        "114": {
+          "comparisons": 8,
+          "max_interval_error": 8.370040771588094e-17,
+          "n": 7699,
+          "prior_evaluation_family_cases": 0,
+          "prior_training_family_cases": 2781
+        },
+        "117": {
+          "comparisons": 9,
+          "max_interval_error": 8.066464163292153e-17,
+          "n": 11034,
+          "prior_evaluation_family_cases": 11034,
+          "prior_training_family_cases": 0
+        },
+        "118": {
+          "comparisons": 9,
+          "max_interval_error": 9.71445146547012e-17,
+          "n": 12103,
+          "prior_evaluation_family_cases": 12103,
+          "prior_training_family_cases": 0
+        },
+        "119": {
+          "comparisons": 15,
+          "max_interval_error": 1.214306433183765e-16,
+          "n": 13092,
+          "prior_evaluation_family_cases": 13058,
+          "prior_training_family_cases": 0
+        },
+        "119_repeat": {
+          "comparisons": 15,
+          "max_interval_error": 1.0581813203458523e-16,
+          "n": 7231,
+          "prior_evaluation_family_cases": 7231,
+          "prior_training_family_cases": 0
+        },
+        "119_strict": {
+          "comparisons": 15,
+          "max_interval_error": 3.469446951953614e-18,
+          "n": 34,
+          "prior_evaluation_family_cases": 0,
+          "prior_training_family_cases": 0
+        },
+        "119_unscored": {
+          "comparisons": 15,
+          "max_interval_error": 3.187554387107383e-17,
+          "n": 5861,
+          "prior_evaluation_family_cases": 5827,
+          "prior_training_family_cases": 0
+        }
+      },
+      "phases": {
+        "early": {
+          "fits": {
+            "both": {
+              "gradient": 6.496025549071471e-09,
+              "levels": 693,
+              "margin_cells_clipped": 0,
+              "slopes": 115,
+              "training": 29355
+            },
+            "broad_control": {
+              "gradient": 6.630471855047747e-09,
+              "levels": 693,
+              "margin_cells_clipped": 0,
+              "slopes": 122,
+              "training": 29355
+            },
+            "coverage": {
+              "gradient": 1.30259993329912e-11,
+              "levels": 554,
+              "margin_cells_clipped": 0,
+              "slopes": 112,
+              "training": 9047
+            },
+            "history": {
+              "gradient": 6.500321721647148e-09,
+              "levels": 693,
+              "margin_cells_clipped": 0,
+              "slopes": 110,
+              "training": 29355
+            },
+            "narrow": {
+              "gradient": 1.3389965514403607e-11,
+              "levels": 554,
+              "margin_cells_clipped": 0,
+              "slopes": 107,
+              "training": 9047
+            },
+            "short_control": {
+              "gradient": 1.4532371942106714e-11,
+              "levels": 554,
+              "margin_cells_clipped": 15366,
+              "slopes": 118,
+              "training": 9047
+            }
+          },
+          "held": 7699,
+          "max_error": 1.1102230246251565e-16,
+          "probabilities": 46194,
+          "training": 29355
+        },
+        "rolling": {
+          "fits": {
+            "candidate": {
+              "gradient": 6.730556948906195e-10,
+              "levels": 756,
+              "margin_cells_clipped": 1829,
+              "slopes": 130,
+              "training": 53587
+            },
+            "limited": {
+              "gradient": 6.796344920222477e-10,
+              "levels": 756,
+              "margin_cells_clipped": 1829,
+              "slopes": 130,
+              "training": 53587
+            },
+            "rolling": {
+              "gradient": 6.494585964400383e-10,
+              "levels": 756,
+              "margin_cells_clipped": 0,
+              "slopes": 121,
+              "training": 53587
+            }
+          },
+          "held": 13092,
+          "max_error": 1.1102230246251565e-16,
+          "probabilities": 39276,
+          "training": 53587
+        },
+        "static": {
+          "fits": {
+            "both": {
+              "gradient": 3.4870769676734886e-09,
+              "levels": 738,
+              "margin_cells_clipped": 0,
+              "slopes": 121,
+              "training": 43095
+            },
+            "broad_control": {
+              "gradient": 3.5441141258731046e-09,
+              "levels": 738,
+              "margin_cells_clipped": 46995,
+              "slopes": 129,
+              "training": 43095
+            },
+            "coverage": {
+              "gradient": 1.236810292159704e-08,
+              "levels": 585,
+              "margin_cells_clipped": 0,
+              "slopes": 118,
+              "training": 9850
+            },
+            "history": {
+              "gradient": 3.511131805764532e-09,
+              "levels": 738,
+              "margin_cells_clipped": 0,
+              "slopes": 121,
+              "training": 43095
+            },
+            "narrow": {
+              "gradient": 1.2495476699138017e-08,
+              "levels": 585,
+              "margin_cells_clipped": 0,
+              "slopes": 118,
+              "training": 9850
+            },
+            "short_control": {
+              "gradient": 1.286885379140311e-08,
+              "levels": 585,
+              "margin_cells_clipped": 47076,
+              "slopes": 126,
+              "training": 9850
+            }
+          },
+          "held": 36229,
+          "max_error": 1.1102230246251565e-16,
+          "maximum_legacy_error": 0.0,
+          "probabilities": 253603,
+          "replayed_legacy_cases": 30368,
+          "training": 43095
+        }
+      }
+    },
+    "resolve": {
+      "cohorts": {
+        "114": {
+          "comparisons": 8,
+          "max_interval_error": 5.551115123125783e-17,
+          "n": 43,
+          "prior_evaluation_family_cases": 0,
+          "prior_training_family_cases": 3
+        },
+        "117": {
+          "comparisons": 9,
+          "max_interval_error": 5.898059818321144e-17,
+          "n": 24,
+          "prior_evaluation_family_cases": 24,
+          "prior_training_family_cases": 0
+        },
+        "118": {
+          "comparisons": 9,
+          "max_interval_error": 6.324866485552785e-17,
+          "n": 10,
+          "prior_evaluation_family_cases": 10,
+          "prior_training_family_cases": 0
+        },
+        "119": {
+          "comparisons": 15,
+          "max_interval_error": 8.673617379884035e-19,
+          "n": 5,
+          "prior_evaluation_family_cases": 5,
+          "prior_training_family_cases": 0
+        },
+        "119_repeat": {
+          "comparisons": 15,
+          "max_interval_error": 8.673617379884035e-19,
+          "n": 5,
+          "prior_evaluation_family_cases": 5,
+          "prior_training_family_cases": 0
+        },
+        "119_strict": {
+          "comparisons": 0,
+          "max_interval_error": 0.0,
+          "n": 0,
+          "prior_evaluation_family_cases": 0,
+          "prior_training_family_cases": 0
+        },
+        "119_unscored": {
+          "comparisons": 0,
+          "max_interval_error": 0.0,
+          "n": 0,
+          "prior_evaluation_family_cases": 0,
+          "prior_training_family_cases": 0
+        }
+      },
+      "phases": {
+        "early": {
+          "fits": {
+            "both": {
+              "gradient": 9.553928957102629e-08,
+              "levels": 156,
+              "margin_cells_clipped": 0,
+              "slopes": 134,
+              "training": 261
+            },
+            "broad_control": {
+              "gradient": 1.7638712149545656e-11,
+              "levels": 156,
+              "margin_cells_clipped": 0,
+              "slopes": 141,
+              "training": 261
+            },
+            "coverage": {
+              "gradient": 6.042582917571615e-08,
+              "levels": 60,
+              "margin_cells_clipped": 0,
+              "slopes": 116,
+              "training": 47
+            },
+            "history": {
+              "gradient": 8.445094702160764e-09,
+              "levels": 156,
+              "margin_cells_clipped": 0,
+              "slopes": 129,
+              "training": 261
+            },
+            "narrow": {
+              "gradient": 5.558136132402111e-08,
+              "levels": 60,
+              "margin_cells_clipped": 0,
+              "slopes": 111,
+              "training": 47
+            },
+            "short_control": {
+              "gradient": 7.131826063325363e-08,
+              "levels": 60,
+              "margin_cells_clipped": 86,
+              "slopes": 121,
+              "training": 47
+            }
+          },
+          "held": 43,
+          "max_error": 1.1102230246251565e-16,
+          "probabilities": 258,
+          "training": 261
+        },
+        "rolling": {
+          "fits": {
+            "candidate": {
+              "gradient": 6.745328124183048e-11,
+              "levels": 207,
+              "margin_cells_clipped": 1,
+              "slopes": 153,
+              "training": 411
+            },
+            "limited": {
+              "gradient": 2.743849591979597e-11,
+              "levels": 207,
+              "margin_cells_clipped": 1,
+              "slopes": 152,
+              "training": 411
+            },
+            "rolling": {
+              "gradient": 2.25658486579898e-11,
+              "levels": 207,
+              "margin_cells_clipped": 0,
+              "slopes": 144,
+              "training": 411
+            }
+          },
+          "held": 5,
+          "max_error": 1.1102230246251565e-16,
+          "probabilities": 15,
+          "training": 411
+        },
+        "static": {
+          "fits": {
+            "both": {
+              "gradient": 9.568299258481603e-09,
+              "levels": 198,
+              "margin_cells_clipped": 0,
+              "slopes": 143,
+              "training": 374
+            },
+            "broad_control": {
+              "gradient": 9.643009127596549e-09,
+              "levels": 198,
+              "margin_cells_clipped": 63,
+              "slopes": 151,
+              "training": 374
+            },
+            "coverage": {
+              "gradient": 1.5981295308166845e-11,
+              "levels": 73,
+              "margin_cells_clipped": 0,
+              "slopes": 120,
+              "training": 62
+            },
+            "history": {
+              "gradient": 6.02399948719805e-09,
+              "levels": 198,
+              "margin_cells_clipped": 0,
+              "slopes": 141,
+              "training": 374
+            },
+            "narrow": {
+              "gradient": 1.4674492076232275e-11,
+              "levels": 73,
+              "margin_cells_clipped": 0,
+              "slopes": 119,
+              "training": 62
+            },
+            "short_control": {
+              "gradient": 9.717981403908446e-11,
+              "levels": 73,
+              "margin_cells_clipped": 64,
+              "slopes": 128,
+              "training": 62
+            }
+          },
+          "held": 39,
+          "max_error": 1.1102230246251565e-16,
+          "maximum_legacy_error": 0.0,
+          "probabilities": 273,
+          "replayed_legacy_cases": 39,
+          "training": 374
+        }
+      }
+    },
+    "second": {
+      "cohorts": {
+        "114": {
+          "comparisons": 8,
+          "max_interval_error": 6.938893903907228e-17,
+          "n": 222,
+          "prior_evaluation_family_cases": 0,
+          "prior_training_family_cases": 9
+        },
+        "117": {
+          "comparisons": 9,
+          "max_interval_error": 4.85722573273506e-17,
+          "n": 169,
+          "prior_evaluation_family_cases": 169,
+          "prior_training_family_cases": 0
+        },
+        "118": {
+          "comparisons": 9,
+          "max_interval_error": 7.632783294297951e-17,
+          "n": 75,
+          "prior_evaluation_family_cases": 75,
+          "prior_training_family_cases": 0
+        },
+        "119": {
+          "comparisons": 15,
+          "max_interval_error": 5.551115123125783e-17,
+          "n": 33,
+          "prior_evaluation_family_cases": 33,
+          "prior_training_family_cases": 0
+        },
+        "119_repeat": {
+          "comparisons": 15,
+          "max_interval_error": 5.551115123125783e-17,
+          "n": 33,
+          "prior_evaluation_family_cases": 33,
+          "prior_training_family_cases": 0
+        },
+        "119_strict": {
+          "comparisons": 0,
+          "max_interval_error": 0.0,
+          "n": 0,
+          "prior_evaluation_family_cases": 0,
+          "prior_training_family_cases": 0
+        },
+        "119_unscored": {
+          "comparisons": 0,
+          "max_interval_error": 0.0,
+          "n": 0,
+          "prior_evaluation_family_cases": 0,
+          "prior_training_family_cases": 0
+        }
+      },
+      "phases": {
+        "early": {
+          "fits": {
+            "both": {
+              "gradient": 8.642403253548286e-12,
+              "levels": 321,
+              "margin_cells_clipped": 0,
+              "slopes": 139,
+              "training": 1567
+            },
+            "broad_control": {
+              "gradient": 1.0327160296624144e-11,
+              "levels": 321,
+              "margin_cells_clipped": 0,
+              "slopes": 146,
+              "training": 1567
+            },
+            "coverage": {
+              "gradient": 8.228899468423729e-08,
+              "levels": 155,
+              "margin_cells_clipped": 0,
+              "slopes": 127,
+              "training": 311
+            },
+            "history": {
+              "gradient": 5.17357109843658e-12,
+              "levels": 321,
+              "margin_cells_clipped": 0,
+              "slopes": 134,
+              "training": 1567
+            },
+            "narrow": {
+              "gradient": 6.638415495916027e-08,
+              "levels": 155,
+              "margin_cells_clipped": 0,
+              "slopes": 122,
+              "training": 311
+            },
+            "short_control": {
+              "gradient": 1.1072046191638904e-11,
+              "levels": 155,
+              "margin_cells_clipped": 444,
+              "slopes": 133,
+              "training": 311
+            }
+          },
+          "held": 222,
+          "max_error": 1.1102230246251565e-16,
+          "probabilities": 1332,
+          "training": 1567
+        },
+        "rolling": {
+          "fits": {
+            "candidate": {
+              "gradient": 3.1855819645037185e-08,
+              "levels": 391,
+              "margin_cells_clipped": 2,
+              "slopes": 159,
+              "training": 2391
+            },
+            "limited": {
+              "gradient": 3.068113055845425e-08,
+              "levels": 391,
+              "margin_cells_clipped": 2,
+              "slopes": 159,
+              "training": 2391
+            },
+            "rolling": {
+              "gradient": 2.8414558861460557e-08,
+              "levels": 391,
+              "margin_cells_clipped": 0,
+              "slopes": 150,
+              "training": 2391
+            }
+          },
+          "held": 33,
+          "max_error": 1.1102230246251565e-16,
+          "probabilities": 99,
+          "training": 2391
+        },
+        "static": {
+          "fits": {
+            "both": {
+              "gradient": 2.7767485631415283e-08,
+              "levels": 377,
+              "margin_cells_clipped": 0,
+              "slopes": 150,
+              "training": 2144
+            },
+            "broad_control": {
+              "gradient": 3.3791405430953054e-08,
+              "levels": 377,
+              "margin_cells_clipped": 446,
+              "slopes": 158,
+              "training": 2144
+            },
+            "coverage": {
+              "gradient": 4.643334513865531e-08,
+              "levels": 176,
+              "margin_cells_clipped": 0,
+              "slopes": 136,
+              "training": 347
+            },
+            "history": {
+              "gradient": 2.7709350015702296e-08,
+              "levels": 377,
+              "margin_cells_clipped": 0,
+              "slopes": 150,
+              "training": 2144
+            },
+            "narrow": {
+              "gradient": 5.697478446228311e-08,
+              "levels": 176,
+              "margin_cells_clipped": 0,
+              "slopes": 136,
+              "training": 347
+            },
+            "short_control": {
+              "gradient": 7.89064524588601e-08,
+              "levels": 176,
+              "margin_cells_clipped": 446,
+              "slopes": 144,
+              "training": 347
+            }
+          },
+          "held": 277,
+          "max_error": 1.1102230246251565e-16,
+          "maximum_legacy_error": 0.0,
+          "probabilities": 1939,
+          "replayed_legacy_cases": 277,
+          "training": 2144
+        }
+      }
+    },
+    "short_committee": {
+      "cohorts": {
+        "114": {
+          "comparisons": 8,
+          "max_interval_error": 2.498001805406602e-16,
+          "n": 114,
+          "prior_evaluation_family_cases": 0,
+          "prior_training_family_cases": 48
+        },
+        "117": {
+          "comparisons": 9,
+          "max_interval_error": 1.1731067506293158e-16,
+          "n": 156,
+          "prior_evaluation_family_cases": 155,
+          "prior_training_family_cases": 0
+        },
+        "118": {
+          "comparisons": 9,
+          "max_interval_error": 5.204170427930421e-17,
+          "n": 243,
+          "prior_evaluation_family_cases": 243,
+          "prior_training_family_cases": 0
+        },
+        "119": {
+          "comparisons": 15,
+          "max_interval_error": 3.0140820395097023e-17,
+          "n": 82,
+          "prior_evaluation_family_cases": 82,
+          "prior_training_family_cases": 0
+        },
+        "119_repeat": {
+          "comparisons": 15,
+          "max_interval_error": 3.0140820395097023e-17,
+          "n": 82,
+          "prior_evaluation_family_cases": 82,
+          "prior_training_family_cases": 0
+        },
+        "119_strict": {
+          "comparisons": 0,
+          "max_interval_error": 0.0,
+          "n": 0,
+          "prior_evaluation_family_cases": 0,
+          "prior_training_family_cases": 0
+        },
+        "119_unscored": {
+          "comparisons": 0,
+          "max_interval_error": 0.0,
+          "n": 0,
+          "prior_evaluation_family_cases": 0,
+          "prior_training_family_cases": 0
+        }
+      },
+      "phases": {
+        "early": {
+          "fits": {
+            "both": {
+              "gradient": 3.426712383248695e-09,
+              "levels": 482,
+              "margin_cells_clipped": 0,
+              "slopes": 140,
+              "training": 5151
+            },
+            "broad_control": {
+              "gradient": 3.466765985176909e-09,
+              "levels": 482,
+              "margin_cells_clipped": 0,
+              "slopes": 147,
+              "training": 5151
+            },
+            "coverage": {
+              "gradient": 1.1635730275344827e-10,
+              "levels": 298,
+              "margin_cells_clipped": 0,
+              "slopes": 133,
+              "training": 1473
+            },
+            "history": {
+              "gradient": 3.2859403579187096e-09,
+              "levels": 482,
+              "margin_cells_clipped": 0,
+              "slopes": 130,
+              "training": 5151
+            },
+            "narrow": {
+              "gradient": 1.1689367258437694e-10,
+              "levels": 298,
+              "margin_cells_clipped": 0,
+              "slopes": 124,
+              "training": 1473
+            },
+            "short_control": {
+              "gradient": 1.1664927590483362e-10,
+              "levels": 298,
+              "margin_cells_clipped": 228,
+              "slopes": 139,
+              "training": 1473
+            }
+          },
+          "held": 114,
+          "max_error": 1.1102230246251565e-16,
+          "probabilities": 684,
+          "training": 5151
+        },
+        "rolling": {
+          "fits": {
+            "candidate": {
+              "gradient": 8.27075031443851e-09,
+              "levels": 551,
+              "margin_cells_clipped": 0,
+              "slopes": 158,
+              "training": 9198
+            },
+            "limited": {
+              "gradient": 8.245152913503515e-09,
+              "levels": 551,
+              "margin_cells_clipped": 0,
+              "slopes": 156,
+              "training": 9198
+            },
+            "rolling": {
+              "gradient": 8.040274570480024e-09,
+              "levels": 551,
+              "margin_cells_clipped": 0,
+              "slopes": 149,
+              "training": 9198
+            }
+          },
+          "held": 82,
+          "max_error": 5.551115123125783e-17,
+          "probabilities": 246,
+          "training": 9198
+        },
+        "static": {
+          "fits": {
+            "both": {
+              "gradient": 8.427965255157141e-09,
+              "levels": 542,
+              "margin_cells_clipped": 0,
+              "slopes": 149,
+              "training": 8429
+            },
+            "broad_control": {
+              "gradient": 8.623984050970188e-09,
+              "levels": 542,
+              "margin_cells_clipped": 637,
+              "slopes": 157,
+              "training": 8429
+            },
+            "coverage": {
+              "gradient": 1.4909729064197554e-11,
+              "levels": 330,
+              "margin_cells_clipped": 0,
+              "slopes": 142,
+              "training": 1975
+            },
+            "history": {
+              "gradient": 8.145116943544459e-09,
+              "levels": 542,
+              "margin_cells_clipped": 0,
+              "slopes": 147,
+              "training": 8429
+            },
+            "narrow": {
+              "gradient": 4.770159094114046e-12,
+              "levels": 330,
+              "margin_cells_clipped": 0,
+              "slopes": 141,
+              "training": 1975
+            },
+            "short_control": {
+              "gradient": 1.638615921278848e-11,
+              "levels": 330,
+              "margin_cells_clipped": 637,
+              "slopes": 150,
+              "training": 1975
+            }
+          },
+          "held": 481,
+          "max_error": 1.1102230246251565e-16,
+          "maximum_legacy_error": 0.0,
+          "probabilities": 3367,
+          "replayed_legacy_cases": 360,
+          "training": 8429
+        }
+      }
+    },
+    "short_intro": {
+      "cohorts": {
+        "114": {
+          "comparisons": 8,
+          "max_interval_error": 6.266688556966216e-17,
+          "n": 713,
+          "prior_evaluation_family_cases": 0,
+          "prior_training_family_cases": 336
+        },
+        "117": {
+          "comparisons": 9,
+          "max_interval_error": 1.734723475976807e-17,
+          "n": 1443,
+          "prior_evaluation_family_cases": 1380,
+          "prior_training_family_cases": 0
+        },
+        "118": {
+          "comparisons": 9,
+          "max_interval_error": 8.196568423990414e-17,
+          "n": 1922,
+          "prior_evaluation_family_cases": 1883,
+          "prior_training_family_cases": 0
+        },
+        "119": {
+          "comparisons": 15,
+          "max_interval_error": 2.905661822261152e-17,
+          "n": 1019,
+          "prior_evaluation_family_cases": 1016,
+          "prior_training_family_cases": 0
+        },
+        "119_repeat": {
+          "comparisons": 15,
+          "max_interval_error": 2.5668486433594317e-17,
+          "n": 764,
+          "prior_evaluation_family_cases": 764,
+          "prior_training_family_cases": 0
+        },
+        "119_strict": {
+          "comparisons": 15,
+          "max_interval_error": 2.168404344971009e-19,
+          "n": 3,
+          "prior_evaluation_family_cases": 0,
+          "prior_training_family_cases": 0
+        },
+        "119_unscored": {
+          "comparisons": 15,
+          "max_interval_error": 9.540979117872439e-18,
+          "n": 255,
+          "prior_evaluation_family_cases": 252,
+          "prior_training_family_cases": 0
+        }
+      },
+      "phases": {
+        "early": {
+          "fits": {
+            "both": {
+              "gradient": 1.364722362982157e-08,
+              "levels": 695,
+              "margin_cells_clipped": 0,
+              "slopes": 115,
+              "training": 29861
+            },
+            "broad_control": {
+              "gradient": 1.3988698566690105e-08,
+              "levels": 695,
+              "margin_cells_clipped": 0,
+              "slopes": 122,
+              "training": 29861
+            },
+            "coverage": {
+              "gradient": 3.969521840136575e-10,
+              "levels": 556,
+              "margin_cells_clipped": 0,
+              "slopes": 112,
+              "training": 9221
+            },
+            "history": {
+              "gradient": 1.3662871861663817e-08,
+              "levels": 695,
+              "margin_cells_clipped": 0,
+              "slopes": 110,
+              "training": 29861
+            },
+            "narrow": {
+              "gradient": 4.061270923510704e-10,
+              "levels": 556,
+              "margin_cells_clipped": 0,
+              "slopes": 107,
+              "training": 9221
+            },
+            "short_control": {
+              "gradient": 3.777696139847103e-10,
+              "levels": 556,
+              "margin_cells_clipped": 1426,
+              "slopes": 118,
+              "training": 9221
+            }
+          },
+          "held": 713,
+          "max_error": 1.1102230246251565e-16,
+          "probabilities": 4278,
+          "training": 29861
+        },
+        "rolling": {
+          "fits": {
+            "candidate": {
+              "gradient": 3.179124150130136e-09,
+              "levels": 755,
+              "margin_cells_clipped": 0,
+              "slopes": 131,
+              "training": 48157
+            },
+            "limited": {
+              "gradient": 3.207592715417408e-09,
+              "levels": 755,
+              "margin_cells_clipped": 0,
+              "slopes": 131,
+              "training": 48157
+            },
+            "rolling": {
+              "gradient": 3.127022547150249e-09,
+              "levels": 755,
+              "margin_cells_clipped": 0,
+              "slopes": 122,
+              "training": 48157
+            }
+          },
+          "held": 1019,
+          "max_error": 1.1102230246251565e-16,
+          "probabilities": 3057,
+          "training": 48157
+        },
+        "static": {
+          "fits": {
+            "both": {
+              "gradient": 6.498224914435781e-09,
+              "levels": 742,
+              "margin_cells_clipped": 0,
+              "slopes": 122,
+              "training": 44076
+            },
+            "broad_control": {
+              "gradient": 6.647535151461589e-09,
+              "levels": 742,
+              "margin_cells_clipped": 5827,
+              "slopes": 130,
+              "training": 44076
+            },
+            "coverage": {
+              "gradient": 1.1147349596944255e-09,
+              "levels": 590,
+              "margin_cells_clipped": 0,
+              "slopes": 119,
+              "training": 10251
+            },
+            "history": {
+              "gradient": 6.5601302330891426e-09,
+              "levels": 742,
+              "margin_cells_clipped": 0,
+              "slopes": 122,
+              "training": 44076
+            },
+            "narrow": {
+              "gradient": 1.1137579750608237e-09,
+              "levels": 590,
+              "margin_cells_clipped": 0,
+              "slopes": 119,
+              "training": 10251
+            },
+            "short_control": {
+              "gradient": 1.2864732517388778e-09,
+              "levels": 590,
+              "margin_cells_clipped": 5827,
+              "slopes": 127,
+              "training": 10251
+            }
+          },
+          "held": 4384,
+          "max_error": 1.1102230246251565e-16,
+          "maximum_legacy_error": 0.0,
+          "probabilities": 30688,
+          "replayed_legacy_cases": 3571,
+          "training": 44076
+        }
+      }
+    }
+  },
+  "status": "replayed",
+  "unique_stage_cases": 150565,
+  "version": "expanded-agenda-v2"
+}

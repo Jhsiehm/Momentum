@@ -1,0 +1,32 @@
+{
+  "by_congress": {
+    "115": 493,
+    "116": 350,
+    "117": 537,
+    "118": 554,
+    "119": 636
+  },
+  "counts": {
+    "article_http_200": 621,
+    "id_not_in_inventory": 0,
+    "issue_http_200": 735,
+    "issue_http_302": 298,
+    "no_lead": 4433,
+    "no_schedule_header": 36,
+    "unlocated": 114
+  },
+  "distinct_bills": 1800,
+  "hashes": {
+    "entries.tsv": "4f06ecee62b6957d8553071552c471a7209c159726b72cf522e38b5ee60944b5",
+    "notices.tsv": "3e7a114e943d8cc4bc891050a0c38b8a719e7e99caffa86bf0554314324bd0ea",
+    "panels.tsv": "424feb24518b52cbbb49b2e4192d59639069ebb7e2ed1e794cdf7f7fa37e712e",
+    "sources.json": "d30332784bbe608c8aa7a2e4ef50df5651a1dafcb70b7a4da59a9c97702b7996"
+  },
+  "kinds": {
+    "hearing": 906,
+    "markup": 14,
+    "other": 1650
+  },
+  "named": 2570,
+  "rows": 3447
+}

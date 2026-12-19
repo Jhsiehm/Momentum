@@ -1,0 +1,28 @@
+{
+  "error_slots": 8,
+  "errors_traced": 8,
+  "evaluation_bill_weeks": {
+    "117": 694710,
+    "118": 749880,
+    "119": 771205,
+    "119_unscored": 416996
+  },
+  "evaluation_candidates": 36229,
+  "fits": 0,
+  "forecast_sha256": "7ff453176143ab574212a660f949af919bb27bb6ac6f96de3da823d4e6d75be2",
+  "layers": 52,
+  "mismatches": 0,
+  "representatives": {
+    "long": 43095,
+    "short": 9850
+  },
+  "roster": 111953,
+  "terminal_records": 6323,
+  "terminal_sha256": "dc6d8febf946841832008703c0ae28652b1e12c2d037b39db2a9cab5d88f4930",
+  "training_bill_weeks": {
+    "expanded108": 2570147,
+    "expanded115": 574118,
+    "old115": 574118
+  },
+  "version": "expanded-weekly-v2"
+}

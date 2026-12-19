@@ -1,0 +1,46 @@
+{
+  "counts": {
+    "historic": 56606,
+    "historic_any_body_hit": 38605,
+    "historic_any_source_hit": 42051,
+    "historic_intro_xml": 56109,
+    "historic_introduced_body_hit": 38016,
+    "historic_introduced_hit": 17535,
+    "historic_later_titles_hit": 524,
+    "historic_subjects_hit": 19697,
+    "historic_summaries_hit": 23401,
+    "historic_xml": 56587,
+    "ongoing": 17623,
+    "ongoing_any_body_hit": 11505,
+    "ongoing_any_source_hit": 12134,
+    "ongoing_intro_xml": 17166,
+    "ongoing_introduced_body_hit": 11363,
+    "ongoing_introduced_hit": 5581,
+    "ongoing_later_titles_hit": 131,
+    "ongoing_subjects_hit": 1445,
+    "ongoing_summaries_hit": 2809,
+    "ongoing_xml": 17275,
+    "reserved": 25
+  },
+  "hashes": {
+    "body-versions.tsv": "786ea0ca1ccfc7791c29d07b43e9ab087df1ec23e1790ce72b1bb0ea102f1590",
+    "mention-rates.tsv": "6ecae06dea925aeca96813a5e27de4a9cd0c28f0f3d7bbbd8c82a4828af4e707",
+    "mentions.tsv": "7c219a23280a14bdc03a7aad024f7288ae67eea147749a9bbe3390e156160187"
+  },
+  "inputs": {
+    "data/hierarchy-20261219/detail/metadata.jsonl": "621f6e276e0b36001384e1e15a52715b2655c03d5aa2c8c09b16d11fe3496050",
+    "data/hierarchy-20261219/text-scan/mentions.jsonl": "2148619364ba5d41edafcad31aedadb4afc0a5927fd0e61f493fc665a6e4ca7a",
+    "docs/operations/runs/2026-12-18-policy-atlas/bills.tsv": "053d4e2148f1349ec216c37987a47508c3a5ef9eb4868e7e9f321395d62e2a47"
+  },
+  "script": "db64353da9479fec12ba4dcf1e06240f375052a8bf6834dc8cec598a1fd11b55",
+  "terms": {
+    "any_body": 12566,
+    "any_source": 12567,
+    "introduced": 773,
+    "introduced_body": 10360,
+    "later_titles": 184,
+    "subjects": 288,
+    "summaries": 5523
+  },
+  "version": "stage-mentions-v1"
+}

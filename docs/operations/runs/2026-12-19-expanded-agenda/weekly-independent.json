@@ -1,0 +1,32 @@
+{
+  "checked_files": 62,
+  "error_slots": 8,
+  "errors_traced": 8,
+  "evaluation_bill_weeks": {
+    "117": 694710,
+    "118": 749880,
+    "119": 771205,
+    "119_unscored": 416996
+  },
+  "evaluation_candidates": 36229,
+  "historical": {
+    "earlier_stage_train_ids": 11279,
+    "earlier_weekly_id_overlap": 0,
+    "original_weekly_representatives": 10013,
+    "training_family_overlap": 0,
+    "unscored_119_candidates": 5861
+  },
+  "layers": 52,
+  "mismatches": 0,
+  "representatives": {
+    "long": 43095,
+    "short": 9850
+  },
+  "reviewer_sha256": "8f299fb408adac158117fcfc25bc224cbf013bd834a9a8024f4fe5d8ed9c061f",
+  "roster": 111953,
+  "training_bill_weeks": {
+    "expanded108": 2570147,
+    "expanded115": 574118,
+    "old115": 574118
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "arms": [
+    "expanded108",
+    "pooled"
+  ],
+  "bin_edges": [
+    0.0,
+    0.001,
+    0.003,
+    0.01,
+    0.03,
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    0.9,
+    1.0
+  ],
+  "budgets": {
+    "top10": 10,
+    "top20": 20,
+    "top5": 5,
+    "top50": 50
+  },
+  "code": {
+    "Dockerfile.stage-backtest": "91c4ea3ff5bbd91324ec88cfdcd58e3dbf3f703c3060faeb3a34206291551348",
+    "docs/research/COMMITTEE_RECALL_20261219.md": "6cb8aba64c10444f09b7a38afb303556ac245c8ee57fd6542833c5926c804648",
+    "engine/committee_recall.py": "3606660b5d02e5eca47b36cb545da7cc5e510c7c880a01f9cc229f7e7fbe399a",
+    "scripts/committee_recall.py": "82c52bafd546ad8002a1ec24aca7ed727b0b6f44e482cdd6f78355dffafbfac9",
+    "scripts/review_committee_recall.py": "d41ca9f3801d9cc9f44232ea5dec7972ec8d4606a7d9aa29db1668192e3aa129",
+    "tests/test_committee_recall.py": "1af1b1bb45d6c08fe621802a87d7910a68dbfc8745ece6e2f57645767a1f7b57",
+    "tests/test_review_committee_recall.py": "571687b3e3f489ec5a561463f36bdba2c1f1bd665841a55eea105bf6ed5b5bce"
+  },
+  "errors": [
+    [
+      "p50",
+      "miss"
+    ],
+    [
+      "p50",
+      "false_alarm"
+    ],
+    [
+      "top20",
+      "miss"
+    ],
+    [
+      "top20",
+      "false_alarm"
+    ],
+    [
+      "top20",
+      "recovered"
+    ],
+    [
+      "top20",
+      "lost"
+    ]
+  ],
+  "externally_timestamped": false,
+  "groups": [
+    "117",
+    "118",
+    "119",
+    "119_unscored"
+  ],
+  "historical_labels_previously_exposed": true,
+  "image": "sha256:aa4a57ef3b8da39798138f4140e95cd2058cb1e0b02f0f6482c17b1a33dbd515",
+  "inputs": {
+    "docs/operations/runs/2026-12-19-expanded-agenda/actions/events.tsv": "76a5c1a84df59fd7e0733036bae7d1b49a12c189f78b1584c8a8ecf95e520283",
+    "docs/operations/runs/2026-12-19-expanded-agenda/house/notices.tsv": "eebfc16c8ea2e4cb40b788fa22fdbe17d52200b6b22e43f49f5d8c2d63d0267e",
+    "docs/operations/runs/2026-12-19-expanded-agenda/inputs/source-families.tsv": "81b1db15b4918ceea8cc2b7188d54defb208258718f63745ec54ab464791c6ce",
+    "docs/operations/runs/2026-12-19-expanded-agenda/inputs/source-weekly.tsv": "bba4b40aa99ed466c116b54a87462088775680ac2615a616b1f7d26a3d2933fe",
+    "docs/operations/runs/2026-12-19-expanded-agenda/senate/notices.tsv": "e123d0ad76195e3efa55478c0d5d566e30083c93ba1c4cad1aa86b71875bb0b4",
+    "docs/operations/runs/2026-12-19-expanded-agenda/weekly-cases.tsv": "dea2091ae5c06419b98089ed0e108b74b4de540de204e6b6a09334f124a51de1",
+    "docs/operations/runs/2026-12-19-expanded-agenda/weekly-forecast-lock.json": "26714a11c54c79c95e92576f0d59a8fe9180cdf5761d6ae432a4a1c42c1eea08",
+    "docs/operations/runs/2026-12-19-expanded-agenda/weekly-model.tsv": "2c737b00d2255aaa5c1cdcfe8958fdde644008cc1506cca95fa73d58144d9821",
+    "docs/operations/runs/2026-12-19-expanded-agenda/weekly-registration.json": "952e249f271b21457c97b4f49cc52194fe026dca02c852c212842ca877ae0e40",
+    "docs/operations/runs/2026-12-19-expanded-agenda/weekly-score-hashes.json": "46a3ad940c1247f88c8b05e49e0c61cc1f720c4e337bca3d10ced2200e36e4b9",
+    "docs/operations/runs/2026-12-19-expanded-agenda/weekly-stops.tsv": "dc6d8febf946841832008703c0ae28652b1e12c2d037b39db2a9cab5d88f4930",
+    "docs/operations/runs/2026-12-19-expanded-agenda/weekly-summary.json": "7322d22e5d030b31a1a42723661e0e826d4f7d6045490abb218c4077f6940061",
+    "docs/operations/runs/2026-12-19-expanded-agenda/weekly-train.tsv": "d68b56c7c91092dda2e5d17d945934dcc99ee6d4817d1d91a60d98da43d74656"
+  },
+  "max_new_fits": 1,
+  "parent": "ccc8c1daa70673cc19e5b781972b40f04a599408",
+  "prepared": {
+    "data/committee-recall-20261219/source/coverage.json": "97e08743f812c1e0002024d4e1bc7166eb2706cf1ab4b4280a8f8078eb3597a4",
+    "data/committee-recall-20261219/source/features.tsv": "53aec75e8e530cfce5e33ef7f7d7db3eb66fabf49c341f1b2f534ec344e279bd",
+    "data/committee-recall-20261219/source/labels.tsv": "98a7bb236a05a848314ed576d3678e8a6b4083923a0176f7a85d19f504ba9298",
+    "data/committee-recall-20261219/source/train.tsv": "89a2fa5b5dec45ccf3cc3495ae525ef497466b14406df852e90ca83cbc948e7a"
+  },
+  "primary": {
+    "group": "119_unscored",
+    "metric": "recall",
+    "rule": "top20"
+  },
+  "prior_weights": [
+    20,
+    20,
+    10,
+    10
+  ],
+  "prospective": false,
+  "release_eligible": false,
+  "thresholds": {
+    "p10": 0.1,
+    "p25": 0.25,
+    "p50": 0.5
+  },
+  "training": [
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116
+  ],
+  "utc": "2026-12-19T08:10:33.164275+00:00",
+  "version": "committee-recall-v1",
+  "weeks": {
+    "117": 694710,
+    "118": 749880,
+    "119": 771205,
+    "119_unscored": 416996
+  }
+}

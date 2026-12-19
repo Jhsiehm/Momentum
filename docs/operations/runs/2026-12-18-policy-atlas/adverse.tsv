@@ -1,0 +1,45 @@
+id	policy	bill_type	failed_house	failed_senate	veto	house	senate	law	record	actions
+hr2-115	Agriculture and Food	Other statutory amendment	2018-05-18			2018-06-21	2018-06-28	2018-12-20	became_law	https://www.congress.gov/bill/115th-congress/house-bill/2/all-actions
+hr3823-115	Taxation	Other tax or revenue change	2017-09-25			2017-09-28	2017-09-28	2017-09-29	became_law	https://www.congress.gov/bill/115th-congress/house-bill/3823/all-actions
+hr4760-115	Immigration	Other statutory amendment	2018-06-21						failed_without_passage	https://www.congress.gov/bill/115th-congress/house-bill/4760/all-actions
+hr6136-115	Immigration	Other statutory amendment	2018-06-27						failed_without_passage	https://www.congress.gov/bill/115th-congress/house-bill/6136/all-actions
+hr3180-115	Armed Forces and National Security	Funding authorization or restriction	2017-07-24			2017-07-28			passed_after_failure_no_law	https://www.congress.gov/bill/115th-congress/house-bill/3180/all-actions
+hr7388-115	Finance and Financial Sector	Other / unclear mechanism	2018-12-21						failed_without_passage	https://www.congress.gov/bill/115th-congress/house-bill/7388/all-actions
+hr5247-115	Health	Eligibility, benefits or coverage	2018-03-13			2018-03-21			passed_after_failure_no_law	https://www.congress.gov/bill/115th-congress/house-bill/5247/all-actions
+s114-115	Armed Forces and National Security	Study, audit or report	2017-07-24			2017-07-28	2017-05-25	2017-08-12	became_law	https://www.congress.gov/bill/115th-congress/senate-bill/114/all-actions
+s1934-115	Environmental Protection	Other / unclear mechanism	2018-12-21				2018-12-04		failed_without_passage	https://www.congress.gov/bill/115th-congress/senate-bill/1934/all-actions
+s3277-115	Science, Technology, Communications	Other / unclear mechanism	2018-12-21				2018-12-20		failed_without_passage	https://www.congress.gov/bill/115th-congress/senate-bill/3277/all-actions
+s2322-115	Agriculture and Food	Other statutory amendment	2018-12-20				2018-12-13		failed_without_passage	https://www.congress.gov/bill/115th-congress/senate-bill/2322/all-actions
+hr6395-116	Armed Forces and National Security	Unknown			2020-12-23	2020-07-21	2020-11-16	2021-01-01	became_law	https://www.congress.gov/bill/116th-congress/house-bill/6395/all-actions
+hr549-116	International Affairs	Eligibility, benefits or coverage	2019-07-23			2019-07-25			passed_after_failure_no_law	https://www.congress.gov/bill/116th-congress/house-bill/549/all-actions
+hr3401-116	Immigration	Appropriations and rescissions		2019-06-26		2019-06-25	2019-06-26	2019-07-01	became_law	https://www.congress.gov/bill/116th-congress/house-bill/3401/all-actions
+hr6782-116	Commerce	Loans, guarantees or debt relief	2020-05-28						failed_without_passage	https://www.congress.gov/bill/116th-congress/house-bill/6782/all-actions
+s906-116	Public Lands and Natural Resources	Other / unclear mechanism			2021-01-01	2020-12-10	2020-07-22		veto_without_law	https://www.congress.gov/bill/116th-congress/senate-bill/906/all-actions
+hr2842-117	Government Operations and Politics	Post office designation	2022-02-09						failed_without_passage	https://www.congress.gov/bill/117th-congress/house-bill/2842/all-actions
+hr1204-117	Government Operations and Politics	Permission or authorization	2021-09-29						failed_without_passage	https://www.congress.gov/bill/117th-congress/house-bill/1204/all-actions
+hr6531-117	Government Operations and Politics	Funding authorization or restriction	2022-05-11			2022-05-18			passed_after_failure_no_law	https://www.congress.gov/bill/117th-congress/house-bill/6531/all-actions
+hr2116-117	Civil Rights and Liberties, Minority Issues	Prohibition or restriction	2022-02-28			2022-03-18			passed_after_failure_no_law	https://www.congress.gov/bill/117th-congress/house-bill/2116/all-actions
+hr1629-117	Health	Other statutory amendment	2021-05-11			2021-05-19			passed_after_failure_no_law	https://www.congress.gov/bill/117th-congress/house-bill/1629/all-actions
+hr1443-117	Finance and Financial Sector	Loans, guarantees or debt relief	2021-06-15			2021-06-24			passed_after_failure_no_law	https://www.congress.gov/bill/117th-congress/house-bill/1443/all-actions
+hr239-117	Armed Forces and National Security	Other statutory amendment	2021-06-15			2021-06-24			passed_after_failure_no_law	https://www.congress.gov/bill/117th-congress/house-bill/239/all-actions
+hr6538-117	Crime and Law Enforcement	New program, institution or plan	2022-06-22			2022-07-13			passed_after_failure_no_law	https://www.congress.gov/bill/117th-congress/house-bill/6538/all-actions
+s3436-117	International Affairs	Mandate or standard		2022-01-13					failed_without_passage	https://www.congress.gov/bill/117th-congress/senate-bill/3436/all-actions
+s4003-117	Crime and Law Enforcement	Other statutory amendment	2022-11-29			2022-12-14	2022-08-01	2022-12-27	became_law	https://www.congress.gov/bill/117th-congress/senate-bill/4003/all-actions
+s5355-117	Emergency Management	Appropriations and rescissions		2022-12-22					failed_without_passage	https://www.congress.gov/bill/117th-congress/senate-bill/5355/all-actions
+s2938-117	Crime and Law Enforcement	Other facility or place naming	2022-03-30			2022-05-18	2021-12-09	2022-06-25	became_law	https://www.congress.gov/bill/117th-congress/senate-bill/2938/all-actions
+hr7887-118	Government Operations and Politics	Prohibition or restriction	2024-07-23						failed_without_passage	https://www.congress.gov/bill/118th-congress/house-bill/7887/all-actions
+hr9494-118	Economics and Public Finance	Appropriations and rescissions	2024-09-18						failed_without_passage	https://www.congress.gov/bill/118th-congress/house-bill/9494/all-actions
+hr5525-118	Economics and Public Finance	Appropriations and rescissions	2023-09-29						failed_without_passage	https://www.congress.gov/bill/118th-congress/house-bill/5525/all-actions
+hr1631-118	Commerce	Other statutory amendment	2024-07-22						failed_without_passage	https://www.congress.gov/bill/118th-congress/house-bill/1631/all-actions
+hr4368-118	Economics and Public Finance	Appropriations and rescissions	2023-09-28						failed_without_passage	https://www.congress.gov/bill/118th-congress/house-bill/4368/all-actions
+hr5342-118	Social Welfare	Eligibility, benefits or coverage	2024-11-12						failed_without_passage	https://www.congress.gov/bill/118th-congress/house-bill/5342/all-actions
+hr8314-118	Taxation	Tax credits, deductions and exclusions	2024-09-17						failed_without_passage	https://www.congress.gov/bill/118th-congress/house-bill/8314/all-actions
+hr8772-118	Congress	Appropriations and rescissions	2024-07-11						failed_without_passage	https://www.congress.gov/bill/118th-congress/house-bill/8772/all-actions
+hr7217-118	Economics and Public Finance	Appropriations and rescissions	2024-02-06						failed_without_passage	https://www.congress.gov/bill/118th-congress/house-bill/7217/all-actions
+hr662-118	Agriculture and Food	Other statutory amendment		2023-11-01		2023-06-12			failed_without_passage	https://www.congress.gov/bill/118th-congress/house-bill/662/all-actions
+hr9495-118	Taxation	Other tax or revenue change	2024-11-12			2024-11-21			passed_after_failure_no_law	https://www.congress.gov/bill/118th-congress/house-bill/9495/all-actions
+hr3602-118	Immigration	Prohibition or restriction	2024-04-20						failed_without_passage	https://www.congress.gov/bill/118th-congress/house-bill/3602/all-actions
+hr1338-118	Science, Technology, Communications	Permission or authorization	2023-07-25						failed_without_passage	https://www.congress.gov/bill/118th-congress/house-bill/1338/all-actions
+hr10515-118	Economics and Public Finance	Appropriations and rescissions	2024-12-19						failed_without_passage	https://www.congress.gov/bill/118th-congress/house-bill/10515/all-actions
+s4199-118	Law	Permission or authorization			2024-12-23	2024-12-12	2024-08-01		veto_without_law	https://www.congress.gov/bill/118th-congress/senate-bill/4199/all-actions
+s4072-118	Environmental Protection	Funding authorization or restriction		2024-04-18					failed_without_passage	https://www.congress.gov/bill/118th-congress/senate-bill/4072/all-actions

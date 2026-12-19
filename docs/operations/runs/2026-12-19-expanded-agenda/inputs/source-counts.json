@@ -1,0 +1,979 @@
+{
+  "bills": {
+    "108": {
+      "future_family": 211,
+      "prior_publication": 78,
+      "rolling_train": 8268,
+      "train": 8175
+    },
+    "109": {
+      "future_family": 295,
+      "prior_publication": 87,
+      "rolling_train": 10298,
+      "train": 10172
+    },
+    "110": {
+      "future_family": 389,
+      "prior_publication": 127,
+      "rolling_train": 10708,
+      "train": 10561
+    },
+    "111": {
+      "future_family": 481,
+      "prior_publication": 179,
+      "rolling_train": 10167,
+      "train": 9961
+    },
+    "112": {
+      "future_family": 648,
+      "prior_publication": 224,
+      "rolling_train": 9835,
+      "train": 9567
+    },
+    "113": {
+      "future_family": 979,
+      "prior_publication": 325,
+      "rolling_train": 8035,
+      "train": 7601
+    },
+    "114": {
+      "future_family": 1515,
+      "prior_publication": 521,
+      "rolling_train": 8733,
+      "train": 8038
+    },
+    "115": {
+      "future_family": 2570,
+      "prior_publication": 916,
+      "rolling_train": 9019,
+      "train": 7713
+    },
+    "116": {
+      "future_family": 5412,
+      "prior_publication": 1672,
+      "rolling_train": 10402,
+      "train": 7064
+    },
+    "117": {
+      "frozen_training_family": 19,
+      "prior_publication": 3158,
+      "rolling_train": 8679,
+      "test": 11889
+    },
+    "118": {
+      "frozen_training_family": 23,
+      "prior_publication": 3104,
+      "rolling_train": 6421,
+      "test": 13086
+    },
+    "119": {
+      "frozen_training_family": 190,
+      "previously_listed": 1483,
+      "prior_publication": 1803,
+      "rolling_train": 0,
+      "test": 14152
+    }
+  },
+  "stages": {
+    "108/committee": {
+      "advanced already": 36,
+      "rolling_only": 15,
+      "same day": 4,
+      "short window": 7,
+      "stage absent": 6915,
+      "train": 1291
+    },
+    "108/committee_next": {
+      "advanced already": 36,
+      "rolling_only": 15,
+      "same day": 4,
+      "short window": 7,
+      "stage absent": 6915,
+      "train": 1291
+    },
+    "108/day30": {
+      "date boundary": 4,
+      "early passage": 190,
+      "incomplete window": 684,
+      "rolling_only": 80,
+      "train": 7310
+    },
+    "108/first": {
+      "rolling_only": 10,
+      "same day": 11,
+      "short window": 133,
+      "stage absent": 7305,
+      "train": 809
+    },
+    "108/floor": {
+      "rolling_only": 2,
+      "same day": 906,
+      "short window": 6,
+      "stage absent": 7285,
+      "train": 69
+    },
+    "108/intro": {
+      "rolling_only": 89,
+      "same day": 43,
+      "short window": 357,
+      "train": 7779
+    },
+    "108/intro_next": {
+      "rolling_only": 89,
+      "same day": 110,
+      "short window": 356,
+      "train": 7713
+    },
+    "108/resolve": {
+      "rolling_only": 2,
+      "short window": 26,
+      "stage absent": 8183,
+      "train": 57
+    },
+    "108/second": {
+      "rolling_only": 7,
+      "same day": 3,
+      "short window": 138,
+      "stage absent": 7794,
+      "train": 326
+    },
+    "108/short_committee": {
+      "no valid checkpoint": 6915,
+      "rolling_only": 15,
+      "same day or earlier": 40,
+      "train": 1298
+    },
+    "108/short_intro": {
+      "rolling_only": 91,
+      "same day or earlier": 110,
+      "train": 8067
+    },
+    "109/committee": {
+      "advanced already": 39,
+      "rolling_only": 18,
+      "same day": 4,
+      "short window": 5,
+      "stage absent": 9054,
+      "train": 1178
+    },
+    "109/committee_next": {
+      "advanced already": 40,
+      "rolling_only": 18,
+      "same day": 6,
+      "short window": 5,
+      "stage absent": 9054,
+      "train": 1175
+    },
+    "109/day30": {
+      "date boundary": 4,
+      "early passage": 211,
+      "incomplete window": 688,
+      "rolling_only": 115,
+      "train": 9280
+    },
+    "109/first": {
+      "rolling_only": 11,
+      "same day": 17,
+      "short window": 69,
+      "stage absent": 9395,
+      "train": 806
+    },
+    "109/floor": {
+      "rolling_only": 2,
+      "same day": 857,
+      "short window": 5,
+      "stage absent": 9375,
+      "train": 59
+    },
+    "109/intro": {
+      "rolling_only": 122,
+      "same day": 60,
+      "short window": 193,
+      "train": 9923
+    },
+    "109/intro_next": {
+      "rolling_only": 121,
+      "same day": 119,
+      "short window": 193,
+      "train": 9865
+    },
+    "109/resolve": {
+      "rolling_only": 1,
+      "short window": 24,
+      "stage absent": 10224,
+      "train": 49
+    },
+    "109/second": {
+      "rolling_only": 9,
+      "same day": 6,
+      "short window": 108,
+      "stage absent": 9843,
+      "train": 332
+    },
+    "109/short_committee": {
+      "no valid checkpoint": 9054,
+      "rolling_only": 18,
+      "same day or earlier": 46,
+      "train": 1180
+    },
+    "109/short_intro": {
+      "rolling_only": 122,
+      "same day or earlier": 119,
+      "train": 10057
+    },
+    "110/committee": {
+      "advanced already": 66,
+      "rolling_only": 25,
+      "same day": 4,
+      "short window": 1,
+      "stage absent": 8979,
+      "train": 1633
+    },
+    "110/committee_next": {
+      "advanced already": 67,
+      "rolling_only": 25,
+      "same day": 4,
+      "short window": 1,
+      "stage absent": 8979,
+      "train": 1632
+    },
+    "110/day30": {
+      "date boundary": 7,
+      "early passage": 262,
+      "incomplete window": 787,
+      "rolling_only": 127,
+      "train": 9525
+    },
+    "110/first": {
+      "rolling_only": 17,
+      "same day": 17,
+      "short window": 7,
+      "stage absent": 9600,
+      "train": 1067
+    },
+    "110/floor": {
+      "rolling_only": 3,
+      "same day": 945,
+      "stage absent": 9560,
+      "train": 200
+    },
+    "110/intro": {
+      "rolling_only": 145,
+      "same day": 67,
+      "short window": 126,
+      "train": 10370
+    },
+    "110/intro_next": {
+      "rolling_only": 145,
+      "same day": 129,
+      "short window": 126,
+      "train": 10308
+    },
+    "110/resolve": {
+      "same day": 1,
+      "short window": 2,
+      "stage absent": 10627,
+      "train": 78
+    },
+    "110/second": {
+      "rolling_only": 4,
+      "short window": 9,
+      "stage absent": 10266,
+      "train": 429
+    },
+    "110/short_committee": {
+      "no valid checkpoint": 8979,
+      "rolling_only": 25,
+      "same day or earlier": 71,
+      "train": 1633
+    },
+    "110/short_intro": {
+      "rolling_only": 147,
+      "same day or earlier": 129,
+      "train": 10432
+    },
+    "111/committee": {
+      "advanced already": 37,
+      "rolling_only": 26,
+      "same day": 4,
+      "short window": 18,
+      "stage absent": 8865,
+      "train": 1217
+    },
+    "111/committee_next": {
+      "advanced already": 37,
+      "rolling_only": 26,
+      "same day": 5,
+      "short window": 18,
+      "stage absent": 8865,
+      "train": 1216
+    },
+    "111/day30": {
+      "date boundary": 5,
+      "early passage": 220,
+      "incomplete window": 733,
+      "rolling_only": 175,
+      "train": 9034
+    },
+    "111/first": {
+      "rolling_only": 22,
+      "same day": 7,
+      "short window": 67,
+      "stage absent": 9323,
+      "train": 748
+    },
+    "111/floor": {
+      "rolling_only": 3,
+      "same day": 677,
+      "short window": 9,
+      "stage absent": 9301,
+      "train": 177
+    },
+    "111/intro": {
+      "rolling_only": 193,
+      "same day": 49,
+      "short window": 273,
+      "train": 9652
+    },
+    "111/intro_next": {
+      "rolling_only": 192,
+      "same day": 80,
+      "short window": 272,
+      "train": 9623
+    },
+    "111/resolve": {
+      "same day": 1,
+      "short window": 27,
+      "stage absent": 10091,
+      "train": 48
+    },
+    "111/second": {
+      "rolling_only": 8,
+      "same day": 2,
+      "short window": 94,
+      "stage absent": 9814,
+      "train": 249
+    },
+    "111/short_committee": {
+      "no valid checkpoint": 8865,
+      "rolling_only": 28,
+      "same day or earlier": 42,
+      "train": 1232
+    },
+    "111/short_intro": {
+      "incomplete": 19,
+      "rolling_only": 198,
+      "same day or earlier": 79,
+      "train": 9871
+    },
+    "112/committee": {
+      "advanced already": 3,
+      "rolling_only": 34,
+      "same day": 1,
+      "short window": 5,
+      "stage absent": 8596,
+      "train": 1196
+    },
+    "112/committee_next": {
+      "advanced already": 3,
+      "rolling_only": 34,
+      "same day": 2,
+      "short window": 5,
+      "stage absent": 8596,
+      "train": 1195
+    },
+    "112/day30": {
+      "date boundary": 2,
+      "early passage": 96,
+      "incomplete window": 535,
+      "rolling_only": 246,
+      "train": 8956
+    },
+    "112/first": {
+      "rolling_only": 12,
+      "same day": 12,
+      "short window": 98,
+      "stage absent": 9251,
+      "train": 462
+    },
+    "112/floor": {
+      "rolling_only": 5,
+      "same day": 464,
+      "short window": 12,
+      "stage absent": 9213,
+      "train": 141
+    },
+    "112/intro": {
+      "rolling_only": 263,
+      "same day": 30,
+      "short window": 234,
+      "train": 9308
+    },
+    "112/intro_next": {
+      "rolling_only": 262,
+      "same day": 61,
+      "short window": 234,
+      "train": 9278
+    },
+    "112/resolve": {
+      "rolling_only": 1,
+      "same day": 2,
+      "short window": 16,
+      "stage absent": 9789,
+      "train": 27
+    },
+    "112/second": {
+      "rolling_only": 8,
+      "same day": 4,
+      "short window": 80,
+      "stage absent": 9578,
+      "train": 165
+    },
+    "112/short_committee": {
+      "no valid checkpoint": 8596,
+      "rolling_only": 34,
+      "same day or earlier": 5,
+      "train": 1200
+    },
+    "112/short_intro": {
+      "incomplete": 54,
+      "rolling_only": 265,
+      "same day or earlier": 57,
+      "train": 9459
+    },
+    "113/committee": {
+      "advanced already": 5,
+      "rolling_only": 57,
+      "same day": 5,
+      "short window": 22,
+      "stage absent": 6756,
+      "train": 1190
+    },
+    "113/committee_next": {
+      "advanced already": 5,
+      "rolling_only": 57,
+      "same day": 5,
+      "short window": 22,
+      "stage absent": 6756,
+      "train": 1190
+    },
+    "113/day30": {
+      "date boundary": 5,
+      "early passage": 115,
+      "incomplete window": 677,
+      "rolling_only": 396,
+      "train": 6842
+    },
+    "113/first": {
+      "rolling_only": 17,
+      "same day": 2,
+      "short window": 91,
+      "stage absent": 7358,
+      "train": 567
+    },
+    "113/floor": {
+      "rolling_only": 3,
+      "same day": 622,
+      "short window": 9,
+      "stage absent": 7328,
+      "train": 73
+    },
+    "113/intro": {
+      "rolling_only": 418,
+      "same day": 18,
+      "short window": 304,
+      "train": 7295
+    },
+    "113/intro_next": {
+      "rolling_only": 418,
+      "same day": 35,
+      "short window": 304,
+      "train": 7278
+    },
+    "113/resolve": {
+      "rolling_only": 1,
+      "short window": 12,
+      "stage absent": 8002,
+      "train": 20
+    },
+    "113/second": {
+      "rolling_only": 7,
+      "same day": 2,
+      "short window": 99,
+      "stage absent": 7770,
+      "train": 157
+    },
+    "113/short_committee": {
+      "no valid checkpoint": 6756,
+      "rolling_only": 58,
+      "same day or earlier": 10,
+      "train": 1211
+    },
+    "113/short_intro": {
+      "incomplete": 5,
+      "rolling_only": 434,
+      "same day or earlier": 35,
+      "train": 7561
+    },
+    "114/committee": {
+      "advanced already": 21,
+      "rolling_only": 89,
+      "same day": 11,
+      "short window": 23,
+      "stage absent": 7111,
+      "train": 1478
+    },
+    "114/committee_next": {
+      "advanced already": 21,
+      "rolling_only": 89,
+      "same day": 11,
+      "short window": 23,
+      "stage absent": 7111,
+      "train": 1478
+    },
+    "114/day30": {
+      "date boundary": 6,
+      "early passage": 165,
+      "incomplete window": 779,
+      "rolling_only": 630,
+      "train": 7153
+    },
+    "114/first": {
+      "rolling_only": 31,
+      "same day": 1,
+      "short window": 93,
+      "stage absent": 7858,
+      "train": 750
+    },
+    "114/floor": {
+      "rolling_only": 2,
+      "same day": 813,
+      "short window": 5,
+      "stage absent": 7846,
+      "train": 67
+    },
+    "114/intro": {
+      "rolling_only": 675,
+      "same day": 16,
+      "short window": 300,
+      "train": 7742
+    },
+    "114/intro_next": {
+      "rolling_only": 675,
+      "same day": 61,
+      "short window": 298,
+      "train": 7699
+    },
+    "114/resolve": {
+      "rolling_only": 2,
+      "same day": 1,
+      "short window": 13,
+      "stage absent": 8674,
+      "train": 43
+    },
+    "114/second": {
+      "rolling_only": 6,
+      "same day": 4,
+      "short window": 79,
+      "stage absent": 8422,
+      "train": 222
+    },
+    "114/short_committee": {
+      "no valid checkpoint": 7111,
+      "rolling_only": 91,
+      "same day or earlier": 32,
+      "train": 1499
+    },
+    "114/short_intro": {
+      "incomplete": 6,
+      "rolling_only": 693,
+      "same day or earlier": 61,
+      "train": 7973
+    },
+    "115/committee": {
+      "advanced already": 29,
+      "rolling_only": 173,
+      "short window": 42,
+      "stage absent": 7365,
+      "train": 1410
+    },
+    "115/committee_next": {
+      "advanced already": 29,
+      "rolling_only": 173,
+      "short window": 42,
+      "stage absent": 7365,
+      "train": 1410
+    },
+    "115/day30": {
+      "date boundary": 3,
+      "early passage": 187,
+      "incomplete window": 876,
+      "rolling_only": 1130,
+      "train": 6823
+    },
+    "115/first": {
+      "rolling_only": 79,
+      "same day": 3,
+      "short window": 112,
+      "stage absent": 7957,
+      "train": 868
+    },
+    "115/floor": {
+      "rolling_only": 6,
+      "same day": 998,
+      "short window": 4,
+      "stage absent": 7954,
+      "train": 57
+    },
+    "115/intro": {
+      "rolling_only": 1219,
+      "same day": 17,
+      "short window": 491,
+      "train": 7292
+    },
+    "115/intro_next": {
+      "rolling_only": 1219,
+      "same day": 39,
+      "short window": 490,
+      "train": 7271
+    },
+    "115/resolve": {
+      "rolling_only": 2,
+      "same day": 1,
+      "short window": 33,
+      "stage absent": 8939,
+      "train": 44
+    },
+    "115/second": {
+      "rolling_only": 9,
+      "short window": 128,
+      "stage absent": 8673,
+      "train": 209
+    },
+    "115/short_committee": {
+      "no valid checkpoint": 7365,
+      "rolling_only": 179,
+      "same day or earlier": 29,
+      "train": 1446
+    },
+    "115/short_intro": {
+      "incomplete": 47,
+      "rolling_only": 1300,
+      "same day or earlier": 38,
+      "train": 7634
+    },
+    "116/committee": {
+      "advanced already": 23,
+      "rolling_only": 391,
+      "same day": 2,
+      "short window": 30,
+      "stage absent": 9065,
+      "train": 891
+    },
+    "116/committee_next": {
+      "advanced already": 23,
+      "rolling_only": 391,
+      "same day": 2,
+      "short window": 30,
+      "stage absent": 9065,
+      "train": 891
+    },
+    "116/day30": {
+      "date boundary": 2,
+      "early passage": 139,
+      "incomplete window": 1076,
+      "rolling_only": 2833,
+      "train": 6352
+    },
+    "116/first": {
+      "rolling_only": 176,
+      "same day": 2,
+      "short window": 141,
+      "stage absent": 9587,
+      "train": 496
+    },
+    "116/floor": {
+      "rolling_only": 15,
+      "same day": 783,
+      "short window": 1,
+      "stage absent": 9581,
+      "train": 22
+    },
+    "116/intro": {
+      "rolling_only": 3061,
+      "same day": 30,
+      "short window": 615,
+      "train": 6696
+    },
+    "116/intro_next": {
+      "rolling_only": 3058,
+      "same day": 40,
+      "short window": 615,
+      "train": 6689
+    },
+    "116/resolve": {
+      "rolling_only": 1,
+      "same day": 1,
+      "short window": 24,
+      "stage absent": 10358,
+      "train": 18
+    },
+    "116/second": {
+      "rolling_only": 5,
+      "same day": 1,
+      "short window": 130,
+      "stage absent": 10117,
+      "train": 149
+    },
+    "116/short_committee": {
+      "no valid checkpoint": 9065,
+      "rolling_only": 409,
+      "same day or earlier": 25,
+      "train": 903
+    },
+    "116/short_intro": {
+      "incomplete": 41,
+      "rolling_only": 3326,
+      "same day or earlier": 37,
+      "train": 6998
+    },
+    "117/committee": {
+      "advanced already": 9,
+      "reserved number": 11,
+      "short window": 39,
+      "stage absent": 10370,
+      "test": 1463
+    },
+    "117/committee_next": {
+      "advanced already": 9,
+      "reserved number": 11,
+      "short window": 39,
+      "stage absent": 10370,
+      "test": 1463
+    },
+    "117/day30": {
+      "date boundary": 6,
+      "early passage": 100,
+      "incomplete window": 1375,
+      "reserved number": 11,
+      "rolling_only": 3,
+      "test": 10397
+    },
+    "117/first": {
+      "reserved number": 11,
+      "same day": 4,
+      "short window": 104,
+      "stage absent": 11087,
+      "test": 686
+    },
+    "117/floor": {
+      "reserved number": 11,
+      "same day": 542,
+      "short window": 25,
+      "stage absent": 11080,
+      "test": 234
+    },
+    "117/intro": {
+      "reserved number": 11,
+      "rolling_only": 3,
+      "same day": 27,
+      "short window": 782,
+      "test": 11069
+    },
+    "117/intro_next": {
+      "reserved number": 11,
+      "rolling_only": 3,
+      "same day": 63,
+      "short window": 781,
+      "test": 11034
+    },
+    "117/resolve": {
+      "reserved number": 11,
+      "same day": 1,
+      "short window": 15,
+      "stage absent": 11841,
+      "test": 24
+    },
+    "117/second": {
+      "reserved number": 11,
+      "same day": 4,
+      "short window": 120,
+      "stage absent": 11588,
+      "test": 169
+    },
+    "117/short_committee": {
+      "no valid checkpoint": 10381,
+      "outside autumn": 1354,
+      "same day or earlier": 1,
+      "test": 156
+    },
+    "117/short_intro": {
+      "incomplete": 135,
+      "no valid checkpoint": 11,
+      "outside autumn": 10295,
+      "same day or earlier": 8,
+      "test": 1443
+    },
+    "118/committee": {
+      "advanced already": 2,
+      "reserved number": 7,
+      "rolling_only": 1,
+      "short window": 57,
+      "stage absent": 11364,
+      "test": 1660
+    },
+    "118/committee_next": {
+      "advanced already": 2,
+      "reserved number": 7,
+      "rolling_only": 1,
+      "short window": 57,
+      "stage absent": 11364,
+      "test": 1660
+    },
+    "118/day30": {
+      "date boundary": 6,
+      "early passage": 73,
+      "incomplete window": 1670,
+      "reserved number": 7,
+      "rolling_only": 5,
+      "test": 11330
+    },
+    "118/first": {
+      "reserved number": 7,
+      "rolling_only": 1,
+      "same day": 2,
+      "short window": 172,
+      "stage absent": 12348,
+      "test": 561
+    },
+    "118/floor": {
+      "reserved number": 7,
+      "same day": 627,
+      "short window": 8,
+      "stage absent": 12331,
+      "test": 118
+    },
+    "118/intro": {
+      "reserved number": 7,
+      "rolling_only": 5,
+      "same day": 17,
+      "short window": 912,
+      "test": 12150
+    },
+    "118/intro_next": {
+      "reserved number": 7,
+      "rolling_only": 5,
+      "same day": 65,
+      "short window": 911,
+      "test": 12103
+    },
+    "118/resolve": {
+      "reserved number": 7,
+      "rolling_only": 1,
+      "short window": 6,
+      "stage absent": 13067,
+      "test": 10
+    },
+    "118/second": {
+      "reserved number": 7,
+      "rolling_only": 1,
+      "same day": 1,
+      "short window": 132,
+      "stage absent": 12875,
+      "test": 75
+    },
+    "118/short_committee": {
+      "no valid checkpoint": 11371,
+      "outside autumn": 1476,
+      "same day or earlier": 1,
+      "test": 243
+    },
+    "118/short_intro": {
+      "incomplete": 23,
+      "no valid checkpoint": 7,
+      "outside autumn": 11133,
+      "same day or earlier": 6,
+      "test": 1922
+    },
+    "119/committee": {
+      "incomplete": 72,
+      "reserved number": 5,
+      "short window": 27,
+      "stage absent": 12749,
+      "test": 1299
+    },
+    "119/committee_next": {
+      "incomplete": 72,
+      "reserved number": 5,
+      "short window": 27,
+      "stage absent": 12749,
+      "test": 1299
+    },
+    "119/day30": {
+      "date boundary": 1,
+      "early passage": 47,
+      "incomplete": 208,
+      "incomplete window": 1065,
+      "reserved number": 5,
+      "test": 12826
+    },
+    "119/first": {
+      "incomplete": 49,
+      "reserved number": 5,
+      "same day": 1,
+      "short window": 94,
+      "stage absent": 13677,
+      "test": 326
+    },
+    "119/floor": {
+      "incomplete": 3,
+      "reserved number": 5,
+      "same day": 436,
+      "short window": 4,
+      "stage absent": 13664,
+      "test": 40
+    },
+    "119/intro": {
+      "incomplete": 612,
+      "reserved number": 5,
+      "same day": 11,
+      "short window": 409,
+      "test": 13115
+    },
+    "119/intro_next": {
+      "incomplete": 610,
+      "reserved number": 5,
+      "same day": 36,
+      "short window": 409,
+      "test": 13092
+    },
+    "119/resolve": {
+      "incomplete": 1,
+      "reserved number": 5,
+      "same day": 1,
+      "short window": 11,
+      "stage absent": 14129,
+      "test": 5
+    },
+    "119/second": {
+      "incomplete": 14,
+      "reserved number": 5,
+      "same day": 1,
+      "short window": 76,
+      "stage absent": 14023,
+      "test": 33
+    },
+    "119/short_committee": {
+      "before late period": 1299,
+      "incomplete": 17,
+      "no valid checkpoint": 12754,
+      "test": 82
+    },
+    "119/short_intro": {
+      "before late period": 13126,
+      "no valid checkpoint": 5,
+      "same day or earlier": 2,
+      "test": 1019
+    }
+  }
+}

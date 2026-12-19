@@ -1,0 +1,80 @@
+{
+  "activated_at": "2026-12-19T08:14:22.409472Z",
+  "baseline": 17628,
+  "blocked": 0,
+  "catchup": 0,
+  "code_commit": "6ba7315654e517dd40ee612e3ec82eea170d1eeb",
+  "discovered": 0,
+  "enabled": true,
+  "events": 4,
+  "events_public": [
+    {
+      "kind": "activate",
+      "metadata": {
+        "baseline": "3f2f9e385be0d0518cc6930072b8352b31494a3cfde972533b16d831064a39d5",
+        "implementation": {
+          "engine/arrival_model.py": "511a6260b4b96a92d6fcdea37f16f9dda21c4eb2c3b6046997d7cc92057bd150",
+          "engine/bill_freeze.py": "f8d408072a3b38695ba9d9879566c0824dbfa329fd8ac8587bde1658c4c28a7a",
+          "engine/forecast_ledger.py": "23db7ff6d99242f9b46a94027d1ba942326e494d1ce0b7f83eba9285f912365c",
+          "scripts/stage_trends.py": "d01a08241e3e5a713126746000839529a987a770cf3f2a3efcd012073a8dd439"
+        },
+        "model": "b4e500240eff8137f57c3b62bf4e6abf04322f51262243bd6e74ebe28d3a6110",
+        "version": "bill-freeze-v1"
+      },
+      "seal": "54bb262b8b202f6da3eef29c1eb7db4e2342dd94bb77932e4f1c911a2e1fae33",
+      "source_sha256": null,
+      "utc": "2026-12-19T08:14:22.409472Z"
+    },
+    {
+      "kind": "inventory",
+      "metadata": {
+        "congress": 119,
+        "kind": "hr",
+        "n": 11572,
+        "new": [],
+        "url": "https://www.govinfo.gov/bulkdata/xml/BILLSTATUS/119/hr"
+      },
+      "seal": "f0e8f1fdc0b03f63e3d6fb12bb4b6591a3c7fa44f12a2518c6baddd62042df1b",
+      "source_sha256": "9ff977894512320f85618bf0fb4767a33472e7e4f198658ae18e1dda9125d5ec",
+      "utc": "2026-12-19T08:14:28.081973Z"
+    },
+    {
+      "kind": "inventory",
+      "metadata": {
+        "congress": 119,
+        "kind": "s",
+        "n": 6056,
+        "new": [],
+        "url": "https://www.govinfo.gov/bulkdata/xml/BILLSTATUS/119/s"
+      },
+      "seal": "804a000edb7dba141c97f81d6454286bc797ff455f3429b10f0fe25f84e841d7",
+      "source_sha256": "05c7a7adf2ed68d7aff56b8e0b8d1b5e150220de36ac76c50d36a6b176fb5fc4",
+      "utc": "2026-12-19T08:14:31.734928Z"
+    },
+    {
+      "kind": "scan",
+      "metadata": {
+        "error": null,
+        "failures": 0
+      },
+      "seal": "225546f23340520e3e9a76f8c2aaecfc151cb682c5071978964259152813859e",
+      "source_sha256": null,
+      "utc": "2026-12-19T08:14:31.747874Z"
+    }
+  ],
+  "frozen": 0,
+  "head": "225546f23340520e3e9a76f8c2aaecfc151cb682c5071978964259152813859e",
+  "integrity": "verified",
+  "interval_hours": 4,
+  "last_error": null,
+  "last_scan": "2026-12-19T08:14:31.747874Z",
+  "pending": 0,
+  "prospective": 0,
+  "release_eligible": false,
+  "version": "bill-freeze-v1",
+  "worker_checks": {
+    "bootstrap_due_exit": 0,
+    "fresh_network_scan_by_login_worker_observed": false,
+    "second_due_exit": 0
+  }
+}

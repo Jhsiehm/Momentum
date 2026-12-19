@@ -1,0 +1,1862 @@
+[
+  {
+    "chair": null,
+    "code": "hsag00",
+    "end": "2017-01-03",
+    "start": "2017-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsag00",
+    "end": "2019-01-02",
+    "start": "2019-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsag00",
+    "end": "2019-01-04",
+    "start": "2019-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsag00",
+    "end": "2021-01-02",
+    "start": "2021-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsag00",
+    "end": "2021-01-04",
+    "start": "2021-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsag00",
+    "end": "2023-01-02",
+    "start": "2023-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsag00",
+    "end": "2023-01-10",
+    "start": "2023-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsag00",
+    "end": "2025-01-02",
+    "start": "2025-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsap00",
+    "end": "2017-01-03",
+    "start": "2017-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsap00",
+    "end": "2019-01-02",
+    "start": "2019-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsap00",
+    "end": "2019-01-03",
+    "start": "2019-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsap00",
+    "end": "2021-01-02",
+    "start": "2021-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsap00",
+    "end": "2021-01-04",
+    "start": "2021-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsap00",
+    "end": "2023-01-02",
+    "start": "2023-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsap00",
+    "end": "2023-01-10",
+    "start": "2023-01-03"
+  },
+  {
+    "chair": "G000377",
+    "code": "hsap00",
+    "end": "2024-04-10",
+    "start": "2024-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsap00",
+    "end": "2024-04-11",
+    "start": "2024-04-11"
+  },
+  {
+    "chair": null,
+    "code": "hsap00",
+    "end": "2025-01-02",
+    "start": "2025-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsas00",
+    "end": "2017-01-03",
+    "start": "2017-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsas00",
+    "end": "2019-01-02",
+    "start": "2019-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsas00",
+    "end": "2019-01-04",
+    "start": "2019-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsas00",
+    "end": "2021-01-02",
+    "start": "2021-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsas00",
+    "end": "2021-01-04",
+    "start": "2021-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsas00",
+    "end": "2023-01-02",
+    "start": "2023-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsas00",
+    "end": "2023-01-10",
+    "start": "2023-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsas00",
+    "end": "2025-01-02",
+    "start": "2025-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsba00",
+    "end": "2017-01-03",
+    "start": "2017-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsba00",
+    "end": "2019-01-02",
+    "start": "2019-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsba00",
+    "end": "2019-01-03",
+    "start": "2019-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsba00",
+    "end": "2021-01-02",
+    "start": "2021-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsba00",
+    "end": "2021-01-04",
+    "start": "2021-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsba00",
+    "end": "2023-01-02",
+    "start": "2023-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsba00",
+    "end": "2023-01-10",
+    "start": "2023-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsba00",
+    "end": "2025-01-02",
+    "start": "2025-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsbu00",
+    "end": "2017-01-03",
+    "start": "2017-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsbu00",
+    "end": "2018-01-11",
+    "start": "2018-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsbu00",
+    "end": "2019-01-02",
+    "start": "2019-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsbu00",
+    "end": "2019-01-03",
+    "start": "2019-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsbu00",
+    "end": "2021-01-02",
+    "start": "2021-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsbu00",
+    "end": "2021-01-04",
+    "start": "2021-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsbu00",
+    "end": "2023-01-02",
+    "start": "2023-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsbu00",
+    "end": "2023-01-10",
+    "start": "2023-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsbu00",
+    "end": "2025-01-02",
+    "start": "2025-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsed00",
+    "end": "2017-01-03",
+    "start": "2017-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsed00",
+    "end": "2019-01-02",
+    "start": "2019-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsed00",
+    "end": "2019-01-04",
+    "start": "2019-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsed00",
+    "end": "2021-01-02",
+    "start": "2021-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsed00",
+    "end": "2021-01-04",
+    "start": "2021-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsed00",
+    "end": "2023-01-02",
+    "start": "2023-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsed00",
+    "end": "2023-01-10",
+    "start": "2023-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsed00",
+    "end": "2025-01-02",
+    "start": "2025-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsfa00",
+    "end": "2017-01-03",
+    "start": "2017-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsfa00",
+    "end": "2019-01-02",
+    "start": "2019-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsfa00",
+    "end": "2019-01-04",
+    "start": "2019-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsfa00",
+    "end": "2021-01-02",
+    "start": "2021-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsfa00",
+    "end": "2021-01-04",
+    "start": "2021-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsfa00",
+    "end": "2023-01-02",
+    "start": "2023-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsfa00",
+    "end": "2023-01-10",
+    "start": "2023-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsfa00",
+    "end": "2025-01-02",
+    "start": "2025-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsgo00",
+    "end": "2017-01-03",
+    "start": "2017-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsgo00",
+    "end": "2017-06-13",
+    "start": "2017-06-13"
+  },
+  {
+    "chair": "G000566",
+    "code": "hsgo00",
+    "end": "2017-12-31",
+    "start": "2017-06-14"
+  },
+  {
+    "chair": null,
+    "code": "hsgo00",
+    "end": "2019-01-02",
+    "start": "2019-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsgo00",
+    "end": "2019-01-04",
+    "start": "2019-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsgo00",
+    "end": "2019-11-21",
+    "start": "2019-10-17"
+  },
+  {
+    "chair": "M000087",
+    "code": "hsgo00",
+    "end": "2019-12-31",
+    "start": "2019-11-22"
+  },
+  {
+    "chair": null,
+    "code": "hsgo00",
+    "end": "2021-01-02",
+    "start": "2021-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsgo00",
+    "end": "2021-01-04",
+    "start": "2021-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsgo00",
+    "end": "2023-01-02",
+    "start": "2023-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsgo00",
+    "end": "2023-01-10",
+    "start": "2023-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsgo00",
+    "end": "2025-01-02",
+    "start": "2025-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsha00",
+    "end": "2017-01-03",
+    "start": "2017-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsha00",
+    "end": "2019-01-02",
+    "start": "2019-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsha00",
+    "end": "2019-01-09",
+    "start": "2019-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsha00",
+    "end": "2021-01-02",
+    "start": "2021-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsha00",
+    "end": "2021-01-11",
+    "start": "2021-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsha00",
+    "end": "2023-01-02",
+    "start": "2023-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsha00",
+    "end": "2023-01-25",
+    "start": "2023-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsha00",
+    "end": "2025-01-02",
+    "start": "2025-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hshm00",
+    "end": "2017-01-03",
+    "start": "2017-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hshm00",
+    "end": "2019-01-02",
+    "start": "2019-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hshm00",
+    "end": "2019-01-04",
+    "start": "2019-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hshm00",
+    "end": "2021-01-02",
+    "start": "2021-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hshm00",
+    "end": "2021-01-04",
+    "start": "2021-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hshm00",
+    "end": "2023-01-02",
+    "start": "2023-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hshm00",
+    "end": "2023-01-10",
+    "start": "2023-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hshm00",
+    "end": "2025-01-02",
+    "start": "2025-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsif00",
+    "end": "2017-01-03",
+    "start": "2017-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsif00",
+    "end": "2019-01-02",
+    "start": "2019-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsif00",
+    "end": "2019-01-03",
+    "start": "2019-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsif00",
+    "end": "2021-01-02",
+    "start": "2021-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsif00",
+    "end": "2021-01-04",
+    "start": "2021-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsif00",
+    "end": "2023-01-02",
+    "start": "2023-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsif00",
+    "end": "2023-01-10",
+    "start": "2023-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsif00",
+    "end": "2025-01-02",
+    "start": "2025-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsii00",
+    "end": "2017-01-03",
+    "start": "2017-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsii00",
+    "end": "2019-01-02",
+    "start": "2019-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsii00",
+    "end": "2019-01-04",
+    "start": "2019-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsii00",
+    "end": "2021-01-02",
+    "start": "2021-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsii00",
+    "end": "2021-01-04",
+    "start": "2021-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsii00",
+    "end": "2023-01-02",
+    "start": "2023-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsii00",
+    "end": "2023-01-10",
+    "start": "2023-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsii00",
+    "end": "2025-01-02",
+    "start": "2025-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsju00",
+    "end": "2017-01-03",
+    "start": "2017-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsju00",
+    "end": "2019-01-02",
+    "start": "2019-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsju00",
+    "end": "2019-01-04",
+    "start": "2019-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsju00",
+    "end": "2021-01-02",
+    "start": "2021-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsju00",
+    "end": "2021-01-04",
+    "start": "2021-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsju00",
+    "end": "2023-01-02",
+    "start": "2023-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsju00",
+    "end": "2023-01-10",
+    "start": "2023-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsju00",
+    "end": "2025-01-02",
+    "start": "2025-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hspw00",
+    "end": "2017-01-03",
+    "start": "2017-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hspw00",
+    "end": "2019-01-02",
+    "start": "2019-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hspw00",
+    "end": "2019-01-04",
+    "start": "2019-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hspw00",
+    "end": "2021-01-02",
+    "start": "2021-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hspw00",
+    "end": "2021-01-04",
+    "start": "2021-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hspw00",
+    "end": "2023-01-02",
+    "start": "2023-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hspw00",
+    "end": "2023-01-10",
+    "start": "2023-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hspw00",
+    "end": "2025-01-02",
+    "start": "2025-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsru00",
+    "end": "2017-01-03",
+    "start": "2017-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsru00",
+    "end": "2019-01-02",
+    "start": "2019-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsru00",
+    "end": "2019-01-03",
+    "start": "2019-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsru00",
+    "end": "2021-01-02",
+    "start": "2021-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsru00",
+    "end": "2021-01-12",
+    "start": "2021-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsru00",
+    "end": "2023-01-02",
+    "start": "2023-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsru00",
+    "end": "2023-01-10",
+    "start": "2023-01-03"
+  },
+  {
+    "chair": "C001053",
+    "code": "hsru00",
+    "end": "2024-04-10",
+    "start": "2024-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsru00",
+    "end": "2024-04-11",
+    "start": "2024-04-11"
+  },
+  {
+    "chair": null,
+    "code": "hsru00",
+    "end": "2025-01-02",
+    "start": "2025-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hssm00",
+    "end": "2017-01-03",
+    "start": "2017-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hssm00",
+    "end": "2019-01-02",
+    "start": "2019-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hssm00",
+    "end": "2019-01-04",
+    "start": "2019-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hssm00",
+    "end": "2021-01-02",
+    "start": "2021-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hssm00",
+    "end": "2021-01-04",
+    "start": "2021-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hssm00",
+    "end": "2023-01-02",
+    "start": "2023-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hssm00",
+    "end": "2023-01-10",
+    "start": "2023-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hssm00",
+    "end": "2025-01-02",
+    "start": "2025-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsso00",
+    "end": "2017-01-03",
+    "start": "2017-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsso00",
+    "end": "2019-01-02",
+    "start": "2019-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsso00",
+    "end": "2019-01-09",
+    "start": "2019-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsso00",
+    "end": "2021-01-02",
+    "start": "2021-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsso00",
+    "end": "2021-01-12",
+    "start": "2021-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsso00",
+    "end": "2022-10-05",
+    "start": "2022-09-30"
+  },
+  {
+    "chair": "W000826",
+    "code": "hsso00",
+    "end": "2022-12-31",
+    "start": "2022-10-06"
+  },
+  {
+    "chair": null,
+    "code": "hsso00",
+    "end": "2023-01-02",
+    "start": "2023-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsso00",
+    "end": "2023-02-01",
+    "start": "2023-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsso00",
+    "end": "2025-01-02",
+    "start": "2025-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hssy00",
+    "end": "2017-01-03",
+    "start": "2017-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hssy00",
+    "end": "2019-01-02",
+    "start": "2019-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hssy00",
+    "end": "2019-01-04",
+    "start": "2019-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hssy00",
+    "end": "2021-01-02",
+    "start": "2021-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hssy00",
+    "end": "2021-01-04",
+    "start": "2021-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hssy00",
+    "end": "2023-01-02",
+    "start": "2023-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hssy00",
+    "end": "2023-01-10",
+    "start": "2023-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hssy00",
+    "end": "2025-01-02",
+    "start": "2025-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsvr00",
+    "end": "2017-01-03",
+    "start": "2017-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsvr00",
+    "end": "2019-01-02",
+    "start": "2019-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsvr00",
+    "end": "2019-01-04",
+    "start": "2019-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsvr00",
+    "end": "2021-01-02",
+    "start": "2021-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsvr00",
+    "end": "2021-01-04",
+    "start": "2021-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsvr00",
+    "end": "2023-01-02",
+    "start": "2023-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hsvr00",
+    "end": "2023-01-10",
+    "start": "2023-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hsvr00",
+    "end": "2025-01-02",
+    "start": "2025-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hswm00",
+    "end": "2017-01-03",
+    "start": "2017-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hswm00",
+    "end": "2019-01-02",
+    "start": "2019-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hswm00",
+    "end": "2019-01-03",
+    "start": "2019-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hswm00",
+    "end": "2021-01-02",
+    "start": "2021-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hswm00",
+    "end": "2021-01-04",
+    "start": "2021-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hswm00",
+    "end": "2023-01-02",
+    "start": "2023-01-01"
+  },
+  {
+    "chair": null,
+    "code": "hswm00",
+    "end": "2023-01-10",
+    "start": "2023-01-03"
+  },
+  {
+    "chair": null,
+    "code": "hswm00",
+    "end": "2025-01-02",
+    "start": "2025-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssaf00",
+    "end": "2017-01-05",
+    "start": "2017-01-03"
+  },
+  {
+    "chair": null,
+    "code": "ssaf00",
+    "end": "2019-01-02",
+    "start": "2019-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssaf00",
+    "end": "2019-01-16",
+    "start": "2019-01-03"
+  },
+  {
+    "chair": null,
+    "code": "ssaf00",
+    "end": "2021-01-02",
+    "start": "2021-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssaf00",
+    "end": "2021-02-03",
+    "start": "2021-01-03"
+  },
+  {
+    "chair": null,
+    "code": "ssaf00",
+    "end": "2023-01-02",
+    "start": "2023-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssaf00",
+    "end": "2023-02-02",
+    "start": "2023-01-03"
+  },
+  {
+    "chair": null,
+    "code": "ssaf00",
+    "end": "2025-01-02",
+    "start": "2025-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssap00",
+    "end": "2017-01-05",
+    "start": "2017-01-03"
+  },
+  {
+    "chair": "C000567",
+    "code": "ssap00",
+    "end": "2018-03-31",
+    "start": "2018-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssap00",
+    "end": "2018-04-10",
+    "start": "2018-04-01"
+  },
+  {
+    "chair": null,
+    "code": "ssap00",
+    "end": "2019-01-02",
+    "start": "2019-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssap00",
+    "end": "2019-01-16",
+    "start": "2019-01-03"
+  },
+  {
+    "chair": null,
+    "code": "ssap00",
+    "end": "2021-01-02",
+    "start": "2021-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssap00",
+    "end": "2021-02-03",
+    "start": "2021-01-03"
+  },
+  {
+    "chair": null,
+    "code": "ssap00",
+    "end": "2023-01-02",
+    "start": "2023-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssap00",
+    "end": "2023-02-02",
+    "start": "2023-01-03"
+  },
+  {
+    "chair": null,
+    "code": "ssap00",
+    "end": "2025-01-02",
+    "start": "2025-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssas00",
+    "end": "2017-01-05",
+    "start": "2017-01-03"
+  },
+  {
+    "chair": null,
+    "code": "ssas00",
+    "end": "2018-09-06",
+    "start": "2018-08-25"
+  },
+  {
+    "chair": "I000024",
+    "code": "ssas00",
+    "end": "2018-12-31",
+    "start": "2018-09-07"
+  },
+  {
+    "chair": null,
+    "code": "ssas00",
+    "end": "2019-01-02",
+    "start": "2019-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssas00",
+    "end": "2019-01-16",
+    "start": "2019-01-03"
+  },
+  {
+    "chair": null,
+    "code": "ssas00",
+    "end": "2021-01-02",
+    "start": "2021-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssas00",
+    "end": "2021-02-03",
+    "start": "2021-01-03"
+  },
+  {
+    "chair": null,
+    "code": "ssas00",
+    "end": "2023-01-02",
+    "start": "2023-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssas00",
+    "end": "2023-02-02",
+    "start": "2023-01-03"
+  },
+  {
+    "chair": null,
+    "code": "ssas00",
+    "end": "2025-01-02",
+    "start": "2025-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssbk00",
+    "end": "2017-01-05",
+    "start": "2017-01-03"
+  },
+  {
+    "chair": null,
+    "code": "ssbk00",
+    "end": "2019-01-02",
+    "start": "2019-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssbk00",
+    "end": "2019-01-16",
+    "start": "2019-01-03"
+  },
+  {
+    "chair": null,
+    "code": "ssbk00",
+    "end": "2021-01-02",
+    "start": "2021-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssbk00",
+    "end": "2021-02-03",
+    "start": "2021-01-03"
+  },
+  {
+    "chair": null,
+    "code": "ssbk00",
+    "end": "2023-01-02",
+    "start": "2023-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssbk00",
+    "end": "2023-02-02",
+    "start": "2023-01-03"
+  },
+  {
+    "chair": null,
+    "code": "ssbk00",
+    "end": "2025-01-02",
+    "start": "2025-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssbu00",
+    "end": "2017-01-05",
+    "start": "2017-01-03"
+  },
+  {
+    "chair": null,
+    "code": "ssbu00",
+    "end": "2019-01-02",
+    "start": "2019-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssbu00",
+    "end": "2019-01-16",
+    "start": "2019-01-03"
+  },
+  {
+    "chair": null,
+    "code": "ssbu00",
+    "end": "2021-01-02",
+    "start": "2021-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssbu00",
+    "end": "2021-02-03",
+    "start": "2021-01-03"
+  },
+  {
+    "chair": null,
+    "code": "ssbu00",
+    "end": "2023-01-02",
+    "start": "2023-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssbu00",
+    "end": "2023-02-02",
+    "start": "2023-01-03"
+  },
+  {
+    "chair": null,
+    "code": "ssbu00",
+    "end": "2025-01-02",
+    "start": "2025-01-01"
+  },
+  {
+    "chair": null,
+    "code": "sscm00",
+    "end": "2017-01-05",
+    "start": "2017-01-03"
+  },
+  {
+    "chair": null,
+    "code": "sscm00",
+    "end": "2019-01-02",
+    "start": "2019-01-01"
+  },
+  {
+    "chair": null,
+    "code": "sscm00",
+    "end": "2019-01-16",
+    "start": "2019-01-03"
+  },
+  {
+    "chair": null,
+    "code": "sscm00",
+    "end": "2021-01-02",
+    "start": "2021-01-01"
+  },
+  {
+    "chair": null,
+    "code": "sscm00",
+    "end": "2021-02-03",
+    "start": "2021-01-03"
+  },
+  {
+    "chair": null,
+    "code": "sscm00",
+    "end": "2023-01-02",
+    "start": "2023-01-01"
+  },
+  {
+    "chair": null,
+    "code": "sscm00",
+    "end": "2023-02-02",
+    "start": "2023-01-03"
+  },
+  {
+    "chair": null,
+    "code": "sscm00",
+    "end": "2025-01-02",
+    "start": "2025-01-01"
+  },
+  {
+    "chair": null,
+    "code": "sseg00",
+    "end": "2017-01-05",
+    "start": "2017-01-03"
+  },
+  {
+    "chair": null,
+    "code": "sseg00",
+    "end": "2019-01-02",
+    "start": "2019-01-01"
+  },
+  {
+    "chair": null,
+    "code": "sseg00",
+    "end": "2019-01-16",
+    "start": "2019-01-03"
+  },
+  {
+    "chair": null,
+    "code": "sseg00",
+    "end": "2021-01-02",
+    "start": "2021-01-01"
+  },
+  {
+    "chair": null,
+    "code": "sseg00",
+    "end": "2021-02-03",
+    "start": "2021-01-03"
+  },
+  {
+    "chair": null,
+    "code": "sseg00",
+    "end": "2023-01-02",
+    "start": "2023-01-01"
+  },
+  {
+    "chair": null,
+    "code": "sseg00",
+    "end": "2023-02-02",
+    "start": "2023-01-03"
+  },
+  {
+    "chair": null,
+    "code": "sseg00",
+    "end": "2025-01-02",
+    "start": "2025-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssev00",
+    "end": "2017-01-05",
+    "start": "2017-01-03"
+  },
+  {
+    "chair": null,
+    "code": "ssev00",
+    "end": "2019-01-02",
+    "start": "2019-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssev00",
+    "end": "2019-01-16",
+    "start": "2019-01-03"
+  },
+  {
+    "chair": null,
+    "code": "ssev00",
+    "end": "2021-01-02",
+    "start": "2021-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssev00",
+    "end": "2021-02-03",
+    "start": "2021-01-03"
+  },
+  {
+    "chair": null,
+    "code": "ssev00",
+    "end": "2023-01-02",
+    "start": "2023-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssev00",
+    "end": "2023-02-02",
+    "start": "2023-01-03"
+  },
+  {
+    "chair": null,
+    "code": "ssev00",
+    "end": "2025-01-02",
+    "start": "2025-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssfi00",
+    "end": "2017-01-05",
+    "start": "2017-01-03"
+  },
+  {
+    "chair": null,
+    "code": "ssfi00",
+    "end": "2019-01-02",
+    "start": "2019-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssfi00",
+    "end": "2019-01-16",
+    "start": "2019-01-03"
+  },
+  {
+    "chair": null,
+    "code": "ssfi00",
+    "end": "2021-01-02",
+    "start": "2021-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssfi00",
+    "end": "2021-02-03",
+    "start": "2021-01-03"
+  },
+  {
+    "chair": null,
+    "code": "ssfi00",
+    "end": "2023-01-02",
+    "start": "2023-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssfi00",
+    "end": "2023-02-02",
+    "start": "2023-01-03"
+  },
+  {
+    "chair": null,
+    "code": "ssfi00",
+    "end": "2025-01-02",
+    "start": "2025-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssfr00",
+    "end": "2017-01-05",
+    "start": "2017-01-03"
+  },
+  {
+    "chair": null,
+    "code": "ssfr00",
+    "end": "2019-01-02",
+    "start": "2019-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssfr00",
+    "end": "2019-01-16",
+    "start": "2019-01-03"
+  },
+  {
+    "chair": null,
+    "code": "ssfr00",
+    "end": "2021-01-02",
+    "start": "2021-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssfr00",
+    "end": "2021-02-03",
+    "start": "2021-01-03"
+  },
+  {
+    "chair": null,
+    "code": "ssfr00",
+    "end": "2023-01-02",
+    "start": "2023-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssfr00",
+    "end": "2023-02-02",
+    "start": "2023-01-03"
+  },
+  {
+    "chair": null,
+    "code": "ssfr00",
+    "end": "2023-09-27",
+    "start": "2023-09-22"
+  },
+  {
+    "chair": "C000141",
+    "code": "ssfr00",
+    "end": "2023-12-31",
+    "start": "2023-09-28"
+  },
+  {
+    "chair": null,
+    "code": "ssfr00",
+    "end": "2025-01-02",
+    "start": "2025-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssga00",
+    "end": "2017-01-05",
+    "start": "2017-01-03"
+  },
+  {
+    "chair": null,
+    "code": "ssga00",
+    "end": "2019-01-02",
+    "start": "2019-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssga00",
+    "end": "2019-01-16",
+    "start": "2019-01-03"
+  },
+  {
+    "chair": null,
+    "code": "ssga00",
+    "end": "2021-01-02",
+    "start": "2021-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssga00",
+    "end": "2021-02-03",
+    "start": "2021-01-03"
+  },
+  {
+    "chair": null,
+    "code": "ssga00",
+    "end": "2023-01-02",
+    "start": "2023-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssga00",
+    "end": "2023-02-02",
+    "start": "2023-01-03"
+  },
+  {
+    "chair": null,
+    "code": "ssga00",
+    "end": "2025-01-02",
+    "start": "2025-01-01"
+  },
+  {
+    "chair": null,
+    "code": "sshr00",
+    "end": "2017-01-05",
+    "start": "2017-01-03"
+  },
+  {
+    "chair": null,
+    "code": "sshr00",
+    "end": "2019-01-02",
+    "start": "2019-01-01"
+  },
+  {
+    "chair": null,
+    "code": "sshr00",
+    "end": "2019-01-16",
+    "start": "2019-01-03"
+  },
+  {
+    "chair": null,
+    "code": "sshr00",
+    "end": "2021-01-02",
+    "start": "2021-01-01"
+  },
+  {
+    "chair": null,
+    "code": "sshr00",
+    "end": "2021-02-03",
+    "start": "2021-01-03"
+  },
+  {
+    "chair": null,
+    "code": "sshr00",
+    "end": "2023-01-02",
+    "start": "2023-01-01"
+  },
+  {
+    "chair": null,
+    "code": "sshr00",
+    "end": "2023-02-02",
+    "start": "2023-01-03"
+  },
+  {
+    "chair": null,
+    "code": "sshr00",
+    "end": "2025-01-02",
+    "start": "2025-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssju00",
+    "end": "2017-01-05",
+    "start": "2017-01-03"
+  },
+  {
+    "chair": null,
+    "code": "ssju00",
+    "end": "2019-01-02",
+    "start": "2019-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssju00",
+    "end": "2019-01-16",
+    "start": "2019-01-03"
+  },
+  {
+    "chair": null,
+    "code": "ssju00",
+    "end": "2021-01-02",
+    "start": "2021-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssju00",
+    "end": "2021-02-03",
+    "start": "2021-01-03"
+  },
+  {
+    "chair": null,
+    "code": "ssju00",
+    "end": "2023-01-02",
+    "start": "2023-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssju00",
+    "end": "2023-02-02",
+    "start": "2023-01-03"
+  },
+  {
+    "chair": null,
+    "code": "ssju00",
+    "end": "2025-01-02",
+    "start": "2025-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssra00",
+    "end": "2017-01-05",
+    "start": "2017-01-03"
+  },
+  {
+    "chair": "S000320",
+    "code": "ssra00",
+    "end": "2018-04-09",
+    "start": "2018-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssra00",
+    "end": "2018-04-10",
+    "start": "2018-04-10"
+  },
+  {
+    "chair": null,
+    "code": "ssra00",
+    "end": "2019-01-02",
+    "start": "2019-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssra00",
+    "end": "2019-01-16",
+    "start": "2019-01-03"
+  },
+  {
+    "chair": null,
+    "code": "ssra00",
+    "end": "2021-01-02",
+    "start": "2021-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssra00",
+    "end": "2021-02-03",
+    "start": "2021-01-03"
+  },
+  {
+    "chair": null,
+    "code": "ssra00",
+    "end": "2023-01-02",
+    "start": "2023-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssra00",
+    "end": "2023-02-02",
+    "start": "2023-01-03"
+  },
+  {
+    "chair": null,
+    "code": "ssra00",
+    "end": "2025-01-02",
+    "start": "2025-01-01"
+  },
+  {
+    "chair": null,
+    "code": "sssb00",
+    "end": "2017-01-05",
+    "start": "2017-01-03"
+  },
+  {
+    "chair": null,
+    "code": "sssb00",
+    "end": "2019-01-02",
+    "start": "2019-01-01"
+  },
+  {
+    "chair": null,
+    "code": "sssb00",
+    "end": "2019-01-16",
+    "start": "2019-01-03"
+  },
+  {
+    "chair": null,
+    "code": "sssb00",
+    "end": "2021-01-02",
+    "start": "2021-01-01"
+  },
+  {
+    "chair": null,
+    "code": "sssb00",
+    "end": "2021-02-03",
+    "start": "2021-01-03"
+  },
+  {
+    "chair": null,
+    "code": "sssb00",
+    "end": "2023-01-02",
+    "start": "2023-01-01"
+  },
+  {
+    "chair": null,
+    "code": "sssb00",
+    "end": "2023-02-02",
+    "start": "2023-01-03"
+  },
+  {
+    "chair": null,
+    "code": "sssb00",
+    "end": "2023-09-27",
+    "start": "2023-09-27"
+  },
+  {
+    "chair": "S001181",
+    "code": "sssb00",
+    "end": "2023-12-31",
+    "start": "2023-09-28"
+  },
+  {
+    "chair": null,
+    "code": "sssb00",
+    "end": "2025-01-02",
+    "start": "2025-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssva00",
+    "end": "2017-01-05",
+    "start": "2017-01-03"
+  },
+  {
+    "chair": null,
+    "code": "ssva00",
+    "end": "2019-01-02",
+    "start": "2019-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssva00",
+    "end": "2019-01-16",
+    "start": "2019-01-03"
+  },
+  {
+    "chair": null,
+    "code": "ssva00",
+    "end": "2020-01-07",
+    "start": "2019-12-31"
+  },
+  {
+    "chair": null,
+    "code": "ssva00",
+    "end": "2021-01-02",
+    "start": "2021-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssva00",
+    "end": "2021-02-03",
+    "start": "2021-01-03"
+  },
+  {
+    "chair": null,
+    "code": "ssva00",
+    "end": "2023-01-02",
+    "start": "2023-01-01"
+  },
+  {
+    "chair": null,
+    "code": "ssva00",
+    "end": "2023-02-02",
+    "start": "2023-01-03"
+  },
+  {
+    "chair": null,
+    "code": "ssva00",
+    "end": "2025-01-02",
+    "start": "2025-01-01"
+  }
+]

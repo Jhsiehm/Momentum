@@ -1,0 +1,649 @@
+{
+  "archive": {
+    "BILLSTATUS-114-hr.zip": {
+      "bill_panel_days": 6983,
+      "by_chamber": {
+        "consideration/h": 1275,
+        "hearing/h": 280,
+        "hearing/s": 40,
+        "markup/h": 1276,
+        "markup/s": 83,
+        "order/h": 824,
+        "order/s": 83,
+        "referral/h": 5302
+      },
+      "by_kind": {
+        "consideration": 1275,
+        "hearing": 320,
+        "markup": 1359,
+        "order": 907,
+        "referral": 5302
+      },
+      "by_source": {
+        "consideration/action": 1275,
+        "hearing/action": 3,
+        "hearing/both": 317,
+        "markup/action": 300,
+        "markup/activity": 84,
+        "markup/both": 975,
+        "order/action": 905,
+        "order/same_day_order": 2,
+        "referral/activity": 6,
+        "referral/both": 5296
+      },
+      "diagnostics": {
+        "before_intro_hearing": 80,
+        "inferred_order": 2,
+        "raw_action_consideration": 1283,
+        "raw_action_hearing": 371,
+        "raw_action_markup": 1283,
+        "raw_action_order": 907,
+        "raw_action_referral": 5600,
+        "raw_activity_hearing": 348,
+        "raw_activity_markup": 1070,
+        "raw_activity_referral": 5611
+      },
+      "events": 9163,
+      "unique_bills": 4701,
+      "unknown": 0,
+      "xml": 6526
+    },
+    "BILLSTATUS-114-s.zip": {
+      "bill_panel_days": 975,
+      "by_chamber": {
+        "consideration/h": 27,
+        "hearing/h": 2,
+        "hearing/s": 458,
+        "markup/h": 27,
+        "markup/s": 412,
+        "order/h": 25,
+        "order/s": 413,
+        "referral/h": 72
+      },
+      "by_kind": {
+        "consideration": 27,
+        "hearing": 460,
+        "markup": 439,
+        "order": 438,
+        "referral": 72
+      },
+      "by_source": {
+        "consideration/action": 27,
+        "hearing/action": 5,
+        "hearing/activity": 1,
+        "hearing/both": 454,
+        "markup/action": 4,
+        "markup/activity": 412,
+        "markup/both": 23,
+        "order/action": 438,
+        "referral/both": 72
+      },
+      "diagnostics": {
+        "before_intro_hearing": 100,
+        "eastern_date_shift_markup": 2,
+        "raw_action_consideration": 27,
+        "raw_action_hearing": 539,
+        "raw_action_markup": 27,
+        "raw_action_order": 438,
+        "raw_action_referral": 75,
+        "raw_activity_hearing": 476,
+        "raw_activity_markup": 436,
+        "raw_activity_referral": 75
+      },
+      "events": 1436,
+      "unique_bills": 765,
+      "unknown": 0,
+      "xml": 3548
+    },
+    "BILLSTATUS-115-hr.zip": {
+      "bill_panel_days": 6724,
+      "by_chamber": {
+        "consideration/h": 1318,
+        "hearing/h": 266,
+        "hearing/s": 61,
+        "markup/h": 1318,
+        "markup/s": 143,
+        "order/h": 1101,
+        "order/s": 143,
+        "referral/h": 4949
+      },
+      "by_kind": {
+        "consideration": 1318,
+        "hearing": 327,
+        "markup": 1461,
+        "order": 1244,
+        "referral": 4949
+      },
+      "by_source": {
+        "consideration/action": 1318,
+        "hearing/both": 327,
+        "markup/action": 30,
+        "markup/activity": 143,
+        "markup/both": 1288,
+        "order/action": 1244,
+        "referral/action": 11,
+        "referral/both": 4938
+      },
+      "diagnostics": {
+        "before_intro_hearing": 134,
+        "raw_action_consideration": 1327,
+        "raw_action_hearing": 396,
+        "raw_action_markup": 1327,
+        "raw_action_order": 1244,
+        "raw_action_referral": 5306,
+        "raw_activity_hearing": 396,
+        "raw_activity_markup": 1440,
+        "raw_activity_referral": 5295
+      },
+      "events": 9299,
+      "unique_bills": 4688,
+      "unknown": 0,
+      "xml": 7394
+    },
+    "BILLSTATUS-115-s.zip": {
+      "bill_panel_days": 907,
+      "by_chamber": {
+        "consideration/h": 20,
+        "hearing/h": 4,
+        "hearing/s": 355,
+        "markup/h": 20,
+        "markup/s": 431,
+        "order/h": 17,
+        "order/s": 440,
+        "referral/h": 88
+      },
+      "by_kind": {
+        "consideration": 20,
+        "hearing": 359,
+        "markup": 451,
+        "order": 457,
+        "referral": 88
+      },
+      "by_source": {
+        "consideration/action": 20,
+        "hearing/action": 3,
+        "hearing/both": 356,
+        "markup/activity": 431,
+        "markup/both": 20,
+        "order/action": 457,
+        "referral/both": 88
+      },
+      "diagnostics": {
+        "before_intro_hearing": 116,
+        "eastern_date_shift_markup": 2,
+        "raw_action_consideration": 20,
+        "raw_action_hearing": 417,
+        "raw_action_markup": 20,
+        "raw_action_order": 457,
+        "raw_action_referral": 94,
+        "raw_activity_hearing": 414,
+        "raw_activity_markup": 451,
+        "raw_activity_referral": 94
+      },
+      "events": 1375,
+      "unique_bills": 689,
+      "unknown": 0,
+      "xml": 3805
+    },
+    "BILLSTATUS-116-hr.zip": {
+      "bill_panel_days": 6430,
+      "by_chamber": {
+        "consideration/h": 1057,
+        "consideration/s": 1,
+        "hearing/h": 422,
+        "hearing/s": 9,
+        "markup/h": 1057,
+        "markup/s": 64,
+        "order/h": 812,
+        "order/s": 64,
+        "referral/h": 4884
+      },
+      "by_kind": {
+        "consideration": 1058,
+        "hearing": 431,
+        "markup": 1121,
+        "order": 876,
+        "referral": 4884
+      },
+      "by_source": {
+        "consideration/action": 1058,
+        "hearing/action": 21,
+        "hearing/both": 410,
+        "markup/action": 66,
+        "markup/activity": 64,
+        "markup/both": 991,
+        "order/action": 875,
+        "order/same_day_order": 1,
+        "referral/action": 4,
+        "referral/both": 4880
+      },
+      "diagnostics": {
+        "before_intro_hearing": 32,
+        "eastern_date_shift_referral": 5,
+        "inferred_order": 1,
+        "raw_action_consideration": 1068,
+        "raw_action_hearing": 448,
+        "raw_action_markup": 1067,
+        "raw_action_order": 876,
+        "raw_action_referral": 5177,
+        "raw_activity_hearing": 425,
+        "raw_activity_markup": 1065,
+        "raw_activity_referral": 5181
+      },
+      "events": 8370,
+      "unique_bills": 4512,
+      "unknown": 0,
+      "xml": 9062
+    },
+    "BILLSTATUS-116-s.zip": {
+      "bill_panel_days": 738,
+      "by_chamber": {
+        "consideration/h": 11,
+        "consideration/s": 4,
+        "hearing/h": 2,
+        "hearing/s": 243,
+        "markup/h": 11,
+        "markup/s": 429,
+        "order/h": 9,
+        "order/s": 427,
+        "referral/h": 53
+      },
+      "by_kind": {
+        "consideration": 15,
+        "hearing": 245,
+        "markup": 440,
+        "order": 436,
+        "referral": 53
+      },
+      "by_source": {
+        "consideration/action": 15,
+        "hearing/action": 3,
+        "hearing/both": 242,
+        "markup/activity": 427,
+        "markup/both": 13,
+        "order/action": 436,
+        "referral/both": 53
+      },
+      "diagnostics": {
+        "before_intro_hearing": 50,
+        "eastern_date_shift_markup": 4,
+        "raw_action_consideration": 15,
+        "raw_action_hearing": 271,
+        "raw_action_markup": 13,
+        "raw_action_order": 436,
+        "raw_action_referral": 57,
+        "raw_activity_hearing": 266,
+        "raw_activity_markup": 440,
+        "raw_activity_referral": 57
+      },
+      "events": 1189,
+      "unique_bills": 584,
+      "unknown": 0,
+      "xml": 5086
+    },
+    "BILLSTATUS-117-hr.zip": {
+      "bill_panel_days": 7811,
+      "by_chamber": {
+        "consideration/h": 1053,
+        "hearing/h": 319,
+        "hearing/s": 22,
+        "markup/h": 1053,
+        "markup/s": 77,
+        "order/h": 894,
+        "order/s": 77,
+        "referral/h": 6344
+      },
+      "by_kind": {
+        "consideration": 1053,
+        "hearing": 341,
+        "markup": 1130,
+        "order": 971,
+        "referral": 6344
+      },
+      "by_source": {
+        "consideration/action": 1053,
+        "hearing/both": 341,
+        "markup/activity": 77,
+        "markup/both": 1053,
+        "order/action": 969,
+        "order/same_day_order": 2,
+        "referral/action": 2,
+        "referral/both": 6342
+      },
+      "diagnostics": {
+        "after_cutoff_referral": 2,
+        "before_intro_hearing": 4,
+        "eastern_date_shift_hearing": 1,
+        "eastern_date_shift_markup": 40,
+        "eastern_date_shift_referral": 111,
+        "inferred_order": 2,
+        "raw_action_consideration": 1063,
+        "raw_action_hearing": 343,
+        "raw_action_markup": 1063,
+        "raw_action_order": 971,
+        "raw_action_referral": 6819,
+        "raw_activity_hearing": 343,
+        "raw_activity_markup": 1140,
+        "raw_activity_referral": 6817
+      },
+      "events": 9839,
+      "unique_bills": 5693,
+      "unknown": 0,
+      "xml": 9709
+    },
+    "BILLSTATUS-117-s.zip": {
+      "bill_panel_days": 946,
+      "by_chamber": {
+        "consideration/h": 4,
+        "consideration/s": 8,
+        "hearing/h": 3,
+        "hearing/s": 487,
+        "markup/h": 4,
+        "markup/s": 445,
+        "order/h": 4,
+        "order/s": 446,
+        "referral/h": 5
+      },
+      "by_kind": {
+        "consideration": 12,
+        "hearing": 490,
+        "markup": 449,
+        "order": 450,
+        "referral": 5
+      },
+      "by_source": {
+        "consideration/action": 12,
+        "hearing/both": 490,
+        "markup/activity": 442,
+        "markup/both": 7,
+        "order/action": 450,
+        "referral/both": 5
+      },
+      "diagnostics": {
+        "before_intro_consideration": 1,
+        "before_intro_hearing": 8,
+        "before_intro_markup": 2,
+        "raw_action_consideration": 13,
+        "raw_action_hearing": 495,
+        "raw_action_markup": 8,
+        "raw_action_order": 450,
+        "raw_action_referral": 5,
+        "raw_activity_hearing": 495,
+        "raw_activity_markup": 450,
+        "raw_activity_referral": 5
+      },
+      "events": 1406,
+      "unique_bills": 786,
+      "unknown": 0,
+      "xml": 5357
+    },
+    "BILLSTATUS-118-hr.zip": {
+      "bill_panel_days": 6937,
+      "by_chamber": {
+        "consideration/h": 1571,
+        "consideration/s": 1,
+        "hearing/h": 369,
+        "hearing/s": 9,
+        "markup/h": 1573,
+        "markup/s": 68,
+        "order/h": 1175,
+        "order/s": 68,
+        "referral/h": 4935
+      },
+      "by_kind": {
+        "consideration": 1572,
+        "hearing": 378,
+        "markup": 1641,
+        "order": 1243,
+        "referral": 4935
+      },
+      "by_source": {
+        "consideration/action": 1572,
+        "hearing/activity": 6,
+        "hearing/both": 372,
+        "markup/activity": 70,
+        "markup/both": 1571,
+        "order/action": 1243,
+        "referral/activity": 5,
+        "referral/both": 4930
+      },
+      "diagnostics": {
+        "before_intro_consideration": 3,
+        "before_intro_hearing": 46,
+        "before_intro_markup": 6,
+        "eastern_date_shift_hearing": 1,
+        "eastern_date_shift_markup": 20,
+        "eastern_date_shift_referral": 12,
+        "raw_action_consideration": 1585,
+        "raw_action_hearing": 395,
+        "raw_action_markup": 1584,
+        "raw_action_order": 1243,
+        "raw_action_referral": 5172,
+        "raw_activity_hearing": 413,
+        "raw_activity_markup": 1664,
+        "raw_activity_referral": 5184
+      },
+      "events": 9769,
+      "unique_bills": 4867,
+      "unknown": 0,
+      "xml": 10564
+    },
+    "BILLSTATUS-118-s.zip": {
+      "bill_panel_days": 834,
+      "by_chamber": {
+        "consideration/h": 1,
+        "consideration/s": 14,
+        "hearing/h": 2,
+        "hearing/s": 301,
+        "markup/h": 1,
+        "markup/s": 527,
+        "order/h": 1,
+        "order/s": 517,
+        "referral/h": 3
+      },
+      "by_kind": {
+        "consideration": 15,
+        "hearing": 303,
+        "markup": 528,
+        "order": 518,
+        "referral": 3
+      },
+      "by_source": {
+        "consideration/action": 15,
+        "hearing/activity": 2,
+        "hearing/both": 301,
+        "markup/activity": 527,
+        "markup/both": 1,
+        "order/action": 518,
+        "referral/both": 3
+      },
+      "diagnostics": {
+        "before_intro_hearing": 116,
+        "eastern_date_shift_markup": 3,
+        "raw_action_consideration": 15,
+        "raw_action_hearing": 359,
+        "raw_action_markup": 1,
+        "raw_action_order": 518,
+        "raw_action_referral": 3,
+        "raw_activity_hearing": 364,
+        "raw_activity_markup": 538,
+        "raw_activity_referral": 3
+      },
+      "events": 1367,
+      "unique_bills": 669,
+      "unknown": 0,
+      "xml": 5649
+    },
+    "BILLSTATUS-119-hr.zip": {
+      "bill_panel_days": 3984,
+      "by_chamber": {
+        "consideration/h": 1486,
+        "hearing/h": 379,
+        "hearing/s": 34,
+        "markup/h": 1487,
+        "markup/s": 73,
+        "order/h": 1185,
+        "order/s": 72,
+        "referral/h": 2030
+      },
+      "by_kind": {
+        "consideration": 1486,
+        "hearing": 413,
+        "markup": 1560,
+        "order": 1257,
+        "referral": 2030
+      },
+      "by_source": {
+        "consideration/action": 1486,
+        "hearing/both": 413,
+        "markup/activity": 74,
+        "markup/both": 1486,
+        "order/action": 1257,
+        "referral/both": 2030
+      },
+      "diagnostics": {
+        "eastern_date_shift_hearing": 7,
+        "eastern_date_shift_referral": 8,
+        "raw_action_consideration": 1487,
+        "raw_action_hearing": 413,
+        "raw_action_markup": 1487,
+        "raw_action_order": 1259,
+        "raw_action_referral": 2131,
+        "raw_activity_hearing": 415,
+        "raw_activity_markup": 1566,
+        "raw_activity_referral": 2132
+      },
+      "events": 6746,
+      "unique_bills": 2785,
+      "unknown": 0,
+      "xml": 11572
+    },
+    "BILLSTATUS-119-s.zip": {
+      "bill_panel_days": 923,
+      "by_chamber": {
+        "consideration/h": 4,
+        "consideration/s": 4,
+        "hearing/h": 4,
+        "hearing/s": 366,
+        "markup/h": 4,
+        "markup/s": 545,
+        "order/h": 4,
+        "order/s": 543,
+        "referral/h": 4
+      },
+      "by_kind": {
+        "consideration": 8,
+        "hearing": 370,
+        "markup": 549,
+        "order": 547,
+        "referral": 4
+      },
+      "by_source": {
+        "consideration/action": 8,
+        "hearing/both": 370,
+        "markup/activity": 543,
+        "markup/both": 6,
+        "order/action": 547,
+        "referral/both": 4
+      },
+      "diagnostics": {
+        "before_intro_hearing": 38,
+        "eastern_date_shift_markup": 2,
+        "raw_action_consideration": 8,
+        "raw_action_hearing": 389,
+        "raw_action_markup": 6,
+        "raw_action_order": 548,
+        "raw_action_referral": 4,
+        "raw_activity_hearing": 503,
+        "raw_activity_markup": 562,
+        "raw_activity_referral": 4
+      },
+      "events": 1478,
+      "unique_bills": 757,
+      "unknown": 0,
+      "xml": 6056
+    }
+  },
+  "bill_panel_days": 44192,
+  "by_chamber": {
+    "consideration/h": 7827,
+    "consideration/s": 32,
+    "hearing/h": 2052,
+    "hearing/s": 2385,
+    "markup/h": 7831,
+    "markup/s": 3297,
+    "order/h": 6051,
+    "order/s": 3293,
+    "referral/h": 28669
+  },
+  "by_kind": {
+    "consideration": 7859,
+    "hearing": 4437,
+    "markup": 11128,
+    "order": 9344,
+    "referral": 28669
+  },
+  "by_source": {
+    "consideration/action": 7859,
+    "hearing/action": 35,
+    "hearing/activity": 9,
+    "hearing/both": 4393,
+    "markup/action": 400,
+    "markup/activity": 3294,
+    "markup/both": 7434,
+    "order/action": 9339,
+    "order/same_day_order": 5,
+    "referral/action": 17,
+    "referral/activity": 11,
+    "referral/both": 28641
+  },
+  "cutoff": "2026-12-18",
+  "diagnostics": {
+    "after_cutoff_referral": 2,
+    "before_intro_consideration": 4,
+    "before_intro_hearing": 724,
+    "before_intro_markup": 8,
+    "eastern_date_shift_hearing": 9,
+    "eastern_date_shift_markup": 73,
+    "eastern_date_shift_referral": 136,
+    "inferred_order": 5,
+    "raw_action_consideration": 7911,
+    "raw_action_hearing": 4836,
+    "raw_action_markup": 7886,
+    "raw_action_order": 9347,
+    "raw_action_referral": 30443,
+    "raw_activity_hearing": 4858,
+    "raw_activity_markup": 10822,
+    "raw_activity_referral": 30458
+  },
+  "events": 61437,
+  "hashes": {
+    "events.tsv": "3f2561cbddb46ae05cefc01700648e568ecee9aef9a273c18530533cf872b800",
+    "evidence.tsv": "44c0d60f69cce0ecd404b86ca429f68d5413158060e6795974fdd9be5f208769",
+    "inventory.tsv": "b1d75adde42e339cf85fc633c41ceb21455034a068817bc7d46a956984325d6d"
+  },
+  "image": "sha256:aa4a57ef3b8da39798138f4140e95cd2058cb1e0b02f0f6482c17b1a33dbd515",
+  "initial_unknown": 1066,
+  "inputs": {
+    "data/stage-bulk/BILLSTATUS-114-hr.zip": "a0e6f66a4b1f13ff4df026fd9c95692caa173b2f1c4510b9d7e0d6db5b784950",
+    "data/stage-bulk/BILLSTATUS-114-s.zip": "0ab8114fa49d48d056db920f6841b3d5b8c6a223ee432c7b42b869c078c40331",
+    "data/stage-bulk/BILLSTATUS-115-hr.zip": "493b4a6974af962abde28ce49ce0a2f084e4cce8d63fac7acb241fe91c6a45f3",
+    "data/stage-bulk/BILLSTATUS-115-s.zip": "e7fc54a07ddf6d796ffba8f83a98e6c33fa0dfeea3c521c6721d5ed98dd27e9a",
+    "data/stage-bulk/BILLSTATUS-116-hr.zip": "b3775e79914a9db29b3a8d55ae13638020c44822dcecb9e4517371e093d01dde",
+    "data/stage-bulk/BILLSTATUS-116-s.zip": "e876253f4e3c8b58b28278c8e6e3b901eff0c336b74dfc6e90834d9d3af98132",
+    "data/stage-bulk/BILLSTATUS-117-hr.zip": "658b2d280e4e7972c86bfd810ebff0c9bb61c115b242de8c8774034dea08de03",
+    "data/stage-bulk/BILLSTATUS-117-s.zip": "69561f19333de31afd2e288700757f3794ecffa35287b9fb86bb2d5d313a1294",
+    "data/stage-bulk/BILLSTATUS-118-hr.zip": "8e7ca7dab50a7b9b977f021ec1b3231f8fedf82c33494553857b892fadfdba98",
+    "data/stage-bulk/BILLSTATUS-118-s.zip": "b883c7e54eb48cebacfb9e847293bd9e3a840e81bbff0575ac178840fd4d95d8",
+    "data/stage-bulk/BILLSTATUS-119-hr.zip": "0a50474bc48847dde98470016542a5e8d609aba7a0da7e310ad28c45872bdd92",
+    "data/stage-bulk/BILLSTATUS-119-s.zip": "85e85e659bc55a8d5ab286400c1056b3bff907727971a340d6c437fadc60c352",
+    "data/stage-bulk/manifest.json": "8fb76412bbbd68f3f10f3d97a92d291a0b239ec98f3b4d86b5fa1f00895e00ce",
+    "scripts/agenda_actions.py": "5beb0b4b05d7a225205c2409d62efc7f1a8aeaf61e652810b17445bcd010b5ba"
+  },
+  "lock": "97c9914478e918bf4ad259101603d458af0e2034cf144acb1df87f09b3ec3823",
+  "unique_bills": 31496,
+  "unknown": 0,
+  "version": "agenda-actions-v1",
+  "xml": 84328,
+  "zone": "America/New_York"
+}

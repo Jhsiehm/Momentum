@@ -1,0 +1,400 @@
+{
+  "bootstrap_draws": 660000,
+  "cohorts": {
+    "117": {
+      "bills": 11114,
+      "max_interval_error": 4.718447854656915e-16,
+      "n": 36612,
+      "nonempty": 9,
+      "targets": 9
+    },
+    "117-short": {
+      "bills": 1245,
+      "max_interval_error": 1.3877787807814457e-16,
+      "n": 1296,
+      "nonempty": 2,
+      "targets": 2
+    },
+    "118": {
+      "bills": 12190,
+      "max_interval_error": 1.3877787807814457e-16,
+      "n": 39743,
+      "nonempty": 9,
+      "targets": 9
+    },
+    "118-short": {
+      "bills": 1758,
+      "max_interval_error": 8.586881206085195e-17,
+      "n": 1860,
+      "nonempty": 2,
+      "targets": 2
+    },
+    "119": {
+      "bills": 7254,
+      "max_interval_error": 1.6393136847980827e-16,
+      "n": 23818,
+      "nonempty": 9,
+      "targets": 9
+    },
+    "119-short": {
+      "bills": 766,
+      "max_interval_error": 4.0332320816460765e-17,
+      "n": 776,
+      "nonempty": 2,
+      "targets": 2
+    }
+  },
+  "fits_checked": 77,
+  "hashes": {
+    "fit": "e51d7bff3b7f388e628674936db9f1ec1d0be99e85c4208616a184835f8bdfa0",
+    "forecast_lock": "b9f63e135cbb014e8d05e0b657293acee3155ff20486ba2131f52b1a6212c448",
+    "partition": "a5c14e5c58f8750d4e86bfc7802ce0246cc96846a9668c4c1e237c0158445bc0",
+    "results": "9aef9c36233d5469253328c8b0f7bc786841b308e9ee19149d9015a9000d7a2e"
+  },
+  "interval_endpoints": 1584,
+  "limits": "Checks supplied activity and notice tables, not original text extraction, historical source availability, or prospective accuracy.",
+  "mode": "retrospective",
+  "nonempty": 33,
+  "probabilities": 1041050,
+  "release_eligible": false,
+  "reviewer_fits": 0,
+  "source": {
+    "date_keys": 2838,
+    "exclusions": 24,
+    "input_queries": 151673,
+    "train_families": 10444,
+    "unmatched_named_notices": 0
+  },
+  "stages": {
+    "committee": {
+      "gradients": {
+        "agenda": 7.480240571243078e-10,
+        "combined": 7.341401357679632e-10,
+        "elections": 7.640335031718027e-10,
+        "margins": 7.804476382443728e-10,
+        "no_advance": 6.875259954451998e-10,
+        "no_batches": 5.949173533361177e-10,
+        "no_meetings": 7.61184314784411e-10
+      },
+      "maximum_prediction_error": 1.1102230246251565e-16,
+      "maximum_prior_error": 0.0,
+      "n": 4095,
+      "omitted_constants": [
+        "advance:named_hearing",
+        "advance:named_markup",
+        "election:post_midterm",
+        "margin:senate_tie",
+        "margin:sponsor_unattached",
+        "meetings:hearing_then_markup",
+        "meetings:repeated"
+      ],
+      "omitted_prior_cases": 0,
+      "probabilities": 40950,
+      "train_n": 1975
+    },
+    "committee_next": {
+      "gradients": {
+        "agenda": 7.546079237684541e-10,
+        "combined": 7.611083582229495e-10,
+        "elections": 7.742153885765928e-10,
+        "margins": 8.017626289375207e-10,
+        "no_advance": 6.916973084797676e-10,
+        "no_batches": 6.101395261693277e-10,
+        "no_meetings": 7.589354876358779e-10
+      },
+      "maximum_prediction_error": 1.1102230246251565e-16,
+      "maximum_prior_error": 0.0,
+      "n": 4095,
+      "omitted_constants": [
+        "advance:named_hearing",
+        "advance:named_markup",
+        "election:post_midterm",
+        "margin:senate_tie",
+        "margin:sponsor_unattached",
+        "meetings:hearing_then_markup",
+        "meetings:repeated"
+      ],
+      "omitted_prior_cases": 0,
+      "probabilities": 40950,
+      "train_n": 1975
+    },
+    "day30": {
+      "gradients": {
+        "agenda": 1.575765454166385e-08,
+        "combined": 2.6204975154849446e-08,
+        "elections": 1.9167089274286015e-08,
+        "margins": 2.299290118900921e-08,
+        "no_advance": 1.5439813046505574e-08,
+        "no_batches": 1.4003853993083126e-08,
+        "no_meetings": 1.9650134517321723e-08
+      },
+      "maximum_prediction_error": 1.1102230246251565e-16,
+      "maximum_prior_error": 0.0,
+      "n": 28773,
+      "omitted_constants": [
+        "advance:named_markup",
+        "election:post_midterm",
+        "margin:senate_tie",
+        "margin:sponsor_unattached"
+      ],
+      "omitted_prior_cases": 8,
+      "probabilities": 287730,
+      "train_n": 9576
+    },
+    "first": {
+      "gradients": {
+        "agenda": 2.3049524528612197e-12,
+        "combined": 5.234950927607285e-12,
+        "elections": 4.175482442442258e-12,
+        "margins": 2.7213049522134547e-12,
+        "no_advance": 6.355899769168449e-11,
+        "no_batches": 2.415927050428146e-12,
+        "no_meetings": 9.880031342775035e-08
+      },
+      "maximum_prediction_error": 1.1102230246251565e-16,
+      "maximum_prior_error": 0.0,
+      "n": 1574,
+      "omitted_constants": [
+        "advance:named",
+        "advance:named_7",
+        "advance:named_hearing",
+        "advance:named_markup",
+        "advance:named_other",
+        "batches:shared_meeting",
+        "election:post_midterm",
+        "margin:senate_tie",
+        "margin:sponsor_unattached",
+        "meetings:ordered_today"
+      ],
+      "omitted_prior_cases": 0,
+      "probabilities": 15740,
+      "train_n": 1221
+    },
+    "floor": {
+      "gradients": {
+        "agenda": 8.031074890535532e-08,
+        "combined": 2.3803869983985737e-11,
+        "elections": 9.609821039278752e-08,
+        "margins": 1.5970258169658163e-11,
+        "no_advance": 4.362323534841593e-08,
+        "no_batches": 8.226084401211375e-08,
+        "no_meetings": 4.708488855396507e-08
+      },
+      "maximum_prediction_error": 1.1102230246251565e-16,
+      "maximum_prior_error": 0.0,
+      "n": 390,
+      "omitted_constants": [
+        "advance:named",
+        "advance:named_7",
+        "advance:named_hearing",
+        "advance:named_markup",
+        "advance:named_other",
+        "advance:panel_markup",
+        "advance:panel_other",
+        "batches:shared_meeting",
+        "batches:subreferral_cluster",
+        "batches:subreferral_today",
+        "election:post_midterm",
+        "election:primary_covered",
+        "margin:senate_tie",
+        "margin:sponsor_unattached",
+        "meetings:ordered_today"
+      ],
+      "omitted_prior_cases": 0,
+      "probabilities": 3900,
+      "train_n": 77
+    },
+    "intro": {
+      "gradients": {
+        "agenda": 2.32540040530165e-09,
+        "combined": 3.085430132416557e-09,
+        "elections": 2.889838096888065e-09,
+        "margins": 2.6417044864817957e-09,
+        "no_advance": 2.382099681638478e-09,
+        "no_batches": 2.3343270665374767e-09,
+        "no_meetings": 2.1026164951395802e-09
+      },
+      "maximum_prediction_error": 1.1102230246251565e-16,
+      "maximum_prior_error": 0.0,
+      "n": 30510,
+      "omitted_constants": [
+        "advance:named",
+        "advance:named_7",
+        "advance:named_hearing",
+        "advance:named_markup",
+        "advance:named_other",
+        "election:post_midterm",
+        "margin:senate_tie",
+        "margin:sponsor_unattached",
+        "meetings:hearing_then_markup",
+        "meetings:markup_age",
+        "meetings:repeated"
+      ],
+      "omitted_prior_cases": 8,
+      "probabilities": 305100,
+      "train_n": 10032
+    },
+    "intro_next": {
+      "gradients": {
+        "agenda": 1.1316237483096486e-08,
+        "combined": 1.2179937069990363e-08,
+        "elections": 1.179514168324694e-08,
+        "margins": 1.180094453645357e-08,
+        "no_advance": 1.1041775083674155e-08,
+        "no_batches": 1.1229207351514184e-08,
+        "no_meetings": 1.1245676307704289e-08
+      },
+      "maximum_prediction_error": 1.1102230246251565e-16,
+      "maximum_prior_error": 0.0,
+      "n": 30418,
+      "omitted_constants": [
+        "advance:named",
+        "advance:named_7",
+        "advance:named_hearing",
+        "advance:named_markup",
+        "advance:named_other",
+        "batches:shared_meeting",
+        "election:post_midterm",
+        "margin:senate_tie",
+        "margin:sponsor_unattached",
+        "meetings:hearing_then_markup",
+        "meetings:hearings",
+        "meetings:markup_14",
+        "meetings:markup_age",
+        "meetings:markups",
+        "meetings:ordered_today",
+        "meetings:repeated",
+        "meetings:work_days"
+      ],
+      "omitted_prior_cases": 8,
+      "probabilities": 304180,
+      "train_n": 10013
+    },
+    "resolve": {
+      "gradients": {
+        "agenda": 1.4674490621302906e-11,
+        "combined": 1.2705668075671798e-10,
+        "elections": 1.824783777263254e-11,
+        "margins": 1.0135283444725402e-10,
+        "no_advance": 1.4408909325548356e-11,
+        "no_batches": 1.381299857201017e-11,
+        "no_meetings": 1.1401016436149526e-08
+      },
+      "maximum_prediction_error": 1.1102230246251565e-16,
+      "maximum_prior_error": 0.0,
+      "n": 40,
+      "omitted_constants": [
+        "advance:named",
+        "advance:named_7",
+        "advance:named_hearing",
+        "advance:named_markup",
+        "advance:named_other",
+        "advance:panel_markup",
+        "advance:panel_other",
+        "batches:shared_meeting",
+        "batches:subreferral_cluster",
+        "batches:subreferral_today",
+        "election:post_midterm",
+        "margin:senate_tie",
+        "margin:sponsor_unattached",
+        "meetings:ordered_today"
+      ],
+      "omitted_prior_cases": 0,
+      "probabilities": 400,
+      "train_n": 62
+    },
+    "second": {
+      "gradients": {
+        "agenda": 5.7267458278346646e-08,
+        "combined": 1.0288479215716378e-11,
+        "elections": 8.760771653257633e-08,
+        "margins": 9.384386759960514e-08,
+        "no_advance": 4.5010246609500024e-08,
+        "no_batches": 5.340774355725537e-08,
+        "no_meetings": 3.449914155165181e-08
+      },
+      "maximum_prediction_error": 1.1102230246251565e-16,
+      "maximum_prior_error": 0.0,
+      "n": 278,
+      "omitted_constants": [
+        "advance:named",
+        "advance:named_7",
+        "advance:named_hearing",
+        "advance:named_markup",
+        "advance:named_other",
+        "batches:shared_meeting",
+        "election:post_midterm",
+        "margin:senate_tie",
+        "margin:sponsor_unattached",
+        "meetings:ordered_today"
+      ],
+      "omitted_prior_cases": 0,
+      "probabilities": 2780,
+      "train_n": 348
+    },
+    "short_committee": {
+      "gradients": {
+        "agenda": 4.455341943002905e-12,
+        "combined": 5.47335894163804e-12,
+        "elections": 4.754588500296734e-12,
+        "margins": 5.375358920306087e-12,
+        "no_advance": 2.5772582852578996e-12,
+        "no_batches": 4.420045590714328e-12,
+        "no_meetings": 2.880600705884584e-12
+      },
+      "maximum_prediction_error": 1.1102230246251565e-16,
+      "maximum_prior_error": 0.0,
+      "n": 360,
+      "omitted_constants": [
+        "advance:named_hearing",
+        "advance:named_markup",
+        "election:general_in_window",
+        "election:midterm_in_window",
+        "margin:senate_tie",
+        "margin:sponsor_unattached",
+        "meetings:hearing_then_markup",
+        "meetings:repeated"
+      ],
+      "omitted_prior_cases": 0,
+      "probabilities": 3600,
+      "train_n": 1982
+    },
+    "short_intro": {
+      "gradients": {
+        "agenda": 8.031208002779421e-10,
+        "combined": 1.1227890010692253e-09,
+        "elections": 1.0570118544545384e-09,
+        "margins": 8.912090918760177e-10,
+        "no_advance": 8.851853055614253e-10,
+        "no_batches": 8.045863716759066e-10,
+        "no_meetings": 7.816865603155893e-10
+      },
+      "maximum_prediction_error": 1.1102230246251565e-16,
+      "maximum_prior_error": 0.0,
+      "n": 3572,
+      "omitted_constants": [
+        "advance:named",
+        "advance:named_7",
+        "advance:named_hearing",
+        "advance:named_markup",
+        "advance:named_other",
+        "batches:shared_meeting",
+        "margin:senate_tie",
+        "meetings:hearing_then_markup",
+        "meetings:hearings",
+        "meetings:markup_14",
+        "meetings:markup_age",
+        "meetings:markups",
+        "meetings:ordered_today",
+        "meetings:repeated",
+        "meetings:work_days"
+      ],
+      "omitted_prior_cases": 0,
+      "probabilities": 35720,
+      "train_n": 10283
+    }
+  },
+  "status": "replayed",
+  "support_flags": 396,
+  "version": "stage-agenda-v1"
+}

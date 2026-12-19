@@ -1,0 +1,133 @@
+cohort	stage	error	model	pool	id	checkpoint	horizon	observed	baseline	probability	event	date	replay_checkpoint	replay_horizon	replay_y	review	sponsor	source
+119_unscored	intro_next	miss	candidate	157	hr5204-119	2025-09-08	2025-12-07	1	0.010660165760757696	0.009102791741630418	committee	2025-09-10	2025-09-08	2025-12-07	1	inside horizon	M001217	https://www.congress.gov/bill/119th-congress/house-bill/5204/all-actions
+119_unscored	intro_next	false alarm	candidate	28	s4827-119	2026-06-18	2026-09-16	0	0.769581770611629	0.8016331553233215	NA	NA	2026-06-18	2026-09-16	0	absent in snapshot	C001056	https://www.congress.gov/bill/119th-congress/senate-bill/4827/all-actions
+119_repeat	intro_next	miss	candidate	660	hr9772-119	2026-07-18	2026-10-16	1	0.013446100845942515	0.009084155421541958	committee	2026-07-22	2026-07-18	2026-10-16	1	inside horizon	S001183	https://www.congress.gov/bill/119th-congress/house-bill/9772/all-actions
+119_repeat	intro_next	false alarm	candidate	49	s1139-119	2025-03-26	2025-06-24	0	0.5850435701788597	0.7871355749249053	committee	2025-07-30	2025-03-26	2025-06-24	0	outside horizon	M000934	https://www.congress.gov/bill/119th-congress/senate-bill/1139/all-actions
+118	intro_next	miss	broad_control	1049	hr7979-118	2024-04-15	2024-07-14	1	0.022198449141822153	0.003287059486176994	committee	2024-04-17	2024-04-15	2024-07-14	1	inside horizon	M001210	https://www.congress.gov/bill/118th-congress/house-bill/7979/all-actions
+118	intro_next	false alarm	broad_control	135	hr8610-118	2024-06-04	2024-09-02	0	0.8372976938702434	0.9298953395388387	committee	2024-09-18	2024-06-04	2024-09-02	0	outside horizon	G000590	https://www.congress.gov/bill/118th-congress/house-bill/8610/all-actions
+117	intro_next	miss	broad_control	802	s4608-117	2022-07-26	2022-10-24	1	0.0008314918765729147	0.001902885083982577	committee	2022-07-28	2022-07-26	2022-10-24	1	inside horizon	T000461	https://www.congress.gov/bill/117th-congress/senate-bill/4608/all-actions
+117	intro_next	false alarm	broad_control	204	s1258-117	2021-04-20	2021-07-19	0	0.8717379266925809	0.9344051190787886	committee	2021-10-06	2021-04-20	2021-07-19	0	outside horizon	M001183	https://www.congress.gov/bill/117th-congress/senate-bill/1258/all-actions
+114	intro_next	miss	broad_control	993	s2308-114	2015-11-19	2016-02-17	1	0.012991718091423392	0.006511914888939803	floor|first	2015-12-10	2015-11-19	2016-02-17	1	inside horizon	C000141	https://www.congress.gov/bill/114th-congress/senate-bill/2308/all-actions
+114	intro_next	false alarm	broad_control	131	hr322-114	2015-01-13	2015-04-13	0	0.43842552249546474	0.8360688763045289	committee	2015-07-22	2015-01-13	2015-04-13	0	outside horizon	W000812	https://www.congress.gov/bill/114th-congress/house-bill/322/all-actions
+119_strict	intro_next	miss	candidate	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+119_strict	intro_next	false alarm	candidate	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+119_unscored	committee_next	miss	candidate	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+119_unscored	committee_next	false alarm	candidate	35	hr4552-119	2025-07-21	2025-10-19	0	0.7488622079652658	0.8173606887848002	NA	NA	2025-07-21	2025-10-19	0	absent in snapshot	W000809	https://www.congress.gov/bill/119th-congress/house-bill/4552/all-actions
+119_repeat	committee_next	miss	candidate	113	s2498-119	2026-07-21	2026-10-19	1	0.002114856158513313	0.008662783220718128	floor|first	2026-09-30	2026-07-21	2026-10-19	1	inside horizon	T000476	https://www.congress.gov/bill/119th-congress/senate-bill/2498/all-actions
+119_repeat	committee_next	false alarm	candidate	103	hr7764-119	2026-05-14	2026-08-12	0	0.7139299543647099	0.882328997185907	NA	NA	2026-05-14	2026-08-12	0	absent in snapshot	E000300	https://www.congress.gov/bill/119th-congress/house-bill/7764/all-actions
+118	committee_next	miss	broad_control	110	s4698-118	2024-07-31	2024-10-29	1	0.02995091461976073	0.04641697275072249	floor|first	2024-09-19	2024-07-31	2024-10-29	1	inside horizon	P000595	https://www.congress.gov/bill/118th-congress/senate-bill/4698/all-actions
+118	committee_next	false alarm	broad_control	251	hr7192-118	2024-02-06	2024-05-06	0	0.8469058688199357	0.9347728472043645	floor|first	2024-06-03	2024-02-06	2024-05-06	0	outside horizon	C001110	https://www.congress.gov/bill/118th-congress/house-bill/7192/all-actions
+117	committee_next	miss	broad_control	56	s4458-117	2022-07-13	2022-10-11	1	0.009212353973063591	0.04723676180625801	floor|first	2022-08-04	2022-07-13	2022-10-11	1	inside horizon	T000464	https://www.congress.gov/bill/117th-congress/senate-bill/4458/all-actions
+117	committee_next	false alarm	broad_control	408	hr7417-117	2022-05-11	2022-08-09	0	0.7856465839061304	0.9495680518963665	NA	NA	2022-05-11	2022-08-09	0	absent in snapshot	B000740	https://www.congress.gov/bill/117th-congress/house-bill/7417/all-actions
+114	committee_next	miss	broad_control	269	s3183-114	2016-09-13	2016-12-12	1	0.022568651659194104	0.00923058127501032	floor|first	2016-11-30	2016-09-13	2016-12-12	1	inside horizon	M000934	https://www.congress.gov/bill/114th-congress/senate-bill/3183/all-actions
+114	committee_next	false alarm	broad_control	64	hr5942-114	2016-09-08	2016-12-07	0	0.9093471265084511	0.8873161658170058	NA	NA	2016-09-08	2016-12-07	0	absent in snapshot	Y000064	https://www.congress.gov/bill/114th-congress/house-bill/5942/all-actions
+119_strict	committee_next	miss	candidate	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+119_strict	committee_next	false alarm	candidate	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+119_unscored	floor	miss	candidate	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+119_unscored	floor	false alarm	candidate	1	s6-119	2025-01-20	2025-04-20	0	0.9965585954641176	0.5360663099227367	NA	NA	2025-01-20	2025-04-20	0	absent in snapshot	L000575	https://www.congress.gov/bill/119th-congress/senate-bill/6/all-actions
+119_repeat	floor	miss	candidate	1	s4668-119	2026-08-05	2026-11-03	1	0.990895220240419	0.04620862464620687	origin	2026-09-28	2026-08-05	2026-11-03	1	inside horizon	C001098	https://www.congress.gov/bill/119th-congress/senate-bill/4668/all-actions
+119_repeat	floor	false alarm	candidate	2	hr8872-119	2026-06-03	2026-09-01	0	0.998166275754912	0.9957648547918572	NA	NA	2026-06-03	2026-09-01	0	absent in snapshot	C001126	https://www.congress.gov/bill/119th-congress/house-bill/8872/all-actions
+118	floor	miss	broad_control	3	hr21-118	2023-01-26	2023-04-26	1	0.998824441808714	0.345786646810856	origin	2023-01-27	2023-01-26	2023-04-26	1	inside horizon	M001159	https://www.congress.gov/bill/118th-congress/house-bill/21/all-actions
+118	floor	false alarm	broad_control	9	hr8997-118	2024-07-23	2024-10-21	0	0.9867039070332116	0.9932886085509616	NA	NA	2024-07-23	2024-10-21	0	absent in snapshot	F000459	https://www.congress.gov/bill/118th-congress/house-bill/8997/all-actions
+117	floor	miss	broad_control	2	s914-117	2021-04-22	2021-07-21	1	0.999765710717955	0.15907438566211882	origin	2021-04-29	2021-04-22	2021-07-21	1	inside horizon	D000622	https://www.congress.gov/bill/117th-congress/senate-bill/914/all-actions
+117	floor	false alarm	broad_control	1	hr2842-117	2022-02-01	2022-05-02	0	0.9997255381634402	0.9999312171122964	NA	NA	2022-02-01	2022-05-02	0	absent in snapshot	H001068	https://www.congress.gov/bill/117th-congress/house-bill/2842/all-actions
+114	floor	miss	broad_control	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+114	floor	false alarm	broad_control	6	hr4889-114	2016-05-23	2016-08-21	0	0.9997838915093892	0.9994860738682645	NA	NA	2016-05-23	2016-08-21	0	absent in snapshot	Y000063	https://www.congress.gov/bill/114th-congress/house-bill/4889/all-actions
+119_strict	floor	miss	candidate	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+119_strict	floor	false alarm	candidate	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+119_unscored	first	miss	candidate	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+119_unscored	first	false alarm	candidate	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+119_repeat	first	miss	candidate	14	hr4405-119	2025-11-18	2026-02-16	1	0.24156929832542956	0.05585867596917116	second	2025-11-19	2025-11-18	2026-02-16	1	inside horizon	K000389	https://www.congress.gov/bill/119th-congress/house-bill/4405/all-actions
+119_repeat	first	false alarm	candidate	13	s4164-119	2026-03-23	2026-06-21	0	0.6549075316959743	0.7998072826391629	NA	NA	2026-03-23	2026-06-21	0	absent in snapshot	W000437	https://www.congress.gov/bill/119th-congress/senate-bill/4164/all-actions
+118	first	miss	broad_control	45	hr7377-118	2024-07-22	2024-10-20	1	0.008032205209708895	0.021143635529769153	second	2024-09-11	2024-07-22	2024-10-20	1	inside horizon	H001095	https://www.congress.gov/bill/118th-congress/house-bill/7377/all-actions
+118	first	false alarm	broad_control	21	s3553-118	2023-12-14	2024-03-13	0	0.8479033174097969	0.7682337671588794	NA	NA	2023-12-14	2024-03-13	0	absent in snapshot	R000605	https://www.congress.gov/bill/118th-congress/senate-bill/3553/all-actions
+117	first	miss	broad_control	71	hr4521-117	2022-02-04	2022-05-05	1	0.004825606988793334	0.01053316245175456	second	2022-03-28	2022-02-04	2022-05-05	1	inside horizon	J000126	https://www.congress.gov/bill/117th-congress/house-bill/4521/all-actions
+117	first	false alarm	broad_control	26	s4885-117	2022-09-22	2022-12-21	0	0.7755397033174652	0.8604128017028384	NA	NA	2022-09-22	2022-12-21	0	absent in snapshot	G000386	https://www.congress.gov/bill/117th-congress/senate-bill/4885/all-actions
+114	first	miss	broad_control	104	hr3236-114	2015-07-29	2015-10-27	1	0.22770141519622095	0.06379314989288132	second	2015-07-30	2015-07-29	2015-10-27	1	inside horizon	S001154	https://www.congress.gov/bill/114th-congress/house-bill/3236/all-actions
+114	first	false alarm	broad_control	57	hr5607-114	2016-07-11	2016-10-09	0	0.6681271533275954	0.8789706102149673	NA	NA	2016-07-11	2016-10-09	0	absent in snapshot	P000606	https://www.congress.gov/bill/114th-congress/house-bill/5607/all-actions
+119_strict	first	miss	candidate	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+119_strict	first	false alarm	candidate	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+119_unscored	second	miss	candidate	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+119_unscored	second	false alarm	candidate	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+119_repeat	second	miss	candidate	2	hr7147-119	2026-03-27	2026-06-25	1	0.9988930285119902	0.297748278593188	enactment	2026-04-30	2026-03-27	2026-06-25	1	inside horizon	C001053	https://www.congress.gov/bill/119th-congress/house-bill/7147/all-actions
+119_repeat	second	false alarm	candidate	2	hr6644-119	2026-03-12	2026-06-10	0	0.5086087699965102	0.9841325917537299	enactment	2026-07-11	2026-03-12	2026-06-10	0	outside horizon	H001072	https://www.congress.gov/bill/119th-congress/house-bill/6644/all-actions
+118	second	miss	broad_control	1	hr3935-118	2024-05-09	2024-08-07	1	0.9708686264595702	0.29040125358300584	enactment	2024-05-16	2024-05-09	2024-08-07	1	inside horizon	G000546	https://www.congress.gov/bill/118th-congress/house-bill/3935/all-actions
+118	second	false alarm	broad_control	6	s992-118	2023-12-04	2024-03-03	0	0.9999377208400542	0.999827712851723	enactment	2024-03-22	2023-12-04	2024-03-03	0	outside horizon	C001098	https://www.congress.gov/bill/118th-congress/senate-bill/992/all-actions
+117	second	miss	broad_control	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+117	second	false alarm	broad_control	4	hr5746-117	2021-12-14	2022-03-14	0	0.999277154949311	0.9933261984671424	NA	NA	2021-12-14	2022-03-14	0	absent in snapshot	B001292	https://www.congress.gov/bill/117th-congress/house-bill/5746/all-actions
+114	second	miss	broad_control	1	hr636-114	2016-04-19	2016-07-18	1	0.9937597498654467	0.06639647492333646	enactment	2016-07-15	2016-04-19	2016-07-18	1	inside horizon	T000462	https://www.congress.gov/bill/114th-congress/house-bill/636/all-actions
+114	second	false alarm	broad_control	8	hr2576-114	2015-12-17	2016-03-16	0	0.99991454246672	0.9885730942051633	enactment	2016-06-22	2015-12-17	2016-03-16	0	outside horizon	S000364	https://www.congress.gov/bill/114th-congress/house-bill/2576/all-actions
+119_strict	second	miss	candidate	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+119_strict	second	false alarm	candidate	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+119_unscored	resolve	miss	candidate	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+119_unscored	resolve	false alarm	candidate	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+119_repeat	resolve	miss	candidate	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+119_repeat	resolve	false alarm	candidate	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+118	resolve	miss	broad_control	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+118	resolve	false alarm	broad_control	2	s2073-118	2024-07-30	2024-10-28	0	0.9998973705930044	0.9999929935651172	NA	NA	2024-07-30	2024-10-28	0	absent in snapshot	O000174	https://www.congress.gov/bill/118th-congress/senate-bill/2073/all-actions
+117	resolve	miss	broad_control	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+117	resolve	false alarm	broad_control	2	hr5746-117	2022-01-13	2022-04-13	0	0.993073894396675	0.9957814728068454	NA	NA	2022-01-13	2022-04-13	0	absent in snapshot	B001292	https://www.congress.gov/bill/117th-congress/house-bill/5746/all-actions
+114	resolve	miss	broad_control	1	hr1295-114	2015-06-11	2015-09-09	1	0.9991506834733673	0.14462981090535396	enactment	2015-06-29	2015-06-11	2015-09-09	1	inside horizon	H001065	https://www.congress.gov/bill/114th-congress/house-bill/1295/all-actions
+114	resolve	false alarm	broad_control	3	s2012-114	2016-05-25	2016-08-23	0	0.9988919902138178	0.9512914624422165	NA	NA	2016-05-25	2016-08-23	0	absent in snapshot	M001153	https://www.congress.gov/bill/114th-congress/senate-bill/2012/all-actions
+119_strict	resolve	miss	candidate	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+119_strict	resolve	false alarm	candidate	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+119_unscored	intro	miss	candidate	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+119_unscored	intro	false alarm	candidate	6	hr5304-119	2025-09-11	2025-12-10	0	0.1917624161815519	0.569611706213325	NA	NA	2025-09-11	2025-12-10	0	absent in snapshot	A000055	https://www.congress.gov/bill/119th-congress/house-bill/5304/all-actions
+119_repeat	intro	miss	candidate	123	s4974-119	2026-07-14	2026-10-12	1	0.0026837480021060563	0.005132885000023171	origin	2026-09-28	2026-07-14	2026-10-12	1	inside horizon	T000278	https://www.congress.gov/bill/119th-congress/senate-bill/4974/all-actions
+119_repeat	intro	false alarm	candidate	1	hr4669-119	2025-07-23	2025-10-21	0	0.7408869137250735	0.5157870551349485	NA	NA	2025-07-23	2025-10-21	0	absent in snapshot	G000546	https://www.congress.gov/bill/119th-congress/house-bill/4669/all-actions
+118	intro	miss	broad_control	172	hr5110-118	2023-08-01	2023-10-30	1	0.003740432636583352	0.002949978079052332	origin	2023-09-26	2023-08-01	2023-10-30	1	inside horizon	G000590	https://www.congress.gov/bill/118th-congress/house-bill/5110/all-actions
+118	intro	false alarm	broad_control	12	hr6213-118	2023-11-03	2024-02-01	0	0.6847594536127743	0.6990353329008735	NA	NA	2023-11-03	2024-02-01	0	absent in snapshot	L000491	https://www.congress.gov/bill/118th-congress/house-bill/6213/all-actions
+117	intro	miss	broad_control	247	s593-117	2021-03-04	2021-06-02	1	0.0026253852122995716	0.003890517509757962	origin	2021-05-13	2021-03-04	2021-06-02	1	inside horizon	M001153	https://www.congress.gov/bill/117th-congress/senate-bill/593/all-actions
+117	intro	false alarm	broad_control	69	hr8295-117	2022-07-05	2022-10-03	0	0.2510443239025227	0.8917914923296452	NA	NA	2022-07-05	2022-10-03	0	absent in snapshot	D000216	https://www.congress.gov/bill/117th-congress/house-bill/8295/all-actions
+114	intro	miss	broad_control	343	s2308-114	2015-11-19	2016-02-17	1	0.0023044659036242057	0.003481333411052931	origin	2015-12-10	2015-11-19	2016-02-17	1	inside horizon	C000141	https://www.congress.gov/bill/114th-congress/senate-bill/2308/all-actions
+114	intro	false alarm	broad_control	22	hr1524-114	2015-03-23	2015-06-21	0	0.4187296403334393	0.7455760780851515	NA	NA	2015-03-23	2015-06-21	0	absent in snapshot	G000548	https://www.congress.gov/bill/114th-congress/house-bill/1524/all-actions
+119_strict	intro	miss	candidate	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+119_strict	intro	false alarm	candidate	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+119_unscored	committee	miss	candidate	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+119_unscored	committee	false alarm	candidate	35	hr4552-119	2025-07-21	2025-10-19	0	0.7300574238369273	0.7983535277787245	NA	NA	2025-07-21	2025-10-19	0	absent in snapshot	W000809	https://www.congress.gov/bill/119th-congress/house-bill/4552/all-actions
+119_repeat	committee	miss	candidate	111	s2498-119	2026-07-21	2026-10-19	1	0.0021680141133797078	0.009293153749698958	origin	2026-09-30	2026-07-21	2026-10-19	1	inside horizon	T000476	https://www.congress.gov/bill/119th-congress/senate-bill/2498/all-actions
+119_repeat	committee	false alarm	candidate	102	hr7764-119	2026-05-14	2026-08-12	0	0.7335932477690911	0.8892710690771936	NA	NA	2026-05-14	2026-08-12	0	absent in snapshot	E000300	https://www.congress.gov/bill/119th-congress/house-bill/7764/all-actions
+118	committee	miss	broad_control	106	s4698-118	2024-07-31	2024-10-29	1	0.029239677326742552	0.04478567980846458	origin	2024-09-19	2024-07-31	2024-10-29	1	inside horizon	P000595	https://www.congress.gov/bill/118th-congress/senate-bill/4698/all-actions
+118	committee	false alarm	broad_control	244	hr7192-118	2024-02-06	2024-05-06	0	0.8527158583815171	0.9342506605084278	origin	2024-06-03	2024-02-06	2024-05-06	0	outside horizon	C001110	https://www.congress.gov/bill/118th-congress/house-bill/7192/all-actions
+117	committee	miss	broad_control	55	s4458-117	2022-07-13	2022-10-11	1	0.00926048107111661	0.047018418013119505	origin	2022-08-04	2022-07-13	2022-10-11	1	inside horizon	T000464	https://www.congress.gov/bill/117th-congress/senate-bill/4458/all-actions
+117	committee	false alarm	broad_control	408	hr8237-117	2022-06-24	2022-09-22	0	0.7027597421258996	0.946977715420372	NA	NA	2022-06-24	2022-09-22	0	absent in snapshot	R000577	https://www.congress.gov/bill/117th-congress/house-bill/8237/all-actions
+114	committee	miss	broad_control	275	s3183-114	2016-09-13	2016-12-12	1	0.024612117102310448	0.008706482032807094	origin	2016-11-30	2016-09-13	2016-12-12	1	inside horizon	M000934	https://www.congress.gov/bill/114th-congress/senate-bill/3183/all-actions
+114	committee	false alarm	broad_control	59	hr5-114	2015-02-11	2015-05-12	0	0.7813166551000293	0.920122991032313	origin	2015-07-08	2015-02-11	2015-05-12	0	outside horizon	K000363	https://www.congress.gov/bill/114th-congress/house-bill/5/all-actions
+119_strict	committee	miss	candidate	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+119_strict	committee	false alarm	candidate	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+119_unscored	day30	miss	candidate	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+119_unscored	day30	false alarm	candidate	8	hr1602-119	2025-03-28	2025-06-26	0	0.6751846271798505	0.7112916692645375	NA	NA	2025-03-28	2025-06-26	0	absent in snapshot	D000626	https://www.congress.gov/bill/119th-congress/house-bill/1602/all-actions
+119_repeat	day30	miss	candidate	114	hr9086-119	2026-07-02	2026-09-30	1	0.0069031845116559725	0.007434826824645903	origin	2026-09-16	2026-07-02	2026-09-30	1	inside horizon	L000599	https://www.congress.gov/bill/119th-congress/house-bill/9086/all-actions
+119_repeat	day30	false alarm	candidate	20	hr6332-119	2025-12-31	2026-03-31	0	0.9209746157615912	0.8355993606038165	origin	2026-07-13	2025-12-31	2026-03-31	0	outside horizon	W000831	https://www.congress.gov/bill/119th-congress/house-bill/6332/all-actions
+118	day30	miss	broad_control	85	s418-118	2023-03-16	2023-06-14	1	0.0025921446162823795	0.004311852119556084	origin	2023-04-26	2023-03-16	2023-06-14	1	inside horizon	H001089	https://www.congress.gov/bill/118th-congress/senate-bill/418/all-actions
+118	day30	false alarm	broad_control	64	hr6983-118	2024-02-10	2024-05-10	0	0.9027597664483349	0.9155081882711988	origin	2024-06-03	2024-02-10	2024-05-10	0	outside horizon	S001189	https://www.congress.gov/bill/118th-congress/house-bill/6983/all-actions
+117	day30	miss	broad_control	174	s2959-117	2021-11-06	2022-02-04	1	0.0039530490294152005	0.0069192632925433924	origin	2021-12-13	2021-11-06	2022-02-04	1	inside horizon	T000250	https://www.congress.gov/bill/117th-congress/senate-bill/2959/all-actions
+117	day30	false alarm	broad_control	87	hr7899-117	2022-06-26	2022-09-24	0	0.7563303228736884	0.9491399316459272	origin	2022-11-14	2022-06-26	2022-09-24	0	outside horizon	S001190	https://www.congress.gov/bill/117th-congress/house-bill/7899/all-actions
+114	day30	miss	broad_control	228	hr1493-114	2015-04-18	2015-07-17	1	0.0039179519986811085	0.0016002099211769815	origin	2015-06-01	2015-04-18	2015-07-17	1	inside horizon	E000179	https://www.congress.gov/bill/114th-congress/house-bill/1493/all-actions
+114	day30	false alarm	broad_control	16	hr3738-114	2015-11-08	2016-02-06	0	0.819907635205862	0.7230251791757445	NA	NA	2015-11-08	2016-02-06	0	absent in snapshot	R000487	https://www.congress.gov/bill/114th-congress/house-bill/3738/all-actions
+119_strict	day30	miss	candidate	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+119_strict	day30	false alarm	candidate	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+119_unscored	short_intro	miss	candidate	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+119_unscored	short_intro	false alarm	candidate	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+119_repeat	short_intro	miss	candidate	6	s5402-119	2026-09-15	2026-09-29	1	0.02545685542349722	0.04167797319383516	committee	2026-09-16	2026-09-15	2026-09-29	1	inside horizon	W000779	https://www.congress.gov/bill/119th-congress/senate-bill/5402/all-actions
+119_repeat	short_intro	false alarm	candidate	1	s5743-119	2026-11-18	2026-12-02	0	0.2748388555520805	0.5331146434731687	NA	NA	2026-11-18	2026-12-02	0	absent in snapshot	M000934	https://www.congress.gov/bill/119th-congress/senate-bill/5743/all-actions
+118	short_intro	miss	broad_control	73	hr9461-118	2024-09-06	2024-09-20	1	0.01097792932104155	0.00812257522626873	committee	2024-09-11	2024-09-06	2024-09-20	1	inside horizon	S001199	https://www.congress.gov/bill/118th-congress/house-bill/9461/all-actions
+118	short_intro	false alarm	broad_control	3	s5411-118	2024-12-03	2024-12-17	0	0.7640501405287894	0.6582353137555621	NA	NA	2024-12-03	2024-12-17	0	absent in snapshot	C000127	https://www.congress.gov/bill/118th-congress/senate-bill/5411/all-actions
+117	short_intro	miss	broad_control	29	hr8982-117	2022-09-26	2022-10-10	1	0.08148050299304074	0.006483147931607357	floor|first	2022-09-29	2022-09-26	2022-10-10	1	inside horizon	D000617	https://www.congress.gov/bill/117th-congress/house-bill/8982/all-actions
+117	short_intro	false alarm	broad_control	8	s5298-117	2022-12-19	2023-01-02	0	0.8690005116583926	0.8329372008161602	NA	NA	2022-12-19	2023-01-02	0	absent in snapshot	P000595	https://www.congress.gov/bill/117th-congress/senate-bill/5298/all-actions
+114	short_intro	miss	broad_control	43	hr6431-114	2016-12-02	2016-12-16	1	0.017082868054044287	0.019249016650830435	floor|first	2016-12-07	2016-12-02	2016-12-16	1	inside horizon	K000382	https://www.congress.gov/bill/114th-congress/house-bill/6431/all-actions
+114	short_intro	false alarm	broad_control	4	hr5992-114	2016-09-12	2016-09-26	0	0.10567364640987016	0.6492107116110989	NA	NA	2016-09-12	2016-09-26	0	absent in snapshot	G000289	https://www.congress.gov/bill/114th-congress/house-bill/5992/all-actions
+119_strict	short_intro	miss	candidate	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+119_strict	short_intro	false alarm	candidate	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+119_unscored	short_committee	miss	candidate	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+119_unscored	short_committee	false alarm	candidate	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+119_repeat	short_committee	miss	candidate	2	s5045-119	2026-09-16	2026-09-30	1	0.02020998038093841	0.09222802917090567	floor|first	2026-09-29	2026-09-16	2026-09-30	1	inside horizon	C001114	https://www.congress.gov/bill/119th-congress/senate-bill/5045/all-actions
+119_repeat	short_committee	false alarm	candidate	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+118	short_committee	miss	broad_control	10	hr8205-118	2024-09-19	2024-10-03	1	0.055826921973864484	0.06570645808754175	floor|first	2024-09-25	2024-09-19	2024-10-03	1	inside horizon	F000471	https://www.congress.gov/bill/118th-congress/house-bill/8205/all-actions
+118	short_committee	false alarm	broad_control	2	hr8419-118	2024-09-19	2024-10-03	0	0.8624761382077203	0.6535716986685783	NA	NA	2024-09-19	2024-10-03	0	absent in snapshot	L000599	https://www.congress.gov/bill/118th-congress/house-bill/8419/all-actions
+117	short_committee	miss	broad_control	12	s3957-117	2022-12-01	2022-12-15	1	0.0009119237709191138	0.001637461755121922	floor|first	2022-12-15	2022-12-01	2022-12-15	1	inside horizon	C001070	https://www.congress.gov/bill/117th-congress/senate-bill/3957/all-actions
+117	short_committee	false alarm	broad_control	8	hr82-117	2022-09-20	2022-10-04	0	0.151441710833676	0.7676378160167835	NA	NA	2022-09-20	2022-10-04	0	absent in snapshot	D000619	https://www.congress.gov/bill/117th-congress/house-bill/82/all-actions
+114	short_committee	miss	broad_control	29	hr5859-114	2016-09-13	2016-09-27	1	0.008290198115858889	0.04058305529319712	floor	2016-09-20	2016-09-13	2016-09-27	1	inside horizon	M001157	https://www.congress.gov/bill/114th-congress/house-bill/5859/all-actions
+114	short_committee	false alarm	broad_control	3	hr5942-114	2016-09-08	2016-09-22	0	0.5501807468358215	0.8311655412734906	NA	NA	2016-09-08	2016-09-22	0	absent in snapshot	Y000064	https://www.congress.gov/bill/114th-congress/house-bill/5942/all-actions
+119_strict	short_committee	miss	candidate	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+119_strict	short_committee	false alarm	candidate	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA

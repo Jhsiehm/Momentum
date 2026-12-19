@@ -1,0 +1,309 @@
+{
+  "features": [
+    "coalition:post_intro_share",
+    "coalition:prior_coverage",
+    "coalition:prior_cross_party_mean",
+    "coalition:prior_passage_max",
+    "coalition:prior_passage_mean",
+    "coalition:prior_reach_mean",
+    "coalition:prior_selectivity_mean",
+    "coalition:recent_join_log",
+    "coalition:recurring_backer_share",
+    "coalition:withdrawal_share",
+    "notices:current_week",
+    "notices:next_week",
+    "notices:posted",
+    "notices:recent_post",
+    "priority:bipartisan_launch",
+    "priority:companion_active",
+    "priority:companion_passed",
+    "priority:companion_present",
+    "priority:leader_cosponsor",
+    "priority:low_number",
+    "priority:major_party_balance",
+    "priority:opposition_share",
+    "priority:sponsor_leader",
+    "reciprocity:prior_forward",
+    "reciprocity:prior_mutual_share",
+    "reciprocity:prior_reverse",
+    "reciprocity:repeat_exchange_share",
+    "reciprocity:reverse_before_join",
+    "reciprocity:reverse_within_90",
+    "reciprocity:rolling_forward",
+    "reciprocity:rolling_mutual_share",
+    "reciprocity:rolling_reverse",
+    "schedule:action_burst",
+    "schedule:cloture_or_proceed",
+    "schedule:days_since_calendar_log",
+    "schedule:days_since_committee_log",
+    "schedule:days_since_hearing_log",
+    "schedule:heard",
+    "schedule:marked_up",
+    "schedule:ordered_report",
+    "schedule:recent_calendar",
+    "schedule:recent_committee",
+    "schedule:recent_hearing",
+    "schedule:recent_report",
+    "schedule:rule_or_suspension",
+    "season:annual_cos",
+    "season:annual_sin",
+    "season:august",
+    "season:december",
+    "season:election_year",
+    "season:fiscal_in_window",
+    "season:fiscal_month",
+    "season:post_election",
+    "season:post_election_share",
+    "season:pre_election",
+    "season:term_end_120"
+  ],
+  "fits": 0,
+  "hashes": {
+    "committee.json": "ae17b973179b395c1cd4506be21e11716d73a68520a8e0c97b13074ffcb616b2",
+    "committee_next.json": "2c4dfc35d1b72026f44f8fdfd29290021f689a1c641c39cc761cca03075233c4",
+    "day30.json": "937ec2af09679dca3d09ac9ee95608a9431a4753e87eb9eb0841286944aecc2a",
+    "first.json": "1cec90582a755b5a23897b1285f1e67d98132039c035e2c8ac64cb53864d16c3",
+    "floor.json": "02c0152bc64cb02ee9b8a246e87107d05cbbba8b2d38fff2c23c0af6cbc0a20e",
+    "intro.json": "06927ac861ed9d9aa9f822870ab3e26c07a3ab4e68a4842635744257db727018",
+    "intro_next.json": "f000a7d1379ace60467d45c7cdc6841793e04a2708855bcb91a07bf907312417",
+    "resolve.json": "77d2f2c7217e563130144d927a672c1379da23d99f8ad57a9ae409a4d4d1f9c0",
+    "second.json": "412fc6d8e3431b32243b27026202b4d2f658031e777b7d2fb5459974ec8bfbd0",
+    "test": "b794b9e29fe8b3c9bba9ebc466195f874492841c24872966033f0fd12ee0dd77",
+    "train": "64249a35e6eafd855d69a6a1c2f4074ae975f0315ec03cfc747df70ab8832e0b"
+  },
+  "scope": "Input schema, dimensions and within-target partitions only. No optimization or test scoring.",
+  "stages": {
+    "committee": {
+      "base_width": 92,
+      "cohorts": {
+        "fresh": 41,
+        "historical": 3125,
+        "prior119": 832,
+        "returning": 97
+      },
+      "constant_training_extras": [
+        "notices:current_week",
+        "schedule:cloture_or_proceed",
+        "schedule:days_since_calendar_log",
+        "schedule:days_since_committee_log",
+        "schedule:days_since_hearing_log",
+        "schedule:recent_committee",
+        "schedule:rule_or_suspension",
+        "season:post_election"
+      ],
+      "test": 4095,
+      "train": 1975,
+      "train_events": 635
+    },
+    "committee_next": {
+      "base_width": 92,
+      "cohorts": {
+        "fresh": 41,
+        "historical": 3125,
+        "prior119": 832,
+        "returning": 97
+      },
+      "constant_training_extras": [
+        "notices:current_week",
+        "schedule:cloture_or_proceed",
+        "schedule:days_since_calendar_log",
+        "schedule:days_since_committee_log",
+        "schedule:days_since_hearing_log",
+        "schedule:recent_committee",
+        "schedule:rule_or_suspension",
+        "season:post_election"
+      ],
+      "test": 4095,
+      "train": 1975,
+      "train_events": 637
+    },
+    "day30": {
+      "base_width": 93,
+      "cohorts": {
+        "fresh": 541,
+        "historical": 21781,
+        "prior119": 5827,
+        "returning": 632
+      },
+      "constant_training_extras": [
+        "season:post_election"
+      ],
+      "test": 28781,
+      "train": 9576,
+      "train_events": 354
+    },
+    "first": {
+      "base_width": 86,
+      "cohorts": {
+        "fresh": 1,
+        "historical": 1248,
+        "prior119": 283,
+        "returning": 42
+      },
+      "constant_training_extras": [
+        "notices:next_week",
+        "season:post_election"
+      ],
+      "test": 1574,
+      "train": 1221,
+      "train_events": 231
+    },
+    "floor": {
+      "base_width": 73,
+      "cohorts": {
+        "fresh": 1,
+        "historical": 352,
+        "prior119": 32,
+        "returning": 5
+      },
+      "constant_training_extras": [
+        "notices:next_week",
+        "season:august",
+        "season:post_election"
+      ],
+      "test": 390,
+      "train": 77,
+      "train_events": 72
+    },
+    "intro": {
+      "base_width": 93,
+      "cohorts": {
+        "fresh": 738,
+        "historical": 23275,
+        "prior119": 6392,
+        "returning": 113
+      },
+      "constant_training_extras": [
+        "coalition:post_intro_share",
+        "coalition:withdrawal_share",
+        "notices:current_week",
+        "notices:next_week",
+        "notices:posted",
+        "notices:recent_post",
+        "schedule:cloture_or_proceed",
+        "schedule:days_since_calendar_log",
+        "schedule:days_since_committee_log",
+        "schedule:days_since_hearing_log",
+        "season:post_election"
+      ],
+      "test": 30518,
+      "train": 10032,
+      "train_events": 432
+    },
+    "intro_next": {
+      "base_width": 93,
+      "cohorts": {
+        "fresh": 738,
+        "historical": 23193,
+        "prior119": 6382,
+        "returning": 113
+      },
+      "constant_training_extras": [
+        "coalition:post_intro_share",
+        "coalition:withdrawal_share",
+        "notices:current_week",
+        "notices:next_week",
+        "notices:posted",
+        "notices:recent_post",
+        "schedule:cloture_or_proceed",
+        "schedule:days_since_calendar_log",
+        "schedule:days_since_committee_log",
+        "schedule:days_since_hearing_log",
+        "schedule:heard",
+        "schedule:marked_up",
+        "schedule:ordered_report",
+        "schedule:recent_calendar",
+        "schedule:recent_committee",
+        "schedule:recent_hearing",
+        "schedule:recent_report",
+        "season:post_election"
+      ],
+      "test": 30426,
+      "train": 10013,
+      "train_events": 1252
+    },
+    "resolve": {
+      "base_width": 73,
+      "cohorts": {
+        "historical": 35,
+        "prior119": 4,
+        "returning": 1
+      },
+      "constant_training_extras": [
+        "coalition:withdrawal_share",
+        "notices:next_week",
+        "priority:sponsor_leader",
+        "schedule:recent_hearing",
+        "season:post_election"
+      ],
+      "test": 40,
+      "train": 62,
+      "train_events": 59
+    },
+    "second": {
+      "base_width": 83,
+      "cohorts": {
+        "historical": 245,
+        "prior119": 31,
+        "returning": 2
+      },
+      "constant_training_extras": [
+        "notices:next_week",
+        "season:post_election"
+      ],
+      "test": 278,
+      "train": 348,
+      "train_events": 332
+    },
+    "short_committee": {
+      "base_width": 92,
+      "cohorts": {
+        "autumn": 348,
+        "late": 12
+      },
+      "constant_training_extras": [
+        "notices:current_week",
+        "schedule:cloture_or_proceed",
+        "schedule:days_since_calendar_log",
+        "schedule:days_since_committee_log",
+        "schedule:days_since_hearing_log",
+        "schedule:recent_committee",
+        "schedule:rule_or_suspension"
+      ],
+      "test": 360,
+      "train": 1982,
+      "train_events": 140
+    },
+    "short_intro": {
+      "base_width": 94,
+      "cohorts": {
+        "autumn": 2808,
+        "late": 764
+      },
+      "constant_training_extras": [
+        "coalition:post_intro_share",
+        "coalition:withdrawal_share",
+        "notices:current_week",
+        "notices:next_week",
+        "notices:posted",
+        "notices:recent_post",
+        "schedule:cloture_or_proceed",
+        "schedule:days_since_calendar_log",
+        "schedule:days_since_committee_log",
+        "schedule:days_since_hearing_log",
+        "schedule:heard",
+        "schedule:marked_up",
+        "schedule:ordered_report",
+        "schedule:recent_calendar",
+        "schedule:recent_committee",
+        "schedule:recent_hearing",
+        "schedule:recent_report"
+      ],
+      "test": 3572,
+      "train": 10283,
+      "train_events": 606
+    }
+  },
+  "status": "ready",
+  "test_labels_read": 0
+}

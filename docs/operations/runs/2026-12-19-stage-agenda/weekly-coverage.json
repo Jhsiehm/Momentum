@@ -1,0 +1,49 @@
+{
+  "115": {
+    "bills": 5239,
+    "intro_next": 5249,
+    "named": 66,
+    "no_eligible_week": 10,
+    "selected": 5249,
+    "weeks": 314156
+  },
+  "116": {
+    "bills": 4761,
+    "intro_next": 4764,
+    "named": 38,
+    "no_eligible_week": 3,
+    "selected": 4764,
+    "weeks": 263102
+  },
+  "117": {
+    "bills": 6011,
+    "feature_runs": 33008,
+    "intro_next": 11062,
+    "named": 142,
+    "no_eligible_week": 11,
+    "prior_publication": 7,
+    "selected": 6022,
+    "training_congress_family": 5033,
+    "weeks": 317142
+  },
+  "118": {
+    "bills": 9520,
+    "feature_runs": 53896,
+    "intro_next": 12131,
+    "named": 255,
+    "no_eligible_week": 13,
+    "prior_publication": 6,
+    "selected": 9533,
+    "training_congress_family": 2592,
+    "weeks": 569196
+  },
+  "119": {
+    "bills": 7220,
+    "feature_runs": 38478,
+    "intro_next": 7233,
+    "named": 114,
+    "no_eligible_week": 13,
+    "selected": 7233,
+    "weeks": 354352
+  }
+}

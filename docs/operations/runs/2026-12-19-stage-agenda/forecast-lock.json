@@ -1,0 +1,29 @@
+{
+  "files": {
+    "data/agenda-20261219/run1/fit/committee/model.json": "f0263f228dba10d2f5259fc1dd6f340d4b4258608429d31c16b44b01926712ff",
+    "data/agenda-20261219/run1/fit/committee/predictions.jsonl": "b3b63fe8970d053454ce7dad27046933c98475b58c1b3d0db7e393bf5c28607c",
+    "data/agenda-20261219/run1/fit/committee_next/model.json": "33022b5698ff84f66cdc9efabae0626a4532e42cad7c961771835c9f6b3b04a3",
+    "data/agenda-20261219/run1/fit/committee_next/predictions.jsonl": "ca2d82ae090f71d19bfd44b977cb98825bf77d0efd835d4f9a09642b81437f4c",
+    "data/agenda-20261219/run1/fit/day30/model.json": "772ee12be5f891a84d0698d1be45cc6524bf1b6e738e6ca7479bfc3503ea976f",
+    "data/agenda-20261219/run1/fit/day30/predictions.jsonl": "910c4b9279558efaadc977caa6fa47e33f1ae53761ca7c1e34defea2da176cb6",
+    "data/agenda-20261219/run1/fit/first/model.json": "8b73e69e2572247eb18de83dbe34f9c8b2cbd11c538bc169dd68ffb8deee583d",
+    "data/agenda-20261219/run1/fit/first/predictions.jsonl": "cb6c25390031be6713f27c05d705350d345c8e6e783e67f622a2ba3f63bd8208",
+    "data/agenda-20261219/run1/fit/floor/model.json": "cb1eb957da3a523eb269414f74634cdf3191cd61e9095774374927ba947aa02e",
+    "data/agenda-20261219/run1/fit/floor/predictions.jsonl": "3e9269c6b97ffa048ddc9f0b8f7054c0a655ea86135b558f1e4a9aa21a343e33",
+    "data/agenda-20261219/run1/fit/hashes.json": "e51d7bff3b7f388e628674936db9f1ec1d0be99e85c4208616a184835f8bdfa0",
+    "data/agenda-20261219/run1/fit/intro/model.json": "ec7ee45f0763a22976a72b5a5dbc8b661c70adb74ab19b075bf1b26c0d7b8096",
+    "data/agenda-20261219/run1/fit/intro/predictions.jsonl": "baadafc015386cca50d63ac36d1c8e34d73762fb505cd38005addf7d584bfa06",
+    "data/agenda-20261219/run1/fit/intro_next/model.json": "b61c03c5003597a96e13e7d2395e47588e6028c6ff4acd2918e243b2fab55029",
+    "data/agenda-20261219/run1/fit/intro_next/predictions.jsonl": "d986e32d45c20b84f5d8c2225cf00bbb434c864875c8ab6d1a19c4fd4cfea645",
+    "data/agenda-20261219/run1/fit/resolve/model.json": "ac86dac4f623ee133cf8b2b213d1b9066566a46e832a7629809563c9c3bf4707",
+    "data/agenda-20261219/run1/fit/resolve/predictions.jsonl": "abb223f35ddf0a7d602abbb76250d33ae756df633ccd7cd127d0b8b25e3cf55a",
+    "data/agenda-20261219/run1/fit/second/model.json": "7be8d8674187df6fab5015e929f0c0eb3a33d2d9db96d152a0c5e5c199d27ac8",
+    "data/agenda-20261219/run1/fit/second/predictions.jsonl": "46702778ce98611ae97888191c6e89bd3360d7cfe73337d0b95c5b37bd8adbd9",
+    "data/agenda-20261219/run1/fit/short_committee/model.json": "172e33de43112d3e449bd83bda59b9c1bfc78cd7503b7f4665fe4eaa7203ea3d",
+    "data/agenda-20261219/run1/fit/short_committee/predictions.jsonl": "3fdc29cafbacf7e7b7546a0836b6e6175add22ee6f7d692de56aea455817693b",
+    "data/agenda-20261219/run1/fit/short_intro/model.json": "10ff61c2a5100510460376d9cf48ebbeb65c5cb4920b9926ff85b6bfd6cf0435",
+    "data/agenda-20261219/run1/fit/short_intro/predictions.jsonl": "644b26a22065e310a3731a5609bdf5b2d9e9edc36966e22cc911d15d03ec7ddb"
+  },
+  "registration": "90f3b5d8f54cd2cba3c9edecfc6f1cbe1a936d7652d9efe68dc175e4227fbad5",
+  "utc": "2026-12-19T06:34:25.640871+00:00"
+}

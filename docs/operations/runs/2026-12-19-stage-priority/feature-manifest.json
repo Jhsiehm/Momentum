@@ -1,0 +1,260 @@
+{
+  "by_congress_stage": {
+    "115/committee": 1217,
+    "115/committee_next": 1217,
+    "115/day30": 5003,
+    "115/first": 789,
+    "115/floor": 55,
+    "115/intro": 5263,
+    "115/intro_next": 5249,
+    "115/resolve": 44,
+    "115/second": 203,
+    "115/short_committee": 1231,
+    "115/short_intro": 5399,
+    "116/committee": 758,
+    "116/committee_next": 758,
+    "116/day30": 4573,
+    "116/first": 432,
+    "116/floor": 22,
+    "116/intro": 4769,
+    "116/intro_next": 4764,
+    "116/resolve": 18,
+    "116/second": 145,
+    "116/short_committee": 751,
+    "116/short_intro": 4884,
+    "117/committee": 1464,
+    "117/committee_next": 1464,
+    "117/day30": 10424,
+    "117/first": 686,
+    "117/floor": 234,
+    "117/intro": 11097,
+    "117/intro_next": 11062,
+    "117/resolve": 24,
+    "117/second": 169,
+    "117/short_committee": 127,
+    "117/short_intro": 1169,
+    "118/committee": 1661,
+    "118/committee_next": 1661,
+    "118/day30": 11357,
+    "118/first": 562,
+    "118/floor": 118,
+    "118/intro": 12178,
+    "118/intro_next": 12131,
+    "118/resolve": 11,
+    "118/second": 76,
+    "118/short_committee": 221,
+    "118/short_intro": 1639,
+    "119/committee": 970,
+    "119/committee_next": 970,
+    "119/day30": 7000,
+    "119/first": 326,
+    "119/floor": 38,
+    "119/intro": 7243,
+    "119/intro_next": 7233,
+    "119/resolve": 5,
+    "119/second": 33,
+    "119/short_committee": 12,
+    "119/short_intro": 764
+  },
+  "code": "e867d2fd0a45a97af64bbe20d05a1f023a6df0c7e9bad05037c6f9e00b5f36f9",
+  "cutoff": "2026-11-26",
+  "diagnostics": {
+    "active_crosschecks": 151673,
+    "after_cutoff": 666,
+    "excluded_actions": 2457,
+    "excluded_joins": 1334,
+    "reserved_number": 25,
+    "title_unavailable": 1774
+  },
+  "fits": 0,
+  "groups": {
+    "coalition": [
+      "recent_join_log",
+      "post_intro_share",
+      "withdrawal_share",
+      "prior_coverage",
+      "prior_passage_mean",
+      "prior_passage_max",
+      "prior_cross_party_mean",
+      "prior_reach_mean",
+      "prior_selectivity_mean",
+      "recurring_backer_share"
+    ],
+    "priority": [
+      "sponsor_leader",
+      "leader_cosponsor",
+      "low_number",
+      "bipartisan_launch",
+      "opposition_share",
+      "major_party_balance",
+      "companion_present",
+      "companion_active",
+      "companion_passed"
+    ],
+    "reciprocity": [
+      "prior_forward",
+      "prior_reverse",
+      "prior_mutual_share",
+      "rolling_forward",
+      "rolling_reverse",
+      "rolling_mutual_share",
+      "reverse_before_join",
+      "reverse_within_90",
+      "repeat_exchange_share"
+    ],
+    "schedule": [
+      "heard",
+      "marked_up",
+      "ordered_report",
+      "recent_report",
+      "recent_calendar",
+      "recent_committee",
+      "rule_or_suspension",
+      "cloture_or_proceed",
+      "action_burst",
+      "days_since_committee_log",
+      "days_since_calendar_log",
+      "recent_hearing",
+      "days_since_hearing_log"
+    ]
+  },
+  "hashes": {
+    "rows.jsonl": "0ab79ee7e3d3cc562a33945cabd0b16f3cd59d2f32035212de9df3a241eb34f6"
+  },
+  "image": "sha256:aa4a57ef3b8da39798138f4140e95cd2058cb1e0b02f0f6482c17b1a33dbd515",
+  "input_lock": "6014f4c19ac44f2da8b69e62b035d916b442494187f3a63a10c606fa7e91f447",
+  "inputs": {
+    "data/priority-20261219/leadership.json": "36d652dc7dd135541c8ce21a0b424c97aca48e7ac9c0532b045ce10ca605d3a7",
+    "data/priority-20261219/source/queries.jsonl": "9c18b5bf9d73b8d27aa9491381f9d079516d9fa51b78dbfa4c68021ccb96afaf",
+    "data/stage-bulk/BILLSTATUS-114-hr.zip": "a0e6f66a4b1f13ff4df026fd9c95692caa173b2f1c4510b9d7e0d6db5b784950",
+    "data/stage-bulk/BILLSTATUS-114-s.zip": "0ab8114fa49d48d056db920f6841b3d5b8c6a223ee432c7b42b869c078c40331",
+    "data/stage-bulk/BILLSTATUS-115-hr.zip": "493b4a6974af962abde28ce49ce0a2f084e4cce8d63fac7acb241fe91c6a45f3",
+    "data/stage-bulk/BILLSTATUS-115-s.zip": "e7fc54a07ddf6d796ffba8f83a98e6c33fa0dfeea3c521c6721d5ed98dd27e9a",
+    "data/stage-bulk/BILLSTATUS-116-hr.zip": "b3775e79914a9db29b3a8d55ae13638020c44822dcecb9e4517371e093d01dde",
+    "data/stage-bulk/BILLSTATUS-116-s.zip": "e876253f4e3c8b58b28278c8e6e3b901eff0c336b74dfc6e90834d9d3af98132",
+    "data/stage-bulk/BILLSTATUS-117-hr.zip": "658b2d280e4e7972c86bfd810ebff0c9bb61c115b242de8c8774034dea08de03",
+    "data/stage-bulk/BILLSTATUS-117-s.zip": "69561f19333de31afd2e288700757f3794ecffa35287b9fb86bb2d5d313a1294",
+    "data/stage-bulk/BILLSTATUS-118-hr.zip": "8e7ca7dab50a7b9b977f021ec1b3231f8fedf82c33494553857b892fadfdba98",
+    "data/stage-bulk/BILLSTATUS-118-s.zip": "b883c7e54eb48cebacfb9e847293bd9e3a840e81bbff0575ac178840fd4d95d8",
+    "data/stage-bulk/BILLSTATUS-119-hr.zip": "0a50474bc48847dde98470016542a5e8d609aba7a0da7e310ad28c45872bdd92",
+    "data/stage-bulk/BILLSTATUS-119-s.zip": "85e85e659bc55a8d5ab286400c1056b3bff907727971a340d6c437fadc60c352",
+    "data/stage-bulk/manifest.json": "8fb76412bbbd68f3f10f3d97a92d291a0b239ec98f3b4d86b5fa1f00895e00ce",
+    "scripts/stage_priority_features.py": "e867d2fd0a45a97af64bbe20d05a1f023a6df0c7e9bad05037c6f9e00b5f36f9"
+  },
+  "inventory": {
+    "114/hr": {
+      "indexed": 6526,
+      "xml": 6526
+    },
+    "114/s": {
+      "indexed": 3548,
+      "xml": 3548
+    },
+    "115/hr": {
+      "indexed": 7394,
+      "xml": 7394
+    },
+    "115/s": {
+      "indexed": 3805,
+      "xml": 3805
+    },
+    "116/hr": {
+      "indexed": 9062,
+      "xml": 9062
+    },
+    "116/s": {
+      "indexed": 5086,
+      "xml": 5086
+    },
+    "117/hr": {
+      "indexed": 9698,
+      "xml": 9709
+    },
+    "117/s": {
+      "indexed": 5357,
+      "xml": 5357
+    },
+    "118/hr": {
+      "indexed": 10555,
+      "xml": 10564
+    },
+    "118/s": {
+      "indexed": 5649,
+      "xml": 5649
+    },
+    "119/hr": {
+      "indexed": 11153,
+      "xml": 11572
+    },
+    "119/s": {
+      "indexed": 5804,
+      "xml": 6056
+    }
+  },
+  "nonzero": {
+    "coalition": {
+      "post_intro_share": 22242,
+      "prior_coverage": 104817,
+      "prior_cross_party_mean": 104533,
+      "prior_passage_max": 95043,
+      "prior_passage_mean": 95043,
+      "prior_reach_mean": 104507,
+      "prior_selectivity_mean": 104817,
+      "recent_join_log": 80395,
+      "recurring_backer_share": 98440,
+      "withdrawal_share": 91
+    },
+    "priority": {
+      "bipartisan_launch": 59422,
+      "companion_active": 3803,
+      "companion_passed": 1418,
+      "companion_present": 29882,
+      "leader_cosponsor": 4889,
+      "low_number": 224,
+      "major_party_balance": 61460,
+      "opposition_share": 61330,
+      "sponsor_leader": 1698
+    },
+    "reciprocity": {
+      "prior_forward": 81700,
+      "prior_mutual_share": 73743,
+      "prior_reverse": 79952,
+      "repeat_exchange_share": 75597,
+      "reverse_before_join": 96740,
+      "reverse_within_90": 66066,
+      "rolling_forward": 85468,
+      "rolling_mutual_share": 72215,
+      "rolling_reverse": 86395
+    },
+    "schedule": {
+      "action_burst": 22751,
+      "cloture_or_proceed": 119,
+      "days_since_calendar_log": 2243,
+      "days_since_committee_log": 4823,
+      "days_since_hearing_log": 944,
+      "heard": 5652,
+      "marked_up": 10608,
+      "ordered_report": 12350,
+      "recent_calendar": 1814,
+      "recent_committee": 16561,
+      "recent_hearing": 4892,
+      "recent_report": 1827,
+      "rule_or_suspension": 3404
+    }
+  },
+  "predictions": 0,
+  "release_eligible": false,
+  "roles": {
+    "legislators-current.yaml": "8663fa3c8d80e72ea75ab9d1deb281c0cbdacb2e1ed97586bd6bf45daf5a7aee",
+    "legislators-historical.yaml": "b6ef36e1dae80227010a6844c53493fa4f66422c22a183fec9eadc2082ffb0f8"
+  },
+  "rows": 151673,
+  "rules": {
+    "coalition": "Active includes joins by checkpoint without withdrawal by that day. Prior same-chamber member history uses the immediately preceding Congress. First join counts once per bill. Passage uses only prior sponsoring records and LOC origin passage before the Congress ended.",
+    "missing": "Empty means, unknown roles, unavailable history and zero-denominator rates become numeric zero. History coverage and source counts provide context. Current renditions may contain corrections.",
+    "priority": "Dated major leadership roles at checkpoint, number 1\u201320, active coalition parties, opposite-chamber exact official introduced title with at least five distinct substantive words. Titles and counterpart activity must be dated by checkpoint. No related-bill fields.",
+    "reciprocity": "Forward is a present backer joining the sponsor's other bills. Reverse is the opposite. Previous Congress and strictly earlier current-Congress days, never focal bill. Rates divide by the corresponding sponsor's bills. Recent reverse must precede the active backer's join by 1\u201390 days. Historical ties measure participation, never a bargain or intent.",
+    "schedule": "Dated bill actions only through the checkpoint. Recent means 0\u201314 days inclusive. Burst counts distinct non-introduction action days 0\u20136 days ago. Recency is log(1+days) or zero without a corresponding event. No future notices or undated schedules."
+  },
+  "version": "stage-priority-features-v1"
+}

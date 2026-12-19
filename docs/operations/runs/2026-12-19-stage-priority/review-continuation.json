@@ -1,0 +1,360 @@
+{
+  "all_stored_flags_match_stored_rule": true,
+  "cohorts": {
+    "autumn": {
+      "bills": 3003,
+      "cases": 3156,
+      "interval_endpoints": 52,
+      "max_interval_error": 6.245004513516506e-17,
+      "nonempty": 2
+    },
+    "fresh": {
+      "bills": 739,
+      "cases": 2101,
+      "interval_endpoints": 182,
+      "max_interval_error": 1.249000902703301e-16,
+      "nonempty": 7
+    },
+    "historical": {
+      "bills": 23312,
+      "cases": 76379,
+      "interval_endpoints": 234,
+      "max_interval_error": 1.0755285551056204e-16,
+      "nonempty": 9
+    },
+    "late": {
+      "bills": 766,
+      "cases": 776,
+      "interval_endpoints": 52,
+      "max_interval_error": 4.5102810375396984e-17,
+      "nonempty": 2
+    },
+    "prior119": {
+      "bills": 6402,
+      "cases": 20615,
+      "interval_endpoints": 234,
+      "max_interval_error": 1.516256738220978e-16,
+      "nonempty": 9
+    },
+    "returning": {
+      "bills": 766,
+      "cases": 1102,
+      "interval_endpoints": 234,
+      "max_interval_error": 1.5265566588595902e-16,
+      "nonempty": 9
+    }
+  },
+  "difference_first_extra_draws": 20000,
+  "exception_count": 2,
+  "exceptions": [
+    {
+      "all_four_notice_features_zero": true,
+      "cohort": "historical",
+      "contrast": "notices",
+      "difference_first": {
+        "ci": [
+          3.089395459781361e-18,
+          4.576933057178871e-18
+        ],
+        "delta": 3.8445920735085324e-18
+      },
+      "direction": "producer only",
+      "events": 2215,
+      "independent": {
+        "ci": [
+          -1.3877787807814457e-17,
+          2.7755575615628914e-17
+        ],
+        "delta": 1.3877787807814457e-17,
+        "supported": false
+      },
+      "interpretation": "Roundoff at zero with no variation in the notice block. No evidence of a benefit.",
+      "maximum_probability_difference": 6.106226635438361e-16,
+      "n": 23193,
+      "producer": {
+        "ci": [
+          3.089395459781361e-18,
+          4.576933057178871e-18
+        ],
+        "delta": 3.8445920735085324e-18,
+        "supported": true
+      },
+      "stage": "intro_next",
+      "train_n": 10013
+    },
+    {
+      "all_four_notice_features_zero": true,
+      "cohort": "autumn",
+      "contrast": "notices",
+      "difference_first": {
+        "ci": [
+          1.7279151729954852e-18,
+          4.8478675918437155e-18
+        ],
+        "delta": 3.2597389541657692e-18
+      },
+      "direction": "producer only",
+      "events": 108,
+      "independent": {
+        "ci": [
+          -6.938893903907228e-18,
+          1.3877787807814457e-17
+        ],
+        "delta": 0.0,
+        "supported": false
+      },
+      "interpretation": "Roundoff at zero with no variation in the notice block. No evidence of a benefit.",
+      "maximum_probability_difference": 4.440892098500626e-16,
+      "n": 2808,
+      "producer": {
+        "ci": [
+          1.7279151729954852e-18,
+          4.8478675918437155e-18
+        ],
+        "delta": 3.2597389541657692e-18,
+        "supported": true
+      },
+      "stage": "short_intro",
+      "train_n": 10283
+    }
+  ],
+  "feature_joins": 151673,
+  "feature_sha256": "0ab79ee7e3d3cc562a33945cabd0b16f3cd59d2f32035212de9df3a241eb34f6",
+  "fitted_arms_checked": 92,
+  "forecast_lock_sha256": "eb95f7fd95b77b49dea843d45485a43c59c40bcfcd42effc2d9d0fd486658cf7",
+  "gates": {
+    "absolute_loss_limit": 8.881784197001252e-16,
+    "absolute_probability_limit": 1.4210854715202004e-14,
+    "paired_first_replay_tolerance": 1e-28
+  },
+  "house_sha256": "cae9d488545b0950ea41a9aba316d0aa53540688f4e2ae06aa88a45bcb2c90eb",
+  "independent_validation": false,
+  "interval_endpoints": 988,
+  "new_assignments": {
+    "autumn": 3156,
+    "fresh": 2101,
+    "late": 776,
+    "returning": 1102,
+    "train": 12265
+  },
+  "original_review_passed": false,
+  "previous_cases": 96994,
+  "probabilities": 1041290,
+  "release_eligible": false,
+  "resamples": 380000,
+  "reviewer_fits": 0,
+  "reviewer_hashes": {
+    "review_priority_boundaries.py": "a44e2aaac76f194939edbf2bfc8f04ca8e11485cd13978e8e6b4876c9c348ef9",
+    "review_stage_backtest.py": "f1b43170f07151062a30cfe642e219a22fba9530256925969516b39ee5d85df8",
+    "review_stage_hierarchy.py": "899e1c4842cee1b988a90c1636fc31b48301dd36c8fc7710a05390195128bc59",
+    "review_stage_priority.py": "043b70f4c4304dd52cd89e340e0ae9b6479e80cfa979d54dfa308bf93434435e"
+  },
+  "scope": "Post-result investigation. Initial independent verification failed. All original results and rules retained. Case-wise differences before averaging can retain numerical noise that separate means round away. No certification.",
+  "stages": {
+    "committee": {
+      "gradients": {
+        "full": 7.852979921817659e-10,
+        "recommended": 5.995742632442696e-10,
+        "seasonal": 6.153742668565812e-10,
+        "without_coalition": 5.608342677255757e-10,
+        "without_notices": 6.013533802929944e-10,
+        "without_priority": 5.246450456421279e-10,
+        "without_schedule": 3.166092757975539e-10,
+        "without_season": 9.500992116396592e-10
+      },
+      "maximum_prediction_error": 1.1102230246251565e-16,
+      "maximum_prior_error": 0.0,
+      "new_fits": 8,
+      "previous_cases": 3957,
+      "test_n": 4095,
+      "train_n": 1975
+    },
+    "committee_next": {
+      "gradients": {
+        "full": 7.848489189622916e-10,
+        "recommended": 6.035982217652636e-10,
+        "seasonal": 6.27006450401688e-10,
+        "without_coalition": 5.666118206747108e-10,
+        "without_notices": 6.048667918327776e-10,
+        "without_priority": 5.391037796094477e-10,
+        "without_schedule": 3.149903891593118e-10,
+        "without_season": 9.41432022575771e-10
+      },
+      "maximum_prediction_error": 1.1102230246251565e-16,
+      "maximum_prior_error": 0.0,
+      "new_fits": 8,
+      "previous_cases": 3957,
+      "test_n": 4095,
+      "train_n": 1975
+    },
+    "day30": {
+      "gradients": {
+        "full": 1.7294990346436966e-08,
+        "recommended": 1.637912676333026e-08,
+        "seasonal": 1.6673674231343534e-08,
+        "without_coalition": 1.4199629483303486e-08,
+        "without_notices": 1.515237293525217e-08,
+        "without_priority": 1.5246783058634437e-08,
+        "without_schedule": 1.7515412144655275e-08,
+        "without_season": 1.7057286397898462e-08
+      },
+      "maximum_prediction_error": 1.1102230246251565e-16,
+      "maximum_prior_error": 0.0,
+      "new_fits": 8,
+      "previous_cases": 27608,
+      "test_n": 28781,
+      "train_n": 9576
+    },
+    "first": {
+      "gradients": {
+        "full": 1.617827111426856e-10,
+        "recommended": 5.2799938900227605e-11,
+        "seasonal": 1.2508680896639035e-10,
+        "without_coalition": 4.151882678805896e-11,
+        "without_notices": 6.309772517844314e-11,
+        "without_priority": 7.4369926666637e-11,
+        "without_schedule": 4.11703295153526e-11,
+        "without_season": 7.149801302223924e-11
+      },
+      "maximum_prediction_error": 1.1102230246251565e-16,
+      "maximum_prior_error": 0.0,
+      "new_fits": 8,
+      "previous_cases": 1531,
+      "test_n": 1574,
+      "train_n": 1221
+    },
+    "floor": {
+      "gradients": {
+        "full": 3.846013112435911e-08,
+        "recommended": 2.532264396410054e-08,
+        "seasonal": 3.479688289856252e-08,
+        "without_coalition": 1.9157692736441248e-08,
+        "without_notices": 1.8237271419423505e-08,
+        "without_priority": 2.022702704042384e-08,
+        "without_schedule": 3.5585635678035416e-09,
+        "without_season": 2.6744536551583908e-08
+      },
+      "maximum_prediction_error": 1.1102230246251565e-16,
+      "maximum_prior_error": 0.0,
+      "new_fits": 8,
+      "previous_cases": 384,
+      "test_n": 390,
+      "train_n": 77
+    },
+    "intro": {
+      "gradients": {
+        "full": 2.227887749175865e-09,
+        "recommended": 2.1588331792523046e-09,
+        "seasonal": 2.244657859541352e-09,
+        "without_coalition": 2.178921964583161e-09,
+        "without_notices": 2.1588331791167793e-09,
+        "without_priority": 1.8875529292117525e-09,
+        "without_schedule": 2.2049589473878677e-09,
+        "without_season": 2.1427977741657464e-09
+      },
+      "maximum_prediction_error": 1.1102230246251565e-16,
+      "maximum_prior_error": 0.0,
+      "new_fits": 8,
+      "previous_cases": 29667,
+      "test_n": 30518,
+      "train_n": 10032
+    },
+    "intro_next": {
+      "gradients": {
+        "full": 1.1008912129345863e-08,
+        "recommended": 1.0739406253830117e-08,
+        "seasonal": 1.0984550675302573e-08,
+        "without_coalition": 1.0441852369954055e-08,
+        "without_notices": 1.0739406248842787e-08,
+        "without_priority": 9.977078986546026e-09,
+        "without_schedule": 1.152138547565705e-08,
+        "without_season": 1.0771484641953002e-08
+      },
+      "maximum_prediction_error": 1.1102230246251565e-16,
+      "maximum_prior_error": 0.0,
+      "new_fits": 8,
+      "previous_cases": 29575,
+      "test_n": 30426,
+      "train_n": 10013
+    },
+    "resolve": {
+      "gradients": {
+        "full": 1.4681640989861806e-08,
+        "recommended": 1.026587511957616e-08,
+        "seasonal": 1.3370569190460896e-08,
+        "without_coalition": 7.513429060644304e-09,
+        "without_notices": 8.94357775942772e-09,
+        "without_priority": 1.7745191586534286e-08,
+        "without_schedule": 3.8028415167092446e-09,
+        "without_season": 1.0959873538736318e-08
+      },
+      "maximum_prediction_error": 1.1102230246251565e-16,
+      "maximum_prior_error": 0.0,
+      "new_fits": 8,
+      "previous_cases": 39,
+      "test_n": 40,
+      "train_n": 62
+    },
+    "second": {
+      "gradients": {
+        "full": 2.4005031969502072e-08,
+        "recommended": 2.9430355036216783e-08,
+        "seasonal": 2.2991568086720444e-08,
+        "without_coalition": 1.1330208852080095e-08,
+        "without_notices": 8.481651183825248e-09,
+        "without_priority": 1.0459802280988594e-08,
+        "without_schedule": 1.618689485084041e-08,
+        "without_season": 1.8289123439340672e-08
+      },
+      "maximum_prediction_error": 1.1102230246251565e-16,
+      "maximum_prior_error": 0.0,
+      "new_fits": 8,
+      "previous_cases": 276,
+      "test_n": 278,
+      "train_n": 348
+    },
+    "short_committee": {
+      "gradients": {
+        "current": 1.6448578719614835e-08,
+        "full": 9.62338309764936e-08,
+        "hierarchy": 1.91934394010542e-08,
+        "recommended": 9.768781186986035e-08,
+        "seasonal": 9.855718062024357e-08,
+        "without_coalition": 8.711041114394663e-08,
+        "without_notices": 2.1595028282944684e-12,
+        "without_priority": 7.751673862868569e-08,
+        "without_schedule": 2.1077290948061204e-08,
+        "without_season": 9.371674025379119e-08
+      },
+      "maximum_prediction_error": 1.1102230246251565e-16,
+      "maximum_prior_error": 0.0,
+      "new_fits": 10,
+      "previous_cases": 0,
+      "test_n": 360,
+      "train_n": 1982
+    },
+    "short_intro": {
+      "gradients": {
+        "current": 6.31681579466763e-10,
+        "full": 1.1614644889574536e-09,
+        "hierarchy": 8.058014074789968e-10,
+        "recommended": 8.642456447759475e-10,
+        "seasonal": 1.145520525387255e-09,
+        "without_coalition": 9.747461523915493e-10,
+        "without_notices": 8.64245644044111e-10,
+        "without_priority": 7.063804711244983e-10,
+        "without_schedule": 8.711248793982166e-10,
+        "without_season": 8.873158746658134e-10
+      },
+      "maximum_prediction_error": 1.1102230246251565e-16,
+      "maximum_prior_error": 0.0,
+      "new_fits": 10,
+      "previous_cases": 0,
+      "test_n": 3572,
+      "train_n": 10283
+    }
+  },
+  "status": "reviewed_with_exceptions",
+  "summary_sha256": "af77c3e5a276e624ab25ad6e8786bf5027440ea9138ae56b06eb740f54c7be88",
+  "support_flags_checked": 494
+}

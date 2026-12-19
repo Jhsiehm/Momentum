@@ -1,0 +1,1381 @@
+{
+  "all_entry_errors": [],
+  "article_dates": {
+    "115": {
+      "articles": 143,
+      "creation_after_30_days": 74,
+      "creation_after_7_days": 77,
+      "error_redirects": 55,
+      "http_200": 154,
+      "http_302": 55,
+      "named_events": 83,
+      "no_matching_article": 11,
+      "no_schedule_header": 7,
+      "other_body_boundaries": 78,
+      "panels": 889,
+      "scheduled_issue_checks": 209
+    },
+    "116": {
+      "articles": 130,
+      "creation_after_30_days": 66,
+      "creation_after_7_days": 76,
+      "error_redirects": 57,
+      "http_200": 151,
+      "http_302": 57,
+      "named_events": 67,
+      "no_matching_article": 21,
+      "no_schedule_header": 10,
+      "other_body_boundaries": 51,
+      "panels": 568,
+      "scheduled_issue_checks": 208
+    },
+    "117": {
+      "articles": 121,
+      "creation_after_30_days": 63,
+      "creation_after_7_days": 67,
+      "error_redirects": 63,
+      "http_200": 146,
+      "http_302": 63,
+      "named_events": 83,
+      "no_matching_article": 25,
+      "no_schedule_header": 5,
+      "other_body_boundaries": 47,
+      "panels": 767,
+      "scheduled_issue_checks": 209
+    },
+    "118": {
+      "articles": 98,
+      "creation_after_30_days": 57,
+      "creation_after_7_days": 64,
+      "error_redirects": 77,
+      "http_200": 132,
+      "http_302": 77,
+      "named_events": 38,
+      "no_matching_article": 34,
+      "no_schedule_header": 6,
+      "other_body_boundaries": 37,
+      "panels": 330,
+      "scheduled_issue_checks": 209
+    },
+    "119": {
+      "articles": 129,
+      "creation_after_30_days": 27,
+      "creation_after_7_days": 40,
+      "error_redirects": 46,
+      "http_200": 152,
+      "http_302": 46,
+      "named_events": 85,
+      "no_matching_article": 23,
+      "no_schedule_header": 8,
+      "other_body_boundaries": 39,
+      "panels": 893,
+      "scheduled_issue_checks": 198
+    }
+  },
+  "distinct_named_bills": 1800,
+  "fits": 0,
+  "inputs": {
+    "entries.tsv": "4f06ecee62b6957d8553071552c471a7209c159726b72cf522e38b5ee60944b5",
+    "inventory": "9041361c9773bbf6b854d4ae9de8bd0d78d54e976953ab5bbb2ec2c8615053dd",
+    "manifest": "c285d5bf6a2a35cda79ed85ccf512fdc5124a901e82a342650691c7675a2c8f7",
+    "notices.tsv": "3e7a114e943d8cc4bc891050a0c38b8a719e7e99caffa86bf0554314324bd0ea",
+    "panels.tsv": "424feb24518b52cbbb49b2e4192d59639069ebb7e2ed1e794cdf7f7fa37e712e",
+    "sources.json": "d30332784bbe608c8aa7a2e4ef50df5651a1dafcb70b7a4da59a9c97702b7996"
+  },
+  "method": "two smallest SHA-256(event UTF-8) per Congress and notice kind, named events only",
+  "mixed_named_hearing_events": [
+    {
+      "both_parts": [],
+      "business_only": [
+        "s304-115",
+        "s343-115",
+        "s381-115",
+        "s607-115",
+        "s669-115"
+      ],
+      "event": "CREC-2017-03-27-pt1-PgE394#12",
+      "hearing_only": [],
+      "meeting": "2017-03-29",
+      "panel": "slia00"
+    },
+    {
+      "both_parts": [],
+      "business_only": [
+        "s458-115",
+        "s691-115"
+      ],
+      "event": "CREC-2017-05-08-pt1-PgE617-3#10",
+      "hearing_only": [
+        "s772-115",
+        "s825-115"
+      ],
+      "meeting": "2017-05-10",
+      "panel": "slia00"
+    },
+    {
+      "both_parts": [],
+      "business_only": [
+        "s1116-115",
+        "s458-115",
+        "s691-115"
+      ],
+      "event": "CREC-2017-05-15-pt1-PgE630-4#8",
+      "hearing_only": [],
+      "meeting": "2017-05-17",
+      "panel": "slia00"
+    },
+    {
+      "both_parts": [],
+      "business_only": [
+        "s1359-115",
+        "s1395-115",
+        "s1447-115",
+        "s810-115",
+        "s822-115"
+      ],
+      "event": "CREC-2017-07-10-pt1-PgE950#5",
+      "hearing_only": [],
+      "meeting": "2017-07-12",
+      "panel": "ssev00"
+    },
+    {
+      "both_parts": [],
+      "business_only": [
+        "s1928-115"
+      ],
+      "event": "CREC-2017-11-08-pt1-PgE1539-4#4",
+      "hearing_only": [],
+      "meeting": "2017-11-14",
+      "panel": "ssfr00"
+    },
+    {
+      "both_parts": [],
+      "business_only": [
+        "s1870-115"
+      ],
+      "event": "CREC-2017-12-04-pt1-PgE1649-2#7",
+      "hearing_only": [
+        "s1770-115",
+        "s664-115"
+      ],
+      "meeting": "2017-12-06",
+      "panel": "slia00"
+    },
+    {
+      "both_parts": [],
+      "business_only": [
+        "s1250-115",
+        "s2515-115"
+      ],
+      "event": "CREC-2018-03-19-pt1-PgE339#10",
+      "hearing_only": [],
+      "meeting": "2018-03-21",
+      "panel": "slia00"
+    },
+    {
+      "both_parts": [],
+      "business_only": [],
+      "event": "CREC-2018-03-19-pt1-PgE339#14",
+      "hearing_only": [
+        "s2539-115",
+        "s2560-115",
+        "s2563-115"
+      ],
+      "meeting": "2018-03-22",
+      "panel": "sseg00"
+    },
+    {
+      "both_parts": [],
+      "business_only": [
+        "s1400-115",
+        "s2804-115"
+      ],
+      "event": "CREC-2018-05-14-pt1-PgE639-2#9",
+      "hearing_only": [],
+      "meeting": "2018-05-16",
+      "panel": "slia00"
+    },
+    {
+      "both_parts": [],
+      "business_only": [
+        "hr597-115"
+      ],
+      "event": "CREC-2018-07-09-pt1-PgE981-2#6",
+      "hearing_only": [
+        "s2599-115"
+      ],
+      "meeting": "2018-07-11",
+      "panel": "slia00"
+    },
+    {
+      "both_parts": [],
+      "business_only": [
+        "s2154-115",
+        "s2599-115",
+        "s465-115"
+      ],
+      "event": "CREC-2018-09-24-pt1-PgE1283-3#10",
+      "hearing_only": [],
+      "meeting": "2018-09-26",
+      "panel": "slia00"
+    },
+    {
+      "both_parts": [],
+      "business_only": [
+        "hr5317-115",
+        "s664-115"
+      ],
+      "event": "CREC-2018-10-01-pt1-PgE1351-2#7",
+      "hearing_only": [],
+      "meeting": "2018-10-03",
+      "panel": "slia00"
+    },
+    {
+      "both_parts": [],
+      "business_only": [
+        "s1228-116",
+        "s1289-116",
+        "s1294-116",
+        "s737-116"
+      ],
+      "event": "CREC-2019-05-13-pt1-PgE581-2#6",
+      "hearing_only": [],
+      "meeting": "2019-05-15",
+      "panel": "sscm00"
+    },
+    {
+      "both_parts": [],
+      "business_only": [
+        "s1148-116",
+        "s1341-116",
+        "s1349-116",
+        "s1625-116",
+        "s1822-116",
+        "s1858-116",
+        "s2035-116",
+        "s2134-116",
+        "s496-116",
+        "s893-116"
+      ],
+      "event": "CREC-2019-07-22-pt1-PgE954-3#6",
+      "hearing_only": [],
+      "meeting": "2019-07-24",
+      "panel": "sscm00"
+    },
+    {
+      "both_parts": [],
+      "business_only": [
+        "s2159-116"
+      ],
+      "event": "CREC-2019-07-22-pt1-PgE954-3#9",
+      "hearing_only": [],
+      "meeting": "2019-07-24",
+      "panel": "slia00"
+    },
+    {
+      "both_parts": [],
+      "business_only": [
+        "s2877-116"
+      ],
+      "event": "CREC-2019-11-18-pt1-PgE1462-2#3",
+      "hearing_only": [],
+      "meeting": "2019-11-20",
+      "panel": "ssbk00"
+    },
+    {
+      "both_parts": [],
+      "business_only": [
+        "s227-116",
+        "s982-116"
+      ],
+      "event": "CREC-2019-11-18-pt1-PgE1462-2#11",
+      "hearing_only": [
+        "s1001-116",
+        "s2365-116"
+      ],
+      "meeting": "2019-11-20",
+      "panel": "slia00"
+    },
+    {
+      "both_parts": [],
+      "business_only": [
+        "hr5430-116"
+      ],
+      "event": "CREC-2020-01-08-pt1-PgE16#2",
+      "hearing_only": [],
+      "meeting": "2020-01-15",
+      "panel": "sscm00"
+    },
+    {
+      "both_parts": [],
+      "business_only": [
+        "hr5430-116"
+      ],
+      "event": "CREC-2020-01-13-pt1-PgE30-4#1",
+      "hearing_only": [],
+      "meeting": "2020-01-15",
+      "panel": "sscm00"
+    },
+    {
+      "both_parts": [],
+      "business_only": [],
+      "event": "CREC-2020-06-17-pt1-PgE543-2#6",
+      "hearing_only": [
+        "s3894-116"
+      ],
+      "meeting": "2020-06-24",
+      "panel": "ssaf00"
+    },
+    {
+      "both_parts": [],
+      "business_only": [],
+      "event": "CREC-2020-06-22-pt1-PgE559-2#2",
+      "hearing_only": [
+        "s3894-116"
+      ],
+      "meeting": "2020-06-24",
+      "panel": "ssaf00"
+    },
+    {
+      "both_parts": [],
+      "business_only": [
+        "s335-117",
+        "s413-117",
+        "s615-117"
+      ],
+      "event": "CREC-2021-03-22-pt1-PgE287-2#3",
+      "hearing_only": [],
+      "meeting": "2021-03-24",
+      "panel": "ssfr00"
+    },
+    {
+      "both_parts": [],
+      "business_only": [
+        "s421-117",
+        "s789-117"
+      ],
+      "event": "CREC-2021-03-22-pt1-PgE287-2#12",
+      "hearing_only": [],
+      "meeting": "2021-03-24",
+      "panel": "slia00"
+    },
+    {
+      "both_parts": [],
+      "business_only": [
+        "s1471-117"
+      ],
+      "event": "CREC-2021-05-24-pt1-PgE569-2#14",
+      "hearing_only": [
+        "s1402-117",
+        "s989-117"
+      ],
+      "meeting": "2021-05-26",
+      "panel": "slia00"
+    },
+    {
+      "both_parts": [],
+      "business_only": [],
+      "event": "CREC-2021-07-12-pt1-PgE751-2#8",
+      "hearing_only": [
+        "hr1688-117",
+        "s1797-117",
+        "s1895-117"
+      ],
+      "meeting": "2021-07-14",
+      "panel": "slia00"
+    },
+    {
+      "both_parts": [],
+      "business_only": [
+        "s1226-117",
+        "s2126-117",
+        "s2205-117",
+        "s233-117"
+      ],
+      "event": "CREC-2021-09-15-pt1-PgE979-2#9",
+      "hearing_only": [],
+      "meeting": "2021-09-22",
+      "panel": "ssev00"
+    },
+    {
+      "both_parts": [],
+      "business_only": [],
+      "event": "CREC-2021-10-18-pt1-PgE1103-2#13",
+      "hearing_only": [
+        "s1342-117",
+        "s1779-117",
+        "s1937-117",
+        "s1944-117",
+        "s2283-117",
+        "s2386-117",
+        "s2526-117",
+        "s2533-117",
+        "s2624-117",
+        "s2720-117",
+        "s2787-117",
+        "s2852-117",
+        "s2924-117"
+      ],
+      "meeting": "2021-10-20",
+      "panel": "ssva00"
+    },
+    {
+      "both_parts": [],
+      "business_only": [
+        "hr1688-117"
+      ],
+      "event": "CREC-2021-10-25-pt1-PgE1142-6#8",
+      "hearing_only": [],
+      "meeting": "2021-10-27",
+      "panel": "slia00"
+    },
+    {
+      "both_parts": [],
+      "business_only": [
+        "hr390-117",
+        "hr4660-117"
+      ],
+      "event": "CREC-2021-11-29-pt1-PgE1275-2#1",
+      "hearing_only": [],
+      "meeting": "2021-12-01",
+      "panel": "ssev00"
+    },
+    {
+      "both_parts": [],
+      "business_only": [
+        "hr1240-118",
+        "s2868-118",
+        "s3022-118",
+        "s616-118"
+      ],
+      "event": "CREC-2024-04-17-pt1-PgE365-4#1",
+      "hearing_only": [
+        "s2695-118",
+        "s465-118"
+      ],
+      "meeting": "2024-05-01",
+      "panel": "slia00"
+    },
+    {
+      "both_parts": [],
+      "business_only": [
+        "s1306-118"
+      ],
+      "event": "CREC-2024-06-17-pt1-PgE641-2#2",
+      "hearing_only": [],
+      "meeting": "2024-06-20",
+      "panel": "ssju00"
+    },
+    {
+      "both_parts": [],
+      "business_only": [
+        "s2695-118",
+        "s3857-118",
+        "s4442-118",
+        "s4505-118"
+      ],
+      "event": "CREC-2024-09-16-pt1-PgE901#4",
+      "hearing_only": [],
+      "meeting": "2024-09-18",
+      "panel": "slia00"
+    },
+    {
+      "both_parts": [],
+      "business_only": [
+        "s1070-119",
+        "s2126-119",
+        "s2245-119",
+        "s2357-119",
+        "s2563-119",
+        "s2666-119"
+      ],
+      "event": "CREC-2025-10-06-pt1-PgE937-2#2",
+      "hearing_only": [],
+      "meeting": "2025-10-08",
+      "panel": "sscm00"
+    },
+    {
+      "both_parts": [],
+      "business_only": [
+        "hr2302-119",
+        "hr2388-119",
+        "hr3620-119",
+        "hr681-119",
+        "s1513-119",
+        "s2098-119",
+        "s236-119",
+        "s2735-119"
+      ],
+      "event": "CREC-2026-05-18-pt1-PgE457-2#9",
+      "hearing_only": [],
+      "meeting": "2026-05-20",
+      "panel": "slia00"
+    },
+    {
+      "both_parts": [],
+      "business_only": [],
+      "event": "CREC-2026-07-15-pt1-PgE697-3#7",
+      "hearing_only": [
+        "s4276-119"
+      ],
+      "meeting": "2026-07-22",
+      "panel": "slia00"
+    },
+    {
+      "both_parts": [],
+      "business_only": [
+        "s5289-119"
+      ],
+      "event": "CREC-2026-11-11-pt1-PgE1200-2#2",
+      "hearing_only": [],
+      "meeting": "2026-11-17",
+      "panel": "ssju00"
+    }
+  ],
+  "named_pairs": 2570,
+  "panel_entries": 3447,
+  "pools": {
+    "115/hearing": 45,
+    "115/markup": 0,
+    "115/other": 38,
+    "116/hearing": 35,
+    "116/markup": 1,
+    "116/other": 31,
+    "117/hearing": 35,
+    "117/markup": 0,
+    "117/other": 48,
+    "118/hearing": 10,
+    "118/markup": 0,
+    "118/other": 28,
+    "119/hearing": 25,
+    "119/markup": 3,
+    "119/other": 57
+  },
+  "predictive_test": false,
+  "requested": 30,
+  "sample": [
+    {
+      "article": "https://www.govinfo.gov/content/pkg/CREC-2017-11-15/html/CREC-2017-11-15-pt1-PgE1577-4.htm",
+      "article_sha256": "150302944a42e05c7ef28cfdb3f2da3ea54d84d8803b2304a3db09fca6f0f1eb",
+      "available": "2017-11-16",
+      "both_parts": [],
+      "business_only": [],
+      "congress": 115,
+      "event": "CREC-2017-11-15-pt1-PgE1577-4#3",
+      "hearing_only": [],
+      "ids": [
+        "s1770-115",
+        "s664-115"
+      ],
+      "issue": "2017-11-15",
+      "kind": "hearing",
+      "lines": [
+        53,
+        63
+      ],
+      "meeting": "2017-12-06",
+      "mixed_agenda": false,
+      "normalized_text_sha256": "2c3f8050e457028701d69b9732b97366ef204472b2adbf0d6f267dea1c82445c",
+      "outside_inventory": [],
+      "package": "https://www.govinfo.gov/metadata/pkg/CREC-2017-11-15/mods.xml",
+      "package_sha256": "8283e8c89014ba702fcb2c0732ca1a37bcc6c65f149094ef7edec63c13d27911",
+      "panel": "slia00",
+      "rank_sha256": "0582b276cd3f8e98fca197b1c2da79df3e8d99e3c4e4d4c5cbb4178cb0f47978"
+    },
+    {
+      "article": "https://www.govinfo.gov/content/pkg/CREC-2018-02-05/html/CREC-2018-02-05-pt1-PgE137-2.htm",
+      "article_sha256": "d7df5565d4bdcd1dbf68d6160930834a1af0824321caac83b97e7eda9c247aa3",
+      "available": "2018-02-06",
+      "both_parts": [],
+      "business_only": [],
+      "congress": 115,
+      "event": "CREC-2018-02-05-pt1-PgE137-2#3",
+      "hearing_only": [],
+      "ids": [
+        "hr1107-115",
+        "hr1404-115",
+        "hr1547-115",
+        "hr2582-115",
+        "hr3392-115",
+        "hr995-115",
+        "s1046-115",
+        "s1219-115",
+        "s1222-115",
+        "s1481-115",
+        "s1665-115",
+        "s2062-115",
+        "s2206-115",
+        "s2218-115",
+        "s2249-115",
+        "s414-115",
+        "s441-115",
+        "s507-115",
+        "s612-115"
+      ],
+      "issue": "2018-02-05",
+      "kind": "hearing",
+      "lines": [
+        46,
+        92
+      ],
+      "meeting": "2018-02-07",
+      "mixed_agenda": false,
+      "normalized_text_sha256": "a0400951d2f2191ba03ee52d8230e9bf30fbd3f58d4f5f09cf22739bddefd525",
+      "outside_inventory": [],
+      "package": "https://www.govinfo.gov/metadata/pkg/CREC-2018-02-05/mods.xml",
+      "package_sha256": "d286d1431ff93d3ad6d92202691f1400623edc1e4a85d4ceb82531504d990297",
+      "panel": "sseg00",
+      "rank_sha256": "123f5eb4741358c05a433c9d42c48e4522e34d8b09970be543d42563077bc42d"
+    },
+    {
+      "article": "https://www.govinfo.gov/content/pkg/CREC-2018-06-20/html/CREC-2018-06-20-pt1-PgE879-2.htm",
+      "article_sha256": "fb7d843e437b74941e168b600e6a40184030c14576d3111ad39ce3436c0e7ce3",
+      "available": "2018-06-21",
+      "both_parts": [],
+      "business_only": [],
+      "congress": 115,
+      "event": "CREC-2018-06-20-pt1-PgE879-2#8",
+      "hearing_only": [],
+      "ids": [
+        "s1112-115",
+        "s3029-115",
+        "s3039-115",
+        "s808-115"
+      ],
+      "issue": "2018-06-20",
+      "kind": "other",
+      "lines": [
+        83,
+        109
+      ],
+      "meeting": "2018-06-26",
+      "mixed_agenda": false,
+      "normalized_text_sha256": "347632d40dde4bf270db248bf2449fd7b8feb02f01231118c2de35331136b1a9",
+      "outside_inventory": [],
+      "package": "https://www.govinfo.gov/metadata/pkg/CREC-2018-06-20/mods.xml",
+      "package_sha256": "b1cfcd5729a6ae2c8c2455062d5aae853de71c739c8ef820d642484531bece9c",
+      "panel": "sshr00",
+      "rank_sha256": "09889c0b6aa0ae48c65136cddcf84f1ab190a3d31ffed240483f3ac53847ef9e"
+    },
+    {
+      "article": "https://www.govinfo.gov/content/pkg/CREC-2017-06-19/html/CREC-2017-06-19-pt1-PgE843-2.htm",
+      "article_sha256": "acec6c5209a37d1b13d1e54b25b782eb1ff28acf80b36ba65ac949f6d40de1fc",
+      "available": "2017-06-20",
+      "both_parts": [],
+      "business_only": [],
+      "congress": 115,
+      "event": "CREC-2017-06-19-pt1-PgE843-2#21",
+      "hearing_only": [],
+      "ids": [
+        "s1311-115",
+        "s1312-115"
+      ],
+      "issue": "2017-06-19",
+      "kind": "other",
+      "lines": [
+        159,
+        167
+      ],
+      "meeting": "2017-06-22",
+      "mixed_agenda": false,
+      "normalized_text_sha256": "9e42572e89ea0100748613e35c6fd4b21664b8a75942c69576cba3e52e9b558b",
+      "outside_inventory": [],
+      "package": "https://www.govinfo.gov/metadata/pkg/CREC-2017-06-19/mods.xml",
+      "package_sha256": "9ceabe875b0348f348d4a4b9435d5dcac811ccc8afaa60c08a450b8248bc7318",
+      "panel": "ssju00",
+      "rank_sha256": "09e5cad97dd533756af490b72d48a10b37b43f2f9fa62efc384fd670cc62164a"
+    },
+    {
+      "article": "https://www.govinfo.gov/content/pkg/CREC-2020-02-24/html/CREC-2020-02-24-pt1-PgE199-2.htm",
+      "article_sha256": "d6a5bf0cc7a9ca395b09eb148b2a94bbe2b0b404fa21f2ca0d50800fda10d73a",
+      "available": "2020-02-25",
+      "both_parts": [],
+      "business_only": [],
+      "congress": 116,
+      "event": "CREC-2020-02-24-pt1-PgE199-2#9",
+      "hearing_only": [],
+      "ids": [
+        "s2610-116",
+        "s2891-116"
+      ],
+      "issue": "2020-02-24",
+      "kind": "hearing",
+      "lines": [
+        87,
+        94
+      ],
+      "meeting": "2020-03-04",
+      "mixed_agenda": false,
+      "normalized_text_sha256": "becd8232868dc9ab99c1cdcbd24c3cc638f8d556fcc55b47174b79ad7e760e19",
+      "outside_inventory": [],
+      "package": "https://www.govinfo.gov/metadata/pkg/CREC-2020-02-24/mods.xml",
+      "package_sha256": "5bb3309932557bbdafd0de59611ea3cf158fd0df3a790d13ee56809a3101693c",
+      "panel": "slia00",
+      "rank_sha256": "00b8e2c6cbae0a46da4b01e09192f0656e30b3ba802f78476ff7a3bd35f555ff"
+    },
+    {
+      "article": "https://www.govinfo.gov/content/pkg/CREC-2019-07-22/html/CREC-2019-07-22-pt1-PgE954-3.htm",
+      "article_sha256": "be222e676f0e99e62f105ca4c3a4bf3479439f65741a8d53df496540eddb4c6b",
+      "available": "2019-07-23",
+      "both_parts": [],
+      "business_only": [
+        "s2159-116"
+      ],
+      "congress": 116,
+      "event": "CREC-2019-07-22-pt1-PgE954-3#9",
+      "hearing_only": [],
+      "ids": [
+        "s2159-116"
+      ],
+      "issue": "2019-07-22",
+      "kind": "hearing",
+      "lines": [
+        188,
+        196
+      ],
+      "meeting": "2019-07-24",
+      "mixed_agenda": true,
+      "normalized_text_sha256": "59b8126d50a2f42a0186a8fcfe7cde89ffdc0a2e1ed9f3d3a3bde3af4e40a507",
+      "outside_inventory": [],
+      "package": "https://www.govinfo.gov/metadata/pkg/CREC-2019-07-22/mods.xml",
+      "package_sha256": "14c3295d624bb444fedde117fbde20b9f834359f084ade285175e2647ab8c82c",
+      "panel": "slia00",
+      "rank_sha256": "06274c9fe6114499dbf46c606fb8caf1e73852e547c93a7fc7dceb3b682a963f"
+    },
+    {
+      "article": "https://www.govinfo.gov/content/pkg/CREC-2020-01-08/html/CREC-2020-01-08-pt1-PgE16.htm",
+      "article_sha256": "5a94d85ad493b47ce28fe99db9ca9cc7e867bb809d0309b6307cb63ab800617b",
+      "available": "2020-01-09",
+      "both_parts": [],
+      "business_only": [],
+      "congress": 116,
+      "event": "CREC-2020-01-08-pt1-PgE16#1",
+      "hearing_only": [],
+      "ids": [
+        "hr5430-116"
+      ],
+      "issue": "2020-01-08",
+      "kind": "markup",
+      "lines": [
+        35,
+        42
+      ],
+      "meeting": "2020-01-14",
+      "mixed_agenda": false,
+      "normalized_text_sha256": "240153badd2e01ac4c9ff175e363b953093aecd369e331c2ee8b3a55666e3cb8",
+      "outside_inventory": [],
+      "package": "https://www.govinfo.gov/metadata/pkg/CREC-2020-01-08/mods.xml",
+      "package_sha256": "b87b91885964f4276a2eabe0ccf38e1718487751c069d6ffa939070481155464",
+      "panel": "ssbu00",
+      "rank_sha256": "0fa0c0b603051921d71a461fab7e497a1e438e7c05ac32d0e16686cbb3d2a837"
+    },
+    {
+      "article": "https://www.govinfo.gov/content/pkg/CREC-2020-05-18/html/CREC-2020-05-18-pt1-PgE461-2.htm",
+      "article_sha256": "e3789a1450ddbbb058bc80dba7ff22a761677c189bd08b645cb6f9a95f683b93",
+      "available": "2020-05-19",
+      "both_parts": [],
+      "business_only": [],
+      "congress": 116,
+      "event": "CREC-2020-05-18-pt1-PgE461-2#7",
+      "hearing_only": [],
+      "ids": [
+        "s685-116"
+      ],
+      "issue": "2020-05-18",
+      "kind": "other",
+      "lines": [
+        102,
+        112
+      ],
+      "meeting": "2020-05-21",
+      "mixed_agenda": false,
+      "normalized_text_sha256": "1d1bf10cbf2f1c1c77e7d92c996113f6833275ce908e44c9b49eb07aeb52e5b7",
+      "outside_inventory": [],
+      "package": "https://www.govinfo.gov/metadata/pkg/CREC-2020-05-18/mods.xml",
+      "package_sha256": "41cfd74011be63b7327b172dd57fa83158d2d082181f48a054280d3cceeea2bd",
+      "panel": "ssju00",
+      "rank_sha256": "011a13d83906739482006f1ef052c6839e3d263880893086c8d86d5a5755b135"
+    },
+    {
+      "article": "https://www.govinfo.gov/content/pkg/CREC-2019-05-13/html/CREC-2019-05-13-pt1-PgE581-2.htm",
+      "article_sha256": "ecf240073e8b676142550e43c16fdffa08825c50e3c4e52201e6c1950851b3d5",
+      "available": "2019-05-14",
+      "both_parts": [],
+      "business_only": [],
+      "congress": 116,
+      "event": "CREC-2019-05-13-pt1-PgE581-2#3",
+      "hearing_only": [],
+      "ids": [
+        "hr1079-116",
+        "hr1590-116",
+        "hr1608-116",
+        "hr1654-116",
+        "hr540-116",
+        "hr828-116",
+        "hr829-116",
+        "hr995-116",
+        "s1196-116",
+        "s1275-116",
+        "s347-116",
+        "s411-116",
+        "s580-116"
+      ],
+      "issue": "2019-05-13",
+      "kind": "other",
+      "lines": [
+        47,
+        107
+      ],
+      "meeting": "2019-05-15",
+      "mixed_agenda": false,
+      "normalized_text_sha256": "358a51d172103f10bb3d6403cbb7845c8242d52862cdf7a39d5617fea6688bab",
+      "outside_inventory": [],
+      "package": "https://www.govinfo.gov/metadata/pkg/CREC-2019-05-13/mods.xml",
+      "package_sha256": "ef1de05edc2dae53cbb51fa79a8099ce1c804ad37c6f8d6bf4bfd8eb10f79854",
+      "panel": "ssga00",
+      "rank_sha256": "0ae34e161b43e62653a12462aa26e8cab7b8690bfe9163c527401f8acbaa4a2d"
+    },
+    {
+      "article": "https://www.govinfo.gov/content/pkg/CREC-2021-04-26/html/CREC-2021-04-26-pt1-PgE456.htm",
+      "article_sha256": "b8ae38414adba2d1b44a8c19b06836c61dcc6b524db5e1574e367e0bfda1aace",
+      "available": "2021-04-27",
+      "both_parts": [],
+      "business_only": [],
+      "congress": 117,
+      "event": "CREC-2021-04-26-pt1-PgE456#18",
+      "hearing_only": [],
+      "ids": [
+        "s1031-117",
+        "s1039-117",
+        "s1071-117",
+        "s1093-117",
+        "s1095-117",
+        "s1096-117",
+        "s1188-117",
+        "s189-117",
+        "s219-117",
+        "s437-117",
+        "s444-117",
+        "s454-117",
+        "s458-117",
+        "s565-117",
+        "s657-117",
+        "s731-117",
+        "s810-117",
+        "s89-117",
+        "s894-117",
+        "s927-117",
+        "s952-117",
+        "s976-117"
+      ],
+      "issue": "2021-04-26",
+      "kind": "hearing",
+      "lines": [
+        192,
+        286
+      ],
+      "meeting": "2021-04-28",
+      "mixed_agenda": false,
+      "normalized_text_sha256": "dd13b32e7cd16742bc5ba28f14c1ab1333ab8b20effa61e2f070ee7a53536be9",
+      "outside_inventory": [],
+      "package": "https://www.govinfo.gov/metadata/pkg/CREC-2021-04-26/mods.xml",
+      "package_sha256": "dfd84c40460687a15b8c1b99e957f27f57cb8b2182046936833535d1920fb1b9",
+      "panel": "ssva00",
+      "rank_sha256": "0f012623334f1783283c0e8eefedf02e551372606da87cd469b7026bd35a7cf5"
+    },
+    {
+      "article": "https://www.govinfo.gov/content/pkg/CREC-2021-09-15/html/CREC-2021-09-15-pt1-PgE979-2.htm",
+      "article_sha256": "4b048fdf9d0680a942a1a10768a6398544d0fd0cec8e1f6006b30576a0db1d7f",
+      "available": "2021-09-16",
+      "both_parts": [],
+      "business_only": [
+        "s1226-117",
+        "s2126-117",
+        "s2205-117",
+        "s233-117"
+      ],
+      "congress": 117,
+      "event": "CREC-2021-09-15-pt1-PgE979-2#9",
+      "hearing_only": [],
+      "ids": [
+        "s1226-117",
+        "s2126-117",
+        "s2205-117",
+        "s233-117"
+      ],
+      "issue": "2021-09-15",
+      "kind": "hearing",
+      "lines": [
+        92,
+        118
+      ],
+      "meeting": "2021-09-22",
+      "mixed_agenda": true,
+      "normalized_text_sha256": "e5573f9dfd1d90df692f3e6196acc5bf043a02673ce0fd60277acb628062262d",
+      "outside_inventory": [],
+      "package": "https://www.govinfo.gov/metadata/pkg/CREC-2021-09-15/mods.xml",
+      "package_sha256": "c2270971dacc1c483972ec2b780ee838d9338e9b1c40e286bbd118959dcb5d79",
+      "panel": "ssev00",
+      "rank_sha256": "1c093a94e87189848775ab0d81f0a32d907e25b922ebac45fde3342025feb1b2"
+    },
+    {
+      "article": "https://www.govinfo.gov/content/pkg/CREC-2021-07-12/html/CREC-2021-07-12-pt1-PgE751-2.htm",
+      "article_sha256": "462d615d35c6c9e75e1b5597d47e0a677dfbe85d2b26c99e3728bd11e05b4770",
+      "available": "2021-07-13",
+      "both_parts": [],
+      "business_only": [],
+      "congress": 117,
+      "event": "CREC-2021-07-12-pt1-PgE751-2#1",
+      "hearing_only": [],
+      "ids": [
+        "hr367-117",
+        "hr408-117",
+        "hr473-117",
+        "hr539-117",
+        "hr772-117",
+        "s1009-117",
+        "s1324-117",
+        "s1917-117",
+        "s1941-117",
+        "s2123-117",
+        "s2150-117",
+        "s2201-117",
+        "s2293-117",
+        "s533-117",
+        "s629-117"
+      ],
+      "issue": "2021-07-12",
+      "kind": "other",
+      "lines": [
+        36,
+        87
+      ],
+      "meeting": "2021-07-14",
+      "mixed_agenda": false,
+      "normalized_text_sha256": "6a1353d0b8fc7a7cab3883b23352890e64b73a183efff4ad53eaf769408ddafa",
+      "outside_inventory": [],
+      "package": "https://www.govinfo.gov/metadata/pkg/CREC-2021-07-12/mods.xml",
+      "package_sha256": "72e020e1b7e06154314c57c5d644d0386d4335372518b194048400aea9c2a400",
+      "panel": "ssga00",
+      "rank_sha256": "008a30a5686c4ff721f82d5d292c8ba57e4aa9d4b72302119976918eb47849db"
+    },
+    {
+      "article": "https://www.govinfo.gov/content/pkg/CREC-2021-05-24/html/CREC-2021-05-24-pt1-PgE569-2.htm",
+      "article_sha256": "1cd96578240363f5a5cdb22461c0aa4ae2e6cf9099ebf5cd13a0336c8cc65854",
+      "available": "2021-05-25",
+      "both_parts": [],
+      "business_only": [],
+      "congress": 117,
+      "event": "CREC-2021-05-24-pt1-PgE569-2#22",
+      "hearing_only": [],
+      "ids": [
+        "s1014-117",
+        "s312-117",
+        "s601-117"
+      ],
+      "issue": "2021-05-24",
+      "kind": "other",
+      "lines": [
+        243,
+        261
+      ],
+      "meeting": "2021-05-27",
+      "mixed_agenda": false,
+      "normalized_text_sha256": "39766b876927c7efaeb6d8a3b8578a4126b7f4a381e84916a29bfa4ab7f95153",
+      "outside_inventory": [],
+      "package": "https://www.govinfo.gov/metadata/pkg/CREC-2021-05-24/mods.xml",
+      "package_sha256": "2478fb0511e2b75521cf2ac7b3009b92ccf2fa6a7339b11090c14f72b19ed14b",
+      "panel": "ssju00",
+      "rank_sha256": "053ff02a2afbd8d8608b4cc658a348e2f22ed7654eff8484e3498f7809ef4ef1"
+    },
+    {
+      "article": "https://www.govinfo.gov/content/pkg/CREC-2024-06-05/html/CREC-2024-06-05-pt1-PgE594-7.htm",
+      "article_sha256": "460403a72f0c2203588f704ce50f56fc466e56f2d4d6e349c1ff4e09a2d8e42d",
+      "available": "2024-06-06",
+      "both_parts": [],
+      "business_only": [],
+      "congress": 118,
+      "event": "CREC-2024-06-05-pt1-PgE594-7#17",
+      "hearing_only": [],
+      "ids": [
+        "s2908-118",
+        "s3263-118",
+        "s4000-118",
+        "s4442-118"
+      ],
+      "issue": "2024-06-05",
+      "kind": "hearing",
+      "lines": [
+        209,
+        221
+      ],
+      "meeting": "2024-06-12",
+      "mixed_agenda": false,
+      "normalized_text_sha256": "8855598a3ddf04d444ca9def3eaf1f7515c6d3dc9887651043b1d3d93e3425e1",
+      "outside_inventory": [],
+      "package": "https://www.govinfo.gov/metadata/pkg/CREC-2024-06-05/mods.xml",
+      "package_sha256": "38aa04a694b3250c7b07f3c8f6e434f37a17fb38b080ae7d932a5ef02a3d3f36",
+      "panel": "slia00",
+      "rank_sha256": "16ce920fe21315a499d7a8f76e9432dd4ee9b932d9cec1f59e184a802ef0992d"
+    },
+    {
+      "article": "https://www.govinfo.gov/content/pkg/CREC-2023-10-16/html/CREC-2023-10-16-pt1-PgE978.htm",
+      "article_sha256": "fb1fb7257d30743944c6730e7feded1418877282b5ad3e5a286dd10a8ac0f03a",
+      "available": "2023-10-17",
+      "both_parts": [],
+      "business_only": [],
+      "congress": 118,
+      "event": "CREC-2023-10-16-pt1-PgE978#16",
+      "hearing_only": [],
+      "ids": [
+        "hr3324-118",
+        "s1348-118",
+        "s1719-118",
+        "s175-118",
+        "s1764-118",
+        "s1889-118",
+        "s2132-118",
+        "s2151-118",
+        "s2581-118",
+        "s2615-118",
+        "s2855-118",
+        "s2867-118",
+        "s2991-118",
+        "s3033-118",
+        "s3036-118"
+      ],
+      "issue": "2023-10-16",
+      "kind": "hearing",
+      "lines": [
+        158,
+        209
+      ],
+      "meeting": "2023-10-25",
+      "mixed_agenda": false,
+      "normalized_text_sha256": "f64ef026d02a18be90720a9e6af91d129264310c3bd913c50b2c9b80ae28563f",
+      "outside_inventory": [],
+      "package": "https://www.govinfo.gov/metadata/pkg/CREC-2023-10-16/mods.xml",
+      "package_sha256": "59a62ad09d971ea096a3d80701870639f009d35cd797712b8e9db9f5c1010fd3",
+      "panel": "sseg00",
+      "rank_sha256": "16f48f36cc01f6bf6c4b4009b8029c5a78b9e55cb46c6ab2b1423cdcb67eaafb"
+    },
+    {
+      "article": "https://www.govinfo.gov/content/pkg/CREC-2023-10-18/html/CREC-2023-10-18-pt1-PgE992-6.htm",
+      "article_sha256": "38027ab67d6231da618c7b1a2635267a097015369abfde8c56ae36c6c4685685",
+      "available": "2023-10-19",
+      "both_parts": [],
+      "business_only": [],
+      "congress": 118,
+      "event": "CREC-2023-10-18-pt1-PgE992-6#10",
+      "hearing_only": [],
+      "ids": [
+        "s1258-118",
+        "s2087-118",
+        "s2150-118",
+        "s2414-118",
+        "s2685-118",
+        "s2866-118"
+      ],
+      "issue": "2023-10-18",
+      "kind": "other",
+      "lines": [
+        103,
+        126
+      ],
+      "meeting": "2023-10-25",
+      "mixed_agenda": false,
+      "normalized_text_sha256": "3fc3cefacb06b8e26ad05ad2492adc960f0a6c64b96fe3c0c46acdeb6646772e",
+      "outside_inventory": [],
+      "package": "https://www.govinfo.gov/metadata/pkg/CREC-2023-10-18/mods.xml",
+      "package_sha256": "daf60b9663bc07d46f8d874574999ae1bbb2e4742b84918d8fe1ce7c96d6062f",
+      "panel": "ssga00",
+      "rank_sha256": "05701eb467bfdfd4d8a0b7f4012e6d564cca2f75ccf30f91cdaf54ce364494de"
+    },
+    {
+      "article": "https://www.govinfo.gov/content/pkg/CREC-2024-09-16/html/CREC-2024-09-16-pt1-PgE901.htm",
+      "article_sha256": "1c8c0e96bed00189980352cda726d76772ad21deada7f26f4e083ecede5de38b",
+      "available": "2024-09-17",
+      "both_parts": [],
+      "business_only": [],
+      "congress": 118,
+      "event": "CREC-2024-09-16-pt1-PgE901#13",
+      "hearing_only": [],
+      "ids": [
+        "s1306-118",
+        "s2082-118",
+        "s2140-118",
+        "s2220-118",
+        "s4713-118"
+      ],
+      "issue": "2024-09-16",
+      "kind": "other",
+      "lines": [
+        300,
+        330
+      ],
+      "meeting": "2024-09-19",
+      "mixed_agenda": false,
+      "normalized_text_sha256": "d816f6565cf144c99ebf83da1b420dbe1983523a6444e48b18ac8180c850fe8c",
+      "outside_inventory": [],
+      "package": "https://www.govinfo.gov/metadata/pkg/CREC-2024-09-16/mods.xml",
+      "package_sha256": "8aefc043e4080d92e676950e465f602ed665ca03dd8e7ca83375b3c9cc853fc7",
+      "panel": "ssju00",
+      "rank_sha256": "0a3aee85e3866dbdd7ece2decbf8df8b60254220655b0bab5c920a2ffd176d4b"
+    },
+    {
+      "article": "https://www.govinfo.gov/content/pkg/CREC-2026-03-04/html/CREC-2026-03-04-pt1-PgE189-4.htm",
+      "article_sha256": "26dca6029bb73f930b0ae40f1ae94f3a8bcb203529418a1484c334f449665bd5",
+      "available": "2026-03-05",
+      "both_parts": [],
+      "business_only": [],
+      "congress": 119,
+      "event": "CREC-2026-03-04-pt1-PgE189-4#5",
+      "hearing_only": [],
+      "ids": [
+        "s953-119"
+      ],
+      "issue": "2026-03-04",
+      "kind": "hearing",
+      "lines": [
+        63,
+        72
+      ],
+      "meeting": "2026-03-11",
+      "mixed_agenda": false,
+      "normalized_text_sha256": "c9d5bb6b7830aee5aa85be8f5f878129d4bd8ada70edaf5748175b7489d8b80a",
+      "outside_inventory": [],
+      "package": "https://www.govinfo.gov/metadata/pkg/CREC-2026-03-04/mods.xml",
+      "package_sha256": "990a39de1045aae56b4d453be94247efdf2f00e1f044b40d437a6752d601a622",
+      "panel": "slia00",
+      "rank_sha256": "0afef9249cdc5bcc1b81d574e21dde3f3ba008bdb7c965cd814290c62257d8c7"
+    },
+    {
+      "article": "https://www.govinfo.gov/content/pkg/CREC-2026-04-27/html/CREC-2026-04-27-pt1-PgE377-2.htm",
+      "article_sha256": "0a0fa9cab329ae62a7783faad66e13804259698536323f2ef3a8e01413e364a4",
+      "available": "2026-04-28",
+      "both_parts": [],
+      "business_only": [],
+      "congress": 119,
+      "event": "CREC-2026-04-27-pt1-PgE377-2#9",
+      "hearing_only": [],
+      "ids": [
+        "s1127-119",
+        "s3000-119",
+        "s3098-119",
+        "s3170-119",
+        "s3286-119",
+        "s3311-119",
+        "s3395-119",
+        "s3591-119",
+        "s3647-119",
+        "s3653-119",
+        "s3706-119",
+        "s3726-119",
+        "s3988-119",
+        "s3992-119",
+        "s3993-119",
+        "s3999-119",
+        "s4043-119",
+        "s4108-119",
+        "s4140-119",
+        "s4197-119",
+        "s4220-119",
+        "s749-119"
+      ],
+      "issue": "2026-04-27",
+      "kind": "hearing",
+      "lines": [
+        79,
+        174
+      ],
+      "meeting": "2026-04-29",
+      "mixed_agenda": false,
+      "normalized_text_sha256": "d9b09b8d9a893950e97a8c5b8b8ea62bdf4822f32e4b2319cad5b1fcc65b1933",
+      "outside_inventory": [],
+      "package": "https://www.govinfo.gov/metadata/pkg/CREC-2026-04-27/mods.xml",
+      "package_sha256": "9ac1124da52d5ad1ba289a0c6fcffd878337e64dcb0de0e6448edc386e0898a3",
+      "panel": "ssva00",
+      "rank_sha256": "0c8050bf74f45b33b63c26c15c0a2c72360e293704726ec31941b235a5d55cb4"
+    },
+    {
+      "article": "https://www.govinfo.gov/content/pkg/CREC-2025-07-14/html/CREC-2025-07-14-pt1-PgE668.htm",
+      "article_sha256": "a50d73fd96f50455a79059a313aa247013488e7cf27f0c3403ad174015c7cef8",
+      "available": "2025-07-15",
+      "both_parts": [],
+      "business_only": [],
+      "congress": 119,
+      "event": "CREC-2025-07-14-pt1-PgE668#11",
+      "hearing_only": [],
+      "ids": [
+        "hr3944-119"
+      ],
+      "issue": "2025-07-14",
+      "kind": "markup",
+      "lines": [
+        149,
+        155
+      ],
+      "meeting": "2025-07-17",
+      "mixed_agenda": false,
+      "normalized_text_sha256": "b682a7591a5864a1f2689cabfb4a50d1cc14246b732ed6a9efa4cc84665e5008",
+      "outside_inventory": [],
+      "package": "https://www.govinfo.gov/metadata/pkg/CREC-2025-07-14/mods.xml",
+      "package_sha256": "08f6ffb9359eec6246d081aa9acf21ff11c98e24c0e01c1f8208886689b310d5",
+      "panel": "ssap00",
+      "rank_sha256": "10815fd9fc6e2efdd2b3cace97ffe2a430684504e1486814ad58daff21bbe8bc"
+    },
+    {
+      "article": "https://www.govinfo.gov/content/pkg/CREC-2026-07-29/html/CREC-2026-07-29-pt1-PgE751-2.htm",
+      "article_sha256": "45ade984cb1a91d5ce84b5e293283bc32906a551e91063aa6616fb5d9e4678d2",
+      "available": "2026-07-30",
+      "both_parts": [],
+      "business_only": [],
+      "congress": 119,
+      "event": "CREC-2026-07-29-pt1-PgE751-2#6",
+      "hearing_only": [],
+      "ids": [
+        "s1748-119",
+        "s4199-119",
+        "s4407-119",
+        "s5171-119",
+        "s737-119"
+      ],
+      "issue": "2026-07-29",
+      "kind": "markup",
+      "lines": [
+        65,
+        81
+      ],
+      "meeting": "2026-08-05",
+      "mixed_agenda": false,
+      "normalized_text_sha256": "5570b68154d1b960e8642501e6e77f69dc48d20482701dae1fce8f19be61a6b6",
+      "outside_inventory": [],
+      "package": "https://www.govinfo.gov/metadata/pkg/CREC-2026-07-29/mods.xml",
+      "package_sha256": "7b266ca8ec0870c4803f5971c06614b4bf6dd9dc065f8de1c965a325e917963c",
+      "panel": "sscm00",
+      "rank_sha256": "3ffc86d8b7c08b0e65f93f611aea047c279b21c9b722870efcde5fe9590ec16e"
+    },
+    {
+      "article": "https://www.govinfo.gov/content/pkg/CREC-2026-09-28/html/CREC-2026-09-28-pt1-PgE994.htm",
+      "article_sha256": "5b94e61da064b32befa1141a4abca3d4caaefc134e76124308c15989ac6e975c",
+      "available": "2026-09-29",
+      "both_parts": [],
+      "business_only": [],
+      "congress": 119,
+      "event": "CREC-2026-09-28-pt1-PgE994#2",
+      "hearing_only": [],
+      "ids": [
+        "hr1729-119",
+        "hr2306-119",
+        "hr2317-119",
+        "hr249-119",
+        "hr2709-119",
+        "hr331-119",
+        "hr3638-119",
+        "hr5729-119",
+        "hr677-119",
+        "hr7257-119",
+        "hr7618-119",
+        "s1005-119",
+        "s1088-119",
+        "s1195-119",
+        "s1254-119",
+        "s1341-119",
+        "s1342-119",
+        "s1349-119",
+        "s1476-119",
+        "s1568-119",
+        "s1737-119",
+        "s1777-119",
+        "s1870-119",
+        "s2570-119",
+        "s2970-119",
+        "s3371-119",
+        "s3499-119",
+        "s3524-119",
+        "s3526-119",
+        "s3542-119",
+        "s365-119",
+        "s3695-119",
+        "s3737-119",
+        "s3785-119",
+        "s3925-119",
+        "s4005-119",
+        "s4023-119",
+        "s4103-119",
+        "s4116-119",
+        "s4166-119",
+        "s4200-119",
+        "s4252-119",
+        "s4312-119",
+        "s4351-119",
+        "s4406-119",
+        "s4595-119",
+        "s462-119",
+        "s465-119",
+        "s4846-119",
+        "s4870-119",
+        "s5352-119",
+        "s5359-119",
+        "s5360-119",
+        "s5374-119",
+        "s5402-119",
+        "s730-119",
+        "s764-119",
+        "s791-119",
+        "s888-119",
+        "s945-119"
+      ],
+      "issue": "2026-09-28",
+      "kind": "other",
+      "lines": [
+        50,
+        234
+      ],
+      "meeting": "2026-09-30",
+      "mixed_agenda": false,
+      "normalized_text_sha256": "16f028b118f55ae58ff81dde891d7bc7508a58aef749a1937b51a6946cb03d12",
+      "outside_inventory": [],
+      "package": "https://www.govinfo.gov/metadata/pkg/CREC-2026-09-28/mods.xml",
+      "package_sha256": "f869bcad791d3446b413c56ad1aae7033e55f5de98abf6c02e99518625c135bf",
+      "panel": "sseg00",
+      "rank_sha256": "047f2a7c3d9876240b131200f2b04b619a8608aced473166ad2107b32623ad5f"
+    },
+    {
+      "article": "https://www.govinfo.gov/content/pkg/CREC-2026-02-02/html/CREC-2026-02-02-pt1-PgE91-2.htm",
+      "article_sha256": "1991d29a01b2815f408f961f7fc580267e0ecea94341c81778e60315fd9d8b42",
+      "available": "2026-02-03",
+      "both_parts": [],
+      "business_only": [],
+      "congress": 119,
+      "event": "CREC-2026-02-02-pt1-PgE91-2#13",
+      "hearing_only": [],
+      "ids": [
+        "hr6719-119",
+        "s1809-119",
+        "s2544-119",
+        "s3023-119",
+        "s3394-119",
+        "s3397-119",
+        "s3398-119"
+      ],
+      "issue": "2026-02-02",
+      "kind": "other",
+      "lines": [
+        179,
+        208
+      ],
+      "meeting": "2026-02-05",
+      "mixed_agenda": false,
+      "normalized_text_sha256": "78322b94d94405c04d1edc24cd65d0cc55ad144dbcc46e5cd1386b8c8a94298c",
+      "outside_inventory": [],
+      "package": "https://www.govinfo.gov/metadata/pkg/CREC-2026-02-02/mods.xml",
+      "package_sha256": "cdf327010cdba978b6eb19cd093a88df753ee7657a760aa847211ffedbb917f1",
+      "panel": "ssju00",
+      "rank_sha256": "09f8a2a1795bc3d6b630bc7f145e14618174b19c40de309153ef8b01ff1adadb"
+    }
+  ],
+  "sample_errors": {},
+  "sampled": 23,
+  "script_sha256": "196595e7fbaaacec8428c9cfb863869bd6e5bb5a4653086e93c65dc8a82b2c4a"
+}

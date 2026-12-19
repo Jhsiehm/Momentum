@@ -1,0 +1,1581 @@
+[
+  {
+    "stage": "Introduced",
+    "bill": "H.R. 221",
+    "bill_id": "hr221-119",
+    "title": "Abolish the ATF Act",
+    "introduced": "2025-01-07",
+    "stage_date": "2025-01-07",
+    "evidence": "Introduced in House",
+    "evidence_code": "1000",
+    "evidence_source": "Library of Congress",
+    "latest_date": "2025-01-07",
+    "latest_action": "Referred to the House Committee on the Judiciary.",
+    "house_passed": null,
+    "senate_passed": null,
+    "committees": "House Judiciary Committee",
+    "committee_roles": [
+      {
+        "name": "House Judiciary Committee",
+        "code": "hsju00",
+        "roles": [
+          "Referred To"
+        ]
+      }
+    ],
+    "policy": "Government Operations and Politics",
+    "topic": "Executive agency funding and structure",
+    "subjects": [
+      "Department of Justice",
+      "Executive agency funding and structure"
+    ],
+    "readout": "Judiciary referral only.",
+    "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/221",
+    "actions_url": "https://www.congress.gov/bill/119th-congress/house-bill/221/all-actions",
+    "xml_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr221.xml",
+    "xml_sha256": "8a84f2327f413623b4a31b42006eea9b127ee86cb4be34586a1034855124c358",
+    "api_match": true,
+    "api_records": [
+      "latest.json"
+    ]
+  },
+  {
+    "stage": "Introduced",
+    "bill": "H.R. 237",
+    "bill_id": "hr237-119",
+    "title": "Paws Off Act of 2025",
+    "introduced": "2025-01-07",
+    "stage_date": "2025-01-07",
+    "evidence": "Introduced in House",
+    "evidence_code": "1000",
+    "evidence_source": "Library of Congress",
+    "latest_date": "2025-01-07",
+    "latest_action": "Referred to the House Committee on Energy and Commerce.",
+    "house_passed": null,
+    "senate_passed": null,
+    "committees": "House Energy and Commerce Committee",
+    "committee_roles": [
+      {
+        "name": "House Energy and Commerce Committee",
+        "code": "hsif00",
+        "roles": [
+          "Referred To"
+        ]
+      }
+    ],
+    "policy": "Health",
+    "topic": "Food supply, safety, and labeling",
+    "subjects": [
+      "Administrative law and regulatory procedures",
+      "Animal protection and human-animal relationships",
+      "Department of Health and Human Services",
+      "Food supply, safety, and labeling"
+    ],
+    "readout": "Energy and Commerce referral only.",
+    "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/237",
+    "actions_url": "https://www.congress.gov/bill/119th-congress/house-bill/237/all-actions",
+    "xml_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr237.xml",
+    "xml_sha256": "c5e39a93a28216fb2de028a486ccf5d57bfbba0c4f317ca08564f2c78b42b461",
+    "api_match": true,
+    "api_records": [
+      "latest.json"
+    ]
+  },
+  {
+    "stage": "Introduced",
+    "bill": "H.R. 233",
+    "bill_id": "hr233-119",
+    "title": "HELP PETS Act",
+    "introduced": "2025-01-07",
+    "stage_date": "2025-01-07",
+    "evidence": "Introduced in House",
+    "evidence_code": "1000",
+    "evidence_source": "Library of Congress",
+    "latest_date": "2025-01-07",
+    "latest_action": "Referred to the House Committee on Education and Workforce.",
+    "house_passed": null,
+    "senate_passed": null,
+    "committees": "House Education and Workforce Committee",
+    "committee_roles": [
+      {
+        "name": "House Education and Workforce Committee",
+        "code": "hsed00",
+        "roles": [
+          "Referred To"
+        ]
+      }
+    ],
+    "policy": "Education",
+    "topic": "Research ethics",
+    "subjects": [
+      "Animal protection and human-animal relationships",
+      "Education programs funding",
+      "Higher education",
+      "Research and development",
+      "Research ethics"
+    ],
+    "readout": "Education and Workforce referral only.",
+    "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/233",
+    "actions_url": "https://www.congress.gov/bill/119th-congress/house-bill/233/all-actions",
+    "xml_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr233.xml",
+    "xml_sha256": "39ea2b4c8a41f2cf54e30be78836896e615ade092c7f94c000311dc00bafcb34",
+    "api_match": true,
+    "api_records": [
+      "latest.json"
+    ]
+  },
+  {
+    "stage": "Introduced",
+    "bill": "H.R. 214",
+    "bill_id": "hr214-119",
+    "title": "District of Columbia Legislative Home Rule Act",
+    "introduced": "2025-01-06",
+    "stage_date": "2025-01-06",
+    "evidence": "Introduced in House",
+    "evidence_code": "1000",
+    "evidence_source": "Library of Congress",
+    "latest_date": "2025-01-06",
+    "latest_action": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committee on Rules, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "house_passed": null,
+    "senate_passed": null,
+    "committees": "House Rules Committee • House Oversight and Government Reform Committee",
+    "committee_roles": [
+      {
+        "name": "House Rules Committee",
+        "code": "hsru00",
+        "roles": [
+          "Referred To"
+        ]
+      },
+      {
+        "name": "House Oversight and Government Reform Committee",
+        "code": "hsgo00",
+        "roles": [
+          "Referred To"
+        ]
+      }
+    ],
+    "policy": "Government Operations and Politics",
+    "topic": "District of Columbia",
+    "subjects": [
+      "Congressional oversight",
+      "District of Columbia",
+      "Intergovernmental relations",
+      "Legislative rules and procedure",
+      "State and local government operations"
+    ],
+    "readout": "Two referrals. No committee work recorded.",
+    "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/214",
+    "actions_url": "https://www.congress.gov/bill/119th-congress/house-bill/214/all-actions",
+    "xml_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr214.xml",
+    "xml_sha256": "5b8517b25799490bbb86c903ce4d962b1f9874b03d70b4c648b104569f179ce7",
+    "api_match": true,
+    "api_records": [
+      "latest.json"
+    ]
+  },
+  {
+    "stage": "Introduced",
+    "bill": "H.R. 10179",
+    "bill_id": "hr10179-119",
+    "title": "Reserve Organization of America Charter Amendments Act of 2026",
+    "introduced": "2026-08-27",
+    "stage_date": "2026-08-27",
+    "evidence": "Introduced in House",
+    "evidence_code": "1000",
+    "evidence_source": "Library of Congress",
+    "latest_date": "2026-08-27",
+    "latest_action": "Referred to the House Committee on the Judiciary.",
+    "house_passed": null,
+    "senate_passed": null,
+    "committees": "House Judiciary Committee",
+    "committee_roles": [
+      {
+        "name": "House Judiciary Committee",
+        "code": "hsju00",
+        "roles": [
+          "Referred To"
+        ]
+      }
+    ],
+    "policy": "Government Operations and Politics",
+    "topic": "Federally chartered organizations",
+    "subjects": [
+      "Federally chartered organizations",
+      "Military personnel and dependents",
+      "National Guard and reserves"
+    ],
+    "readout": "Judiciary referral only.",
+    "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/10179",
+    "actions_url": "https://www.congress.gov/bill/119th-congress/house-bill/10179/all-actions",
+    "xml_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10179.xml",
+    "xml_sha256": "e7314deca775a16c4377d8a92f32e9d2cfb222e72dc99e412f1b7b7991beb533",
+    "api_match": true,
+    "api_records": [
+      "exchanges.json"
+    ]
+  },
+  {
+    "stage": "Committee consideration",
+    "bill": "H.R. 177",
+    "bill_id": "hr177-119",
+    "title": "Yosemite National Park Equal Access and Fairness Act",
+    "introduced": "2025-01-03",
+    "stage_date": "2026-09-16",
+    "evidence": "Subcommittee Hearings Held",
+    "evidence_code": null,
+    "evidence_source": "House committee actions",
+    "latest_date": "2026-09-16",
+    "latest_action": "Subcommittee Hearings Held",
+    "house_passed": null,
+    "senate_passed": null,
+    "committees": "House Natural Resources Committee",
+    "committee_roles": [
+      {
+        "name": "House Natural Resources Committee",
+        "code": "hsii00",
+        "roles": [
+          "Referred To"
+        ]
+      }
+    ],
+    "policy": "Public Lands and Natural Resources",
+    "topic": "Parks, recreation areas, trails",
+    "subjects": [
+      "California",
+      "Congressional oversight",
+      "Fires",
+      "Forests, forestry, trees",
+      "Lakes and rivers",
+      "Land use and conservation",
+      "Outdoor recreation",
+      "Parks, recreation areas, trails"
+    ],
+    "readout": "A subcommittee held a hearing.",
+    "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/177",
+    "actions_url": "https://www.congress.gov/bill/119th-congress/house-bill/177/all-actions",
+    "xml_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr177.xml",
+    "xml_sha256": "583ae2462dafc1ca04dbf75a872ec0dbd25438fd0ceffb4444f4e0487c3dd228",
+    "api_match": true,
+    "api_records": [
+      "latest.json"
+    ]
+  },
+  {
+    "stage": "Committee consideration",
+    "bill": "H.R. 184",
+    "bill_id": "hr184-119",
+    "title": "Action Versus No Action Act",
+    "introduced": "2025-01-03",
+    "stage_date": "2026-09-15",
+    "evidence": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 21 - 17.",
+    "evidence_code": null,
+    "evidence_source": "House committee actions",
+    "latest_date": "2026-09-15",
+    "latest_action": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 21 - 17.",
+    "house_passed": null,
+    "senate_passed": null,
+    "committees": "House Natural Resources Committee • House Agriculture Committee",
+    "committee_roles": [
+      {
+        "name": "House Natural Resources Committee",
+        "code": "hsii00",
+        "roles": [
+          "Markup By",
+          "Referred To"
+        ]
+      },
+      {
+        "name": "House Agriculture Committee",
+        "code": "hsag00",
+        "roles": [
+          "Referred To"
+        ]
+      }
+    ],
+    "policy": "Public Lands and Natural Resources",
+    "topic": "Forests, forestry, trees",
+    "subjects": [
+      "Environmental assessment, monitoring, research",
+      "Forests, forestry, trees",
+      "Wildlife conservation and habitat protection"
+    ],
+    "readout": "The committee ordered a substitute reported, 21–17.",
+    "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/184",
+    "actions_url": "https://www.congress.gov/bill/119th-congress/house-bill/184/all-actions",
+    "xml_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr184.xml",
+    "xml_sha256": "a90dc93de8aa546850f13f8c92807149f29c58ac3da9845a4882c96ef6f06a18",
+    "api_match": true,
+    "api_records": [
+      "latest.json"
+    ]
+  },
+  {
+    "stage": "Committee consideration",
+    "bill": "H.R. 210",
+    "bill_id": "hr210-119",
+    "title": "Dental Care for Veterans Act",
+    "introduced": "2025-01-06",
+    "stage_date": "2026-05-20",
+    "evidence": "Committee Hearings Held",
+    "evidence_code": null,
+    "evidence_source": "House committee actions",
+    "latest_date": "2026-05-20",
+    "latest_action": "Committee Hearings Held",
+    "house_passed": null,
+    "senate_passed": null,
+    "committees": "House Veterans' Affairs Committee",
+    "committee_roles": [
+      {
+        "name": "House Veterans' Affairs Committee",
+        "code": "hsvr00",
+        "roles": [
+          "Hearings By (full committee)",
+          "Referred To"
+        ]
+      }
+    ],
+    "policy": "Armed Forces and National Security",
+    "topic": "Dental care",
+    "subjects": [
+      "Dental care",
+      "Health care coverage and access",
+      "Health technology, devices, supplies",
+      "Veterans' medical care"
+    ],
+    "readout": "Veterans’ Affairs held hearings in March and May.",
+    "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/210",
+    "actions_url": "https://www.congress.gov/bill/119th-congress/house-bill/210/all-actions",
+    "xml_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr210.xml",
+    "xml_sha256": "7db207c95b409e3640ccdd21e9f6d3427e4e85078bb0704f3cde5a4b9576dcf6",
+    "api_match": true,
+    "api_records": [
+      "latest.json"
+    ]
+  },
+  {
+    "stage": "Committee consideration",
+    "bill": "S. 1555",
+    "bill_id": "s1555-119",
+    "title": "Made in America Manufacturing Finance Act of 2025",
+    "introduced": "2025-05-01",
+    "stage_date": "2026-05-13",
+    "evidence": "Committee on Small Business and Entrepreneurship. Hearings held.",
+    "evidence_code": null,
+    "evidence_source": "Senate",
+    "latest_date": "2026-05-13",
+    "latest_action": "Committee on Small Business and Entrepreneurship. Hearings held.",
+    "house_passed": null,
+    "senate_passed": null,
+    "committees": "Senate Small Business and Entrepreneurship Committee",
+    "committee_roles": [
+      {
+        "name": "Senate Small Business and Entrepreneurship Committee",
+        "code": "sssb00",
+        "roles": [
+          "Hearings By (full committee)",
+          "Reported By",
+          "Markup By",
+          "Referred To"
+        ]
+      }
+    ],
+    "policy": "Commerce",
+    "topic": "Manufacturing",
+    "subjects": [
+      "Government lending and loan guarantees",
+      "Manufacturing",
+      "Small business"
+    ],
+    "readout": "Further hearings followed a committee report.",
+    "congress_url": "https://www.congress.gov/bill/119th-congress/senate-bill/1555",
+    "actions_url": "https://www.congress.gov/bill/119th-congress/senate-bill/1555/all-actions",
+    "xml_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1555.xml",
+    "xml_sha256": "78c6fed5e4c5d341ab014725e5624eec2b695dea279d6f4724435fce29355e06",
+    "api_match": true,
+    "api_records": [
+      "updated.json"
+    ]
+  },
+  {
+    "stage": "Committee consideration",
+    "bill": "S. 2252",
+    "bill_id": "s2252-119",
+    "title": "Saving Lives and Taxpayer Dollars Act",
+    "introduced": "2025-07-10",
+    "stage_date": "2026-07-27",
+    "evidence": "Committee on Foreign Relations. Reported by Senator Risch with an amendment in the nature of a substitute. Without written report.",
+    "evidence_code": null,
+    "evidence_source": "Senate",
+    "latest_date": "2026-07-27",
+    "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 497.",
+    "house_passed": null,
+    "senate_passed": null,
+    "committees": "Senate Foreign Relations Committee",
+    "committee_roles": [
+      {
+        "name": "Senate Foreign Relations Committee",
+        "code": "ssfr00",
+        "roles": [
+          "Reported By",
+          "Markup By",
+          "Referred To"
+        ]
+      }
+    ],
+    "policy": "International Affairs",
+    "topic": "Food assistance and relief",
+    "subjects": [
+      "Congressional oversight",
+      "Food assistance and relief",
+      "Food supply, safety, and labeling",
+      "Foreign aid and international relief"
+    ],
+    "readout": "The Senate put the reported bill on its calendar.",
+    "congress_url": "https://www.congress.gov/bill/119th-congress/senate-bill/2252",
+    "actions_url": "https://www.congress.gov/bill/119th-congress/senate-bill/2252/all-actions",
+    "xml_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2252.xml",
+    "xml_sha256": "d4046df8b96f00e857cd7ab6b4f77e28c3dd7a27b1e1c02362126d8edd8bf441",
+    "api_match": true,
+    "api_records": [
+      "updated.json"
+    ]
+  },
+  {
+    "stage": "Floor consideration",
+    "bill": "H.R. 11236",
+    "bill_id": "hr11236-119",
+    "title": "Banning Congressional, Presidential and Judicial Stock Trading Act",
+    "introduced": "2026-12-04",
+    "stage_date": "2026-12-09",
+    "evidence": "Failed of passage/not agreed to in House On motion to suspend the rules and pass the bill Failed by the Yeas and Nays: (2/3 required): 242 - 177, 1 Present (Roll no. 345).",
+    "evidence_code": "9000",
+    "evidence_source": "Library of Congress",
+    "latest_date": "2026-12-09",
+    "latest_action": "On motion to suspend the rules and pass the bill Failed by the Yeas and Nays: (2/3 required): 242 - 177, 1 Present (Roll no. 345).",
+    "house_passed": null,
+    "senate_passed": null,
+    "committees": "House Judiciary Committee • House Committee on House Administration • House Oversight and Government Reform Committee",
+    "committee_roles": [
+      {
+        "name": "House Judiciary Committee",
+        "code": "hsju00",
+        "roles": [
+          "Referred To"
+        ]
+      },
+      {
+        "name": "House Committee on House Administration",
+        "code": "hsha00",
+        "roles": [
+          "Referred To"
+        ]
+      },
+      {
+        "name": "House Oversight and Government Reform Committee",
+        "code": "hsgo00",
+        "roles": [
+          "Referred To"
+        ]
+      }
+    ],
+    "policy": "Government Operations and Politics",
+    "topic": "Securities",
+    "subjects": [
+      "Advanced technology and technological innovations",
+      "Civil actions and liability",
+      "Commodities markets",
+      "Computers and information technology",
+      "Currency",
+      "Digital media",
+      "Family relationships",
+      "Federal appellate courts",
+      "Federal district courts",
+      "Federal officials",
+      "Financial services and investments",
+      "Government ethics and transparency, public corruption",
+      "Government information and archives",
+      "Judges",
+      "Members of Congress",
+      "Presidents and presidential powers, Vice Presidents",
+      "Securities",
+      "Supreme Court"
+    ],
+    "readout": "The House vote was 242–177, short of the two-thirds required.",
+    "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/11236",
+    "actions_url": "https://www.congress.gov/bill/119th-congress/house-bill/11236/all-actions",
+    "xml_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11236.xml",
+    "xml_sha256": "1fa608d6d65c896df2a56ca20f0b095cffaacad6d1e85c6a749bf32cd860ada6",
+    "api_match": true,
+    "api_records": [
+      "hr11236.json"
+    ]
+  },
+  {
+    "stage": "Floor consideration",
+    "bill": "H.R. 1329",
+    "bill_id": "hr1329-119",
+    "title": "Smithsonian American Women’s History Museum Act",
+    "introduced": "2025-02-13",
+    "stage_date": "2026-05-21",
+    "evidence": "Failed of passage/not agreed to in House On passage Failed by the Yeas and Nays: 204 - 216 (Roll no. 188).",
+    "evidence_code": "9000",
+    "evidence_source": "Library of Congress",
+    "latest_date": "2026-05-21",
+    "latest_action": "Motion to reconsider laid on the table Agreed to without objection.",
+    "house_passed": null,
+    "senate_passed": null,
+    "committees": "House Committee on House Administration • House Natural Resources Committee",
+    "committee_roles": [
+      {
+        "name": "House Committee on House Administration",
+        "code": "hsha00",
+        "roles": [
+          "Unknown",
+          "Reported By",
+          "Markup By",
+          "Referred To"
+        ]
+      },
+      {
+        "name": "House Natural Resources Committee",
+        "code": "hsii00",
+        "roles": [
+          "Discharged From",
+          "Referred To"
+        ]
+      }
+    ],
+    "policy": "Arts, Culture, Religion",
+    "topic": "Smithsonian Institution",
+    "subjects": [
+      "Congressional oversight",
+      "Government buildings, facilities, and property",
+      "Museums, exhibitions, cultural centers",
+      "Smithsonian Institution",
+      "U.S. history"
+    ],
+    "readout": "The House rejected passage, 204–216.",
+    "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/1329",
+    "actions_url": "https://www.congress.gov/bill/119th-congress/house-bill/1329/all-actions",
+    "xml_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1329.xml",
+    "xml_sha256": "af44856d79f424a9fec46bbc4ace46730e31098154c29fb064c98e5d6c5d4503",
+    "api_match": true,
+    "api_records": [
+      "hr1329.json"
+    ]
+  },
+  {
+    "stage": "Floor consideration",
+    "bill": "H.R. 2312",
+    "bill_id": "hr2312-119",
+    "title": "Tipped Employee Protection Act",
+    "introduced": "2025-03-24",
+    "stage_date": "2026-01-13",
+    "evidence": "POSTPONED PROCEEDINGS - Pursuant to clause 1(c) of rule XIX, the Chair announced that further proceedings on H.R. 2312 is postponed.",
+    "evidence_code": "H8D000",
+    "evidence_source": "House floor actions",
+    "latest_date": "2026-01-13",
+    "latest_action": "POSTPONED PROCEEDINGS - Pursuant to clause 1(c) of rule XIX, the Chair announced that further proceedings on H.R. 2312 is postponed.",
+    "house_passed": null,
+    "senate_passed": null,
+    "committees": "House Education and Workforce Committee",
+    "committee_roles": [
+      {
+        "name": "House Education and Workforce Committee",
+        "code": "hsed00",
+        "roles": [
+          "Unknown",
+          "Reported By",
+          "Markup By",
+          "Referred To"
+        ]
+      }
+    ],
+    "policy": "Labor and Employment",
+    "topic": "Wages and earnings",
+    "subjects": [
+      "Labor standards",
+      "Wages and earnings"
+    ],
+    "readout": "The House postponed further proceedings after a recommittal vote.",
+    "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/2312",
+    "actions_url": "https://www.congress.gov/bill/119th-congress/house-bill/2312/all-actions",
+    "xml_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2312.xml",
+    "xml_sha256": "6a447c2bf8266a08b609a3c02a2b87bb388fc542db0691201158c929d6cd9c6c",
+    "api_match": true,
+    "api_records": [
+      "hr2312.json"
+    ]
+  },
+  {
+    "stage": "Floor consideration",
+    "bill": "H.R. 2270",
+    "bill_id": "hr2270-119",
+    "title": "Empowering Employer Child and Elder Care Solutions Act",
+    "introduced": "2025-03-21",
+    "stage_date": "2026-01-13",
+    "evidence": "POSTPONED PROCEEDINGS - Pursuant to clause 1(c) of rule XIX, the Chair announced that further proceedings on H.R. 2270 is postponed.",
+    "evidence_code": "H8D000",
+    "evidence_source": "House floor actions",
+    "latest_date": "2026-01-13",
+    "latest_action": "POSTPONED PROCEEDINGS - Pursuant to clause 1(c) of rule XIX, the Chair announced that further proceedings on H.R. 2270 is postponed.",
+    "house_passed": null,
+    "senate_passed": null,
+    "committees": "House Education and Workforce Committee",
+    "committee_roles": [
+      {
+        "name": "House Education and Workforce Committee",
+        "code": "hsed00",
+        "roles": [
+          "Unknown",
+          "Reported By",
+          "Markup By",
+          "Referred To"
+        ]
+      }
+    ],
+    "policy": "Labor and Employment",
+    "topic": "Child care and development",
+    "subjects": [
+      "Child care and development",
+      "Family services",
+      "Labor standards",
+      "Wages and earnings"
+    ],
+    "readout": "The House postponed further proceedings after a recommittal vote.",
+    "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/2270",
+    "actions_url": "https://www.congress.gov/bill/119th-congress/house-bill/2270/all-actions",
+    "xml_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2270.xml",
+    "xml_sha256": "c1efcb65a354eb973e2a9422a6184180acc4e1e927f346115bfd378c5bd4971c",
+    "api_match": true,
+    "api_records": [
+      "deferred.json"
+    ]
+  },
+  {
+    "stage": "Floor consideration",
+    "bill": "H.R. 8872",
+    "bill_id": "hr8872-119",
+    "title": "Preventing Waste, Fraud, and Abuse in TANF Act",
+    "introduced": "2026-05-19",
+    "stage_date": "2026-06-03",
+    "evidence": "POSTPONED PROCEEDINGS - Pursuant to clause 1(c) of rule XIX, the Chair announced further proceedings on H.R. 8872 is postponed.",
+    "evidence_code": "H8D000",
+    "evidence_source": "House floor actions",
+    "latest_date": "2026-06-03",
+    "latest_action": "POSTPONED PROCEEDINGS - Pursuant to clause 1(c) of rule XIX, the Chair announced further proceedings on H.R. 8872 is postponed.",
+    "house_passed": null,
+    "senate_passed": null,
+    "committees": "House Ways and Means Committee",
+    "committee_roles": [
+      {
+        "name": "House Ways and Means Committee",
+        "code": "hswm00",
+        "roles": [
+          "Reported By",
+          "Markup By",
+          "Referred To"
+        ]
+      }
+    ],
+    "policy": "Social Welfare",
+    "topic": "Poverty and welfare assistance",
+    "subjects": [
+      "Congressional oversight",
+      "Government information and archives",
+      "Intergovernmental relations",
+      "Poverty and welfare assistance",
+      "State and local finance",
+      "State and local government operations"
+    ],
+    "readout": "The House debated the bill and postponed further proceedings.",
+    "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/8872",
+    "actions_url": "https://www.congress.gov/bill/119th-congress/house-bill/8872/all-actions",
+    "xml_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8872.xml",
+    "xml_sha256": "230d22de1355cebe5353a908c0f711fbf1be8678039d46a6cf938323989e6992",
+    "api_match": true,
+    "api_records": [
+      "updated.json"
+    ]
+  },
+  {
+    "stage": "Passed one chamber",
+    "bill": "H.R. 7008",
+    "bill_id": "hr7008-119",
+    "title": "Stop Insider Trading Act",
+    "introduced": "2026-01-12",
+    "stage_date": "2026-07-22",
+    "evidence": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 232 - 198 (Roll no. 280).",
+    "evidence_code": "8000",
+    "evidence_source": "Library of Congress",
+    "latest_date": "2026-09-30",
+    "latest_action": "Cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 53 - 47. Record Vote Number: 253.",
+    "house_passed": "2026-07-22",
+    "senate_passed": null,
+    "committees": "House Committee on House Administration",
+    "committee_roles": [
+      {
+        "name": "House Committee on House Administration",
+        "code": "hsha00",
+        "roles": [
+          "Unknown",
+          "Reported By",
+          "Markup By",
+          "Referred To"
+        ]
+      }
+    ],
+    "policy": "Congress",
+    "topic": "Securities",
+    "subjects": [
+      "Family relationships",
+      "Financial services and investments",
+      "Government ethics and transparency, public corruption",
+      "Government information and archives",
+      "Members of Congress",
+      "Securities"
+    ],
+    "readout": "The House passed it. Senate cloture on proceeding failed, 53–47.",
+    "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/7008",
+    "actions_url": "https://www.congress.gov/bill/119th-congress/house-bill/7008/all-actions",
+    "xml_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7008.xml",
+    "xml_sha256": "c0d78b06d4dca9af0717297ad4577c3b027714bb43ce236ad02c2e044b03405b",
+    "api_match": true,
+    "api_records": [
+      "updated.json"
+    ]
+  },
+  {
+    "stage": "Passed one chamber",
+    "bill": "S. 855",
+    "bill_id": "s855-119",
+    "title": "Royalty Transparency Act",
+    "introduced": "2025-03-05",
+    "stage_date": "2026-12-16",
+    "evidence": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.",
+    "evidence_code": "17000",
+    "evidence_source": "Library of Congress",
+    "latest_date": "2026-12-16",
+    "latest_action": "Held at the desk.",
+    "house_passed": null,
+    "senate_passed": "2026-12-16",
+    "committees": "Senate Homeland Security and Governmental Affairs Committee",
+    "committee_roles": [
+      {
+        "name": "Senate Homeland Security and Governmental Affairs Committee",
+        "code": "ssga00",
+        "roles": [
+          "Reported By",
+          "Markup By",
+          "Referred To"
+        ]
+      }
+    ],
+    "policy": "Government Operations and Politics",
+    "topic": "Intellectual property",
+    "subjects": [
+      "Congressional oversight",
+      "Government employee pay, benefits, personnel management",
+      "Government ethics and transparency, public corruption",
+      "Government information and archives",
+      "Intellectual property",
+      "Public contracts and procurement"
+    ],
+    "readout": "The Senate passed an amended bill. The House held it at the desk.",
+    "congress_url": "https://www.congress.gov/bill/119th-congress/senate-bill/855",
+    "actions_url": "https://www.congress.gov/bill/119th-congress/senate-bill/855/all-actions",
+    "xml_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s855.xml",
+    "xml_sha256": "342ed5ca75d7bfac663e89914de6179dc86c4bc7ded4a683d713522edeb34396",
+    "api_match": true,
+    "api_records": [
+      "updated.json"
+    ]
+  },
+  {
+    "stage": "Passed one chamber",
+    "bill": "H.R. 1665",
+    "bill_id": "hr1665-119",
+    "title": "DIGITAL Applications Act",
+    "introduced": "2025-02-27",
+    "stage_date": "2026-03-16",
+    "evidence": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H2511-2512)",
+    "evidence_code": "8000",
+    "evidence_source": "Library of Congress",
+    "latest_date": "2026-12-09",
+    "latest_action": "Committee on Energy and Natural Resources. Hearings held.",
+    "house_passed": "2026-03-16",
+    "senate_passed": null,
+    "committees": "Senate Energy and Natural Resources Committee • House Agriculture Committee • House Natural Resources Committee • House Energy and Commerce Committee",
+    "committee_roles": [
+      {
+        "name": "Senate Energy and Natural Resources Committee",
+        "code": "sseg00",
+        "roles": [
+          "Hearings By (full committee)",
+          "Referred To"
+        ]
+      },
+      {
+        "name": "House Agriculture Committee",
+        "code": "hsag00",
+        "roles": [
+          "Discharged From",
+          "Referred To"
+        ]
+      },
+      {
+        "name": "House Natural Resources Committee",
+        "code": "hsii00",
+        "roles": [
+          "Reported By",
+          "Markup By",
+          "Referred To"
+        ]
+      },
+      {
+        "name": "House Energy and Commerce Committee",
+        "code": "hsif00",
+        "roles": [
+          "Reported By",
+          "Markup By",
+          "Referred To"
+        ]
+      }
+    ],
+    "policy": "Science, Technology, Communications",
+    "topic": "Telephone and wireless communication",
+    "subjects": [
+      "Government buildings, facilities, and property",
+      "Government information and archives",
+      "Internet, web applications, social media",
+      "Land use and conservation",
+      "Telephone and wireless communication"
+    ],
+    "readout": "The House passed it. A Senate committee held hearings.",
+    "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/1665",
+    "actions_url": "https://www.congress.gov/bill/119th-congress/house-bill/1665/all-actions",
+    "xml_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1665.xml",
+    "xml_sha256": "6179ee102b08b2320e055442cb7970075fc2909dd0d427f06d7c82a13ec76b48",
+    "api_match": true,
+    "api_records": [
+      "updated.json"
+    ]
+  },
+  {
+    "stage": "Passed one chamber",
+    "bill": "H.R. 7257",
+    "bill_id": "hr7257-119",
+    "title": "SECURE Grid Act",
+    "introduced": "2026-01-27",
+    "stage_date": "2026-06-29",
+    "evidence": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H4296)",
+    "evidence_code": "8000",
+    "evidence_source": "Library of Congress",
+    "latest_date": "2026-12-03",
+    "latest_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 768.",
+    "house_passed": "2026-06-29",
+    "senate_passed": null,
+    "committees": "Senate Energy and Natural Resources Committee • House Energy and Commerce Committee",
+    "committee_roles": [
+      {
+        "name": "Senate Energy and Natural Resources Committee",
+        "code": "sseg00",
+        "roles": [
+          "Reported By",
+          "Markup By",
+          "Referred To"
+        ]
+      },
+      {
+        "name": "House Energy and Commerce Committee",
+        "code": "hsif00",
+        "roles": [
+          "Reported By",
+          "Referred To"
+        ]
+      }
+    ],
+    "policy": "Energy",
+    "topic": "Electric power generation and transmission",
+    "subjects": [
+      "Computer security and identity theft",
+      "Computers and information technology",
+      "Electric power generation and transmission",
+      "Public utilities and utility rates",
+      "State and local government operations",
+      "Supply chain"
+    ],
+    "readout": "The House passed it. The Senate placed it on its calendar.",
+    "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/7257",
+    "actions_url": "https://www.congress.gov/bill/119th-congress/house-bill/7257/all-actions",
+    "xml_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7257.xml",
+    "xml_sha256": "55dea26faa1d905d70cdbf6cc4fde33653c84639d28711e5102fef5adf69ae4f",
+    "api_match": true,
+    "api_records": [
+      "updated.json"
+    ]
+  },
+  {
+    "stage": "Passed one chamber",
+    "bill": "S. 4600",
+    "bill_id": "s4600-119",
+    "title": "South China Sea Strategy Act of 2026",
+    "introduced": "2026-05-20",
+    "stage_date": "2026-12-01",
+    "evidence": "Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote.",
+    "evidence_code": "17000",
+    "evidence_source": "Library of Congress",
+    "latest_date": "2026-12-02",
+    "latest_action": "Held at the desk.",
+    "house_passed": null,
+    "senate_passed": "2026-12-01",
+    "committees": "Senate Foreign Relations Committee",
+    "committee_roles": [
+      {
+        "name": "Senate Foreign Relations Committee",
+        "code": "ssfr00",
+        "roles": [
+          "Reported By",
+          "Markup By",
+          "Referred To"
+        ]
+      }
+    ],
+    "policy": "International Affairs",
+    "topic": "Military operations and strategy",
+    "subjects": [
+      "Asia",
+      "Brunei",
+      "China",
+      "Diplomacy, foreign officials, Americans abroad",
+      "Indonesia",
+      "Malaysia",
+      "Military operations and strategy",
+      "Navigation, waterways, harbors",
+      "Pacific Ocean",
+      "Philippines",
+      "Taiwan",
+      "Vietnam"
+    ],
+    "readout": "The Senate passed an amended bill. The House held it at the desk.",
+    "congress_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4600",
+    "actions_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4600/all-actions",
+    "xml_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4600.xml",
+    "xml_sha256": "bd631cc512aba2394b264d1a468afb783b687ca94b3769766f2707efeee56d55",
+    "api_match": true,
+    "api_records": [
+      "updated.json"
+    ]
+  },
+  {
+    "stage": "Passed second chamber",
+    "bill": "H.R. 197",
+    "bill_id": "hr197-119",
+    "title": "Lake Winnibigoshish Land Exchange Act of 2025",
+    "introduced": "2025-01-03",
+    "stage_date": "2026-12-17",
+    "evidence": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+    "evidence_code": "17000",
+    "evidence_source": "Library of Congress",
+    "latest_date": "2026-12-17",
+    "latest_action": "Message on Senate action sent to the House.",
+    "house_passed": "2025-01-21",
+    "senate_passed": "2026-12-17",
+    "committees": "Senate Agriculture, Nutrition, and Forestry Committee • House Natural Resources Committee",
+    "committee_roles": [
+      {
+        "name": "Senate Agriculture, Nutrition, and Forestry Committee",
+        "code": "ssaf00",
+        "roles": [
+          "Reported By",
+          "Markup By",
+          "Referred To"
+        ]
+      },
+      {
+        "name": "House Natural Resources Committee",
+        "code": "hsii00",
+        "roles": [
+          "Referred To"
+        ]
+      }
+    ],
+    "policy": "Public Lands and Natural Resources",
+    "topic": "Land transfers",
+    "subjects": [
+      "Forests, forestry, trees",
+      "Geography and mapping",
+      "Land transfers",
+      "Minnesota"
+    ],
+    "readout": "The Senate agreed without amendment by unanimous consent.",
+    "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/197",
+    "actions_url": "https://www.congress.gov/bill/119th-congress/house-bill/197/all-actions",
+    "xml_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr197.xml",
+    "xml_sha256": "ecb34eda9aa483c88907912360e84ca2ad089feec9cec0d43f1ef4308bac9e42",
+    "api_match": true,
+    "api_records": [
+      "latest.json",
+      "updated.json"
+    ]
+  },
+  {
+    "stage": "Passed second chamber",
+    "bill": "H.R. 1681",
+    "bill_id": "hr1681-119",
+    "title": "Expediting Federal Broadband Deployment Reviews Act",
+    "introduced": "2025-02-27",
+    "stage_date": "2026-12-14",
+    "evidence": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+    "evidence_code": "17000",
+    "evidence_source": "Library of Congress",
+    "latest_date": "2026-12-15",
+    "latest_action": "Message on Senate action sent to the House.",
+    "house_passed": "2026-04-20",
+    "senate_passed": "2026-12-14",
+    "committees": "Senate Commerce, Science, and Transportation Committee • House Agriculture Committee • House Energy and Commerce Committee • House Natural Resources Committee",
+    "committee_roles": [
+      {
+        "name": "Senate Commerce, Science, and Transportation Committee",
+        "code": "sscm00",
+        "roles": [
+          "Discharged From",
+          "Referred To"
+        ]
+      },
+      {
+        "name": "House Agriculture Committee",
+        "code": "hsag00",
+        "roles": [
+          "Discharged From",
+          "Referred To"
+        ]
+      },
+      {
+        "name": "House Energy and Commerce Committee",
+        "code": "hsif00",
+        "roles": [
+          "Reported By",
+          "Referred To"
+        ]
+      },
+      {
+        "name": "House Natural Resources Committee",
+        "code": "hsii00",
+        "roles": [
+          "Reported By",
+          "Markup By",
+          "Referred To"
+        ]
+      }
+    ],
+    "policy": "Science, Technology, Communications",
+    "topic": "Infrastructure development",
+    "subjects": [
+      "Advisory bodies",
+      "Congressional oversight",
+      "Government buildings, facilities, and property",
+      "Infrastructure development",
+      "Intergovernmental relations",
+      "Internet, web applications, social media",
+      "Land use and conservation"
+    ],
+    "readout": "The Senate agreed without amendment by unanimous consent.",
+    "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/1681",
+    "actions_url": "https://www.congress.gov/bill/119th-congress/house-bill/1681/all-actions",
+    "xml_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1681.xml",
+    "xml_sha256": "8f45734416cc3b41577bbcdfc2b825091d34dc69106bbea09231d9107332cb66",
+    "api_match": true,
+    "api_records": [
+      "updated.json"
+    ]
+  },
+  {
+    "stage": "Passed second chamber",
+    "bill": "H.R. 2493",
+    "bill_id": "hr2493-119",
+    "title": "Improving Care in Rural America Reauthorization Act of 2025",
+    "introduced": "2025-03-31",
+    "stage_date": "2026-12-14",
+    "evidence": "Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.",
+    "evidence_code": "17000",
+    "evidence_source": "Library of Congress",
+    "latest_date": "2026-12-15",
+    "latest_action": "Message on Senate action sent to the House.",
+    "house_passed": "2026-04-21",
+    "senate_passed": "2026-12-14",
+    "committees": "House Energy and Commerce Committee",
+    "committee_roles": [
+      {
+        "name": "House Energy and Commerce Committee",
+        "code": "hsif00",
+        "roles": [
+          "Reported By",
+          "Markup By",
+          "Referred To"
+        ]
+      }
+    ],
+    "policy": "Health",
+    "topic": "Rural conditions and development",
+    "subjects": [
+      "Health care coverage and access",
+      "Health programs administration and funding",
+      "Rural conditions and development"
+    ],
+    "readout": "The Senate agreed without amendment by voice vote.",
+    "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/2493",
+    "actions_url": "https://www.congress.gov/bill/119th-congress/house-bill/2493/all-actions",
+    "xml_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2493.xml",
+    "xml_sha256": "ce568e3deabc63640eedcac03ec3cd62f195d7a75657b01311d1c3deed241e76",
+    "api_match": true,
+    "api_records": [
+      "updated.json"
+    ]
+  },
+  {
+    "stage": "Passed second chamber",
+    "bill": "S. 3798",
+    "bill_id": "s3798-119",
+    "title": "Safe Access to Cash Act of 2026",
+    "introduced": "2026-02-05",
+    "stage_date": "2026-12-16",
+    "evidence": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+    "evidence_code": "8000",
+    "evidence_source": "Library of Congress",
+    "latest_date": "2026-12-16",
+    "latest_action": "Motion to reconsider laid on the table Agreed to without objection.",
+    "house_passed": "2026-12-16",
+    "senate_passed": "2026-09-30",
+    "committees": "Senate Judiciary Committee",
+    "committee_roles": [
+      {
+        "name": "Senate Judiciary Committee",
+        "code": "ssju00",
+        "roles": [
+          "Reported By",
+          "Markup By",
+          "Referred To"
+        ]
+      }
+    ],
+    "policy": "Crime and Law Enforcement",
+    "topic": "Crimes against property",
+    "subjects": [
+      "Bank accounts, deposits, capital",
+      "Crimes against property",
+      "Violent crime"
+    ],
+    "readout": "The House passed the Senate bill by voice vote without a recorded change.",
+    "congress_url": "https://www.congress.gov/bill/119th-congress/senate-bill/3798",
+    "actions_url": "https://www.congress.gov/bill/119th-congress/senate-bill/3798/all-actions",
+    "xml_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3798.xml",
+    "xml_sha256": "5ec543200afa7199fd8be338859be7c6eb3a8a81df58e74d8061f1d63fc5e7ba",
+    "api_match": true,
+    "api_records": [
+      "updated.json"
+    ]
+  },
+  {
+    "stage": "Passed second chamber",
+    "bill": "H.R. 9342",
+    "bill_id": "hr9342-119",
+    "title": "GPO Modernization Act of 2026",
+    "introduced": "2026-06-18",
+    "stage_date": "2026-12-17",
+    "evidence": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+    "evidence_code": "17000",
+    "evidence_source": "Library of Congress",
+    "latest_date": "2026-12-17",
+    "latest_action": "Message on Senate action sent to the House.",
+    "house_passed": "2026-09-14",
+    "senate_passed": "2026-12-17",
+    "committees": "House Oversight and Government Reform Committee • House Committee on House Administration",
+    "committee_roles": [
+      {
+        "name": "House Oversight and Government Reform Committee",
+        "code": "hsgo00",
+        "roles": [
+          "Discharged From",
+          "Referred To"
+        ]
+      },
+      {
+        "name": "House Committee on House Administration",
+        "code": "hsha00",
+        "roles": [
+          "Reported By",
+          "Markup By",
+          "Referred To"
+        ]
+      }
+    ],
+    "policy": "Congress",
+    "topic": "Government Publishing Office (GPO)",
+    "subjects": [
+      "Books and print media",
+      "Computers and information technology",
+      "Congressional committees",
+      "Digital media",
+      "Government Publishing Office (GPO)",
+      "Government information and archives",
+      "Intergovernmental relations",
+      "Joint Committee on Printing",
+      "Libraries and archives"
+    ],
+    "readout": "The Senate agreed without amendment by unanimous consent.",
+    "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/9342",
+    "actions_url": "https://www.congress.gov/bill/119th-congress/house-bill/9342/all-actions",
+    "xml_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9342.xml",
+    "xml_sha256": "ef2465953e938f549ce5fb219415051c6099db42be6f042c6de856e424e12456",
+    "api_match": true,
+    "api_records": [
+      "exchanges.json"
+    ]
+  },
+  {
+    "stage": "Resolving differences",
+    "bill": "H.R. 2290",
+    "bill_id": "hr2290-119",
+    "title": "World War II Women's Memorial Location Act",
+    "introduced": "2025-03-24",
+    "stage_date": "2026-12-14",
+    "evidence": "Resolving differences -- House actions: House agreed to Senate amendments with amendments pursuant to H. Res. 1697",
+    "evidence_code": "19500",
+    "evidence_source": "Library of Congress",
+    "latest_date": "2026-12-17",
+    "latest_action": "Motion by Senator Thune to refer to Senate Committee on Energy and Natural Resources the House message to accompany H.R. 2290 with instructions to report back forthwith with the following amendment (SA 7127) made in Senate.",
+    "house_passed": "2025-12-09",
+    "senate_passed": "2026-12-10",
+    "committees": "Senate Energy and Natural Resources Committee • House Natural Resources Committee",
+    "committee_roles": [
+      {
+        "name": "Senate Energy and Natural Resources Committee",
+        "code": "sseg00",
+        "roles": [
+          "Discharged From",
+          "Referred To"
+        ]
+      },
+      {
+        "name": "House Natural Resources Committee",
+        "code": "hsii00",
+        "roles": [
+          "Reported By",
+          "Markup By",
+          "Discharged from",
+          "Referred To"
+        ]
+      }
+    ],
+    "policy": "Public Lands and Natural Resources",
+    "topic": "Monuments and memorials",
+    "subjects": [
+      "District of Columbia",
+      "Monuments and memorials",
+      "U.S. history"
+    ],
+    "readout": "The House changed Senate amendments. Senate concurrence motions followed.",
+    "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/2290",
+    "actions_url": "https://www.congress.gov/bill/119th-congress/house-bill/2290/all-actions",
+    "xml_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2290.xml",
+    "xml_sha256": "54bd9ef6754303000b7d77aad109548a9f9933d2b10d13487f2fac1626d714ff",
+    "api_match": true,
+    "api_records": [
+      "updated.json"
+    ]
+  },
+  {
+    "stage": "Resolving differences",
+    "bill": "H.R. 2317",
+    "bill_id": "hr2317-119",
+    "title": "Northern Nevada Economic Development and Conservation Act of 2026",
+    "introduced": "2025-03-25",
+    "stage_date": "2026-12-16",
+    "evidence": "Resolving differences -- House actions: House agreed to the Senate amendment with amendment pursuant to H.Res. 1703.",
+    "evidence_code": "19500",
+    "evidence_source": "Library of Congress",
+    "latest_date": "2026-12-17",
+    "latest_action": "Message on House action received in Senate and at desk: House amendment to Senate amendment.",
+    "house_passed": "2026-09-14",
+    "senate_passed": "2026-12-03",
+    "committees": "Senate Energy and Natural Resources Committee • House Agriculture Committee • House Natural Resources Committee",
+    "committee_roles": [
+      {
+        "name": "Senate Energy and Natural Resources Committee",
+        "code": "sseg00",
+        "roles": [
+          "Reported By",
+          "Markup By",
+          "Referred To"
+        ]
+      },
+      {
+        "name": "House Agriculture Committee",
+        "code": "hsag00",
+        "roles": [
+          "Discharged From",
+          "Referred To"
+        ]
+      },
+      {
+        "name": "House Natural Resources Committee",
+        "code": "hsii00",
+        "roles": [
+          "Reported By",
+          "Markup By",
+          "Referred To"
+        ]
+      }
+    ],
+    "policy": "Public Lands and Natural Resources",
+    "topic": "Land transfers",
+    "subjects": [
+      "Bank accounts, deposits, capital",
+      "Congressional oversight",
+      "Economic development",
+      "Floods and storm protection",
+      "Geography and mapping",
+      "Government buildings, facilities, and property",
+      "Housing and community development funding",
+      "Indian lands and resources rights",
+      "Lakes and rivers",
+      "Land transfers",
+      "Land use and conservation",
+      "Nevada",
+      "Parks, recreation areas, trails",
+      "Water resources funding",
+      "Wilderness and natural areas, wildlife refuges, wild rivers, habitats"
+    ],
+    "readout": "The Senate received the House’s change to the Senate amendment.",
+    "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/2317",
+    "actions_url": "https://www.congress.gov/bill/119th-congress/house-bill/2317/all-actions",
+    "xml_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2317.xml",
+    "xml_sha256": "b8c542911ea7805de4892665eb6f8fd983a185fba3f4a149e741790f053be5fa",
+    "api_match": true,
+    "api_records": [
+      "hr2317.json"
+    ]
+  },
+  {
+    "stage": "Resolving differences",
+    "bill": "S. 1353",
+    "bill_id": "s1353-119",
+    "title": "A bill to extend the authority for modifications to the Second Division Memorial in the District of Columbia.",
+    "introduced": "2025-04-08",
+    "stage_date": "2026-12-17",
+    "evidence": "Motion by Senator Thune to concur in the House amendment to S. 1353 made in Senate.",
+    "evidence_code": null,
+    "evidence_source": "Senate",
+    "latest_date": "2026-12-17",
+    "latest_action": "Motion by Senator Thune to refer to Senate Committee on Energy and Natural Resources the House message to accompany S. 1353 with instructions to report back forthwith with the following amendment (SA 7122) made in Senate.",
+    "house_passed": "2026-12-16",
+    "senate_passed": "2026-11-12",
+    "committees": "Senate Energy and Natural Resources Committee",
+    "committee_roles": [
+      {
+        "name": "Senate Energy and Natural Resources Committee",
+        "code": "sseg00",
+        "roles": [
+          "Reported By",
+          "Markup By",
+          "Referred To"
+        ]
+      }
+    ],
+    "policy": "Armed Forces and National Security",
+    "topic": "Monuments and memorials",
+    "subjects": [
+      "District of Columbia",
+      "Military history",
+      "Monuments and memorials",
+      "Veterans' organizations and recognition"
+    ],
+    "readout": "Senators moved to concur with the House change and proposed another amendment.",
+    "congress_url": "https://www.congress.gov/bill/119th-congress/senate-bill/1353",
+    "actions_url": "https://www.congress.gov/bill/119th-congress/senate-bill/1353/all-actions",
+    "xml_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1353.xml",
+    "xml_sha256": "22f089ee559078a1bb988b0d6f6490524eacbf5b24e2b11bdca05909248438b1",
+    "api_match": false,
+    "api_records": []
+  },
+  {
+    "stage": "Resolving differences",
+    "bill": "S. 4668",
+    "bill_id": "s4668-119",
+    "title": "Protect College Sports Act of 2026",
+    "introduced": "2026-06-02",
+    "stage_date": "2026-12-17",
+    "evidence": "Motion by Senator Thune to concur in the House amendment to S. 4668 made in Senate.",
+    "evidence_code": null,
+    "evidence_source": "Senate",
+    "latest_date": "2026-12-17",
+    "latest_action": "Motion by Senator Thune to refer to Senate Committee on Commerce, Science, and Transportation the House message to accompany S. 4668 with instructions to report back forthwith with the following amendment (SA 7117) made in Senate.",
+    "house_passed": "2026-12-15",
+    "senate_passed": "2026-09-28",
+    "committees": "House Judiciary Committee • Senate Commerce, Science, and Transportation Committee",
+    "committee_roles": [
+      {
+        "name": "House Judiciary Committee",
+        "code": "hsju00",
+        "roles": [
+          "Unknown"
+        ]
+      },
+      {
+        "name": "Senate Commerce, Science, and Transportation Committee",
+        "code": "sscm00",
+        "roles": [
+          "Markup By",
+          "Referred To"
+        ]
+      }
+    ],
+    "policy": "Sports and Recreation",
+    "topic": "School athletics",
+    "subjects": [
+      "Athletes",
+      "Contracts and agency",
+      "Digital media",
+      "Higher education",
+      "Inflation and prices",
+      "Intellectual property",
+      "Licensing and registrations",
+      "School athletics",
+      "State and local government operations",
+      "Television and film",
+      "User charges and fees",
+      "Wages and earnings"
+    ],
+    "readout": "The Senate took up the House changes. Concurrence motions remain in the record.",
+    "congress_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4668",
+    "actions_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4668/all-actions",
+    "xml_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4668.xml",
+    "xml_sha256": "104e2e478bd72841e19f3eba5a0468721fe5aeb8adc761bc839d851b91c35451",
+    "api_match": true,
+    "api_records": [
+      "s4668.json"
+    ]
+  },
+  {
+    "stage": "Resolving differences",
+    "bill": "H.R. 3944",
+    "bill_id": "hr3944-119",
+    "title": "Military Construction and Veterans Affairs, Agriculture, and Legislative Branch Appropriations Act, 2026",
+    "introduced": "2025-06-12",
+    "stage_date": "2025-09-10",
+    "evidence": "Resolving differences -- House actions: On motion that the House disagree to the Senate amendment, and request a conference Agreed to by voice vote.",
+    "evidence_code": "19500",
+    "evidence_source": "Library of Congress",
+    "latest_date": "2025-09-18",
+    "latest_action": "Message on House action received in Senate and at desk: House requests a conference.",
+    "house_passed": "2025-06-25",
+    "senate_passed": "2025-08-01",
+    "committees": "Senate Appropriations Committee • House Appropriations Committee",
+    "committee_roles": [
+      {
+        "name": "Senate Appropriations Committee",
+        "code": "ssap00",
+        "roles": [
+          "Reported By",
+          "Markup By",
+          "Referred To"
+        ]
+      },
+      {
+        "name": "House Appropriations Committee",
+        "code": "hsap00",
+        "roles": [
+          "Unknown",
+          "Reported Original Measure"
+        ]
+      }
+    ],
+    "policy": "Economics and Public Finance",
+    "topic": "Appropriations",
+    "subjects": [
+      "Abortion",
+      "Alaska",
+      "Alaska Natives and Hawaiians",
+      "Alliances",
+      "Alternative and renewable resources",
+      "American Battle Monuments Commission",
+      "Animal protection and human-animal relationships",
+      "Appropriations",
+      "Armed Forces Retirement Home",
+      "Building construction",
+      "Cancer",
+      "Cardiovascular and respiratory health",
+      "Caribbean area",
+      "Cemeteries and funerals",
+      "Climate change and greenhouse gases",
+      "Collective security",
+      "Computers and information technology",
+      "Congressional oversight",
+      "Congressional-executive branch relations",
+      "Correctional facilities and imprisonment",
+      "Cuba",
+      "Data collection, sharing, protection",
+      "Defense spending",
+      "Department of Defense",
+      "Department of Veterans Affairs",
+      "Disability and paralysis",
+      "District of Columbia",
+      "Emergency communications systems",
+      "Environmental health",
+      "Europe",
+      "Executive agency funding and structure",
+      "Family planning and birth control",
+      "Federal appellate courts",
+      "Government employee pay, benefits, personnel management",
+      "Government information and archives",
+      "Government studies and investigations",
+      "Government trust funds",
+      "Hazardous wastes and toxic substances",
+      "Health care coverage and access",
+      "Health facilities and institutions",
+      "Health information and medical records",
+      "Health personnel",
+      "Health technology, devices, supplies",
+      "Immunology and vaccination",
+      "Indian social and development programs",
+      "Infrastructure development",
+      "Internet, web applications, social media",
+      "Life, casualty, property insurance",
+      "Medical research",
+      "Mental health",
+      "Military education and training",
+      "Military facilities and property",
+      "Military personnel and dependents",
+      "Military procurement, research, weapons development",
+      "Mississippi",
+      "Motor vehicles",
+      "National Guard and reserves",
+      "Prescription drugs",
+      "Public contracts and procurement",
+      "Religion",
+      "Research administration and funding",
+      "Residential rehabilitation and home repair",
+      "Roads and highways",
+      "Sex and reproductive health",
+      "Sex, gender, sexual orientation discrimination",
+      "Specialized courts",
+      "State and local government operations",
+      "Veterans' education, employment, rehabilitation",
+      "Veterans' loans, housing, homeless programs",
+      "Veterans' medical care",
+      "Veterans' organizations and recognition",
+      "Veterans' pensions and compensation",
+      "Virginia",
+      "Women's health"
+    ],
+    "readout": "The House requested a conference in 2025. The record shows no later agreement.",
+    "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/3944",
+    "actions_url": "https://www.congress.gov/bill/119th-congress/house-bill/3944/all-actions",
+    "xml_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3944.xml",
+    "xml_sha256": "6dc0efbd098a978c0739ff086b8c66f1144516e6f070fec24455fc38974a9fce",
+    "api_match": false,
+    "api_records": []
+  }
+]

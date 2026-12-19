@@ -1,0 +1,19 @@
+2026-12-19T05:55:41.479438+00:00 start
+Traceback (most recent call last):
+  File "/study/scripts/review_stage_priority.py", line 693, in <module>
+    result = preflight(args.run) if args.preflight else review(args.run)
+                                                        ^^^^^^^^^^^^^^^^
+  File "/study/scripts/review_stage_priority.py", line 606, in review
+    cohorts = check_summary(summary, train, test)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/study/scripts/review_stage_priority.py", line 572, in check_summary
+    count, error = verify_statistics(report, rows, train[stage])
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/study/scripts/review_stage_priority.py", line 545, in verify_statistics
+    old.same(item["supported"], low >= 10 and intervals[label][0] > 0., label+" support")
+  File "/study/scripts/review_stage_backtest.py", line 84, in same
+    require(ok, f"{field}: got {actual!r}, expected {expected!r}")
+  File "/study/scripts/review_stage_backtest.py", line 26, in require
+    raise ValueError(message)
+ValueError: notices support: got True, expected False
+2026-12-19T05:56:24.496524+00:00 1
